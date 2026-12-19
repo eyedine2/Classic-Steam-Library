@@ -153,7 +153,7 @@
 
 /* VERTICAL NAV BAR (this is lifted directly from oldglory) */
 
-.sharedappdetailsheader_BoxSizerContainer_A14yd {
+.C-aKiFBaz1Q- {
   z-index: 2 !important;
 }
 
@@ -381,7 +381,7 @@
 	background-color: transparent !important;
 }
 
-._2a1N51LfkC0-, .-VCaHeSjjEY- ._4EzdSLE1Rtk-, span.ZoCZEWLduxk-, button, .DialogHeader, .contextmenu_contextMenuItem_1n7Wl.contextMenuItem, .YK98R-ezaSU-::after, ._0kKrRYVxhoM-, .pagedsettings_PagedSettingsDialog_Title_2rjVT, .JFSzUCtMXFw-.fXk6dtUE8Qc-.visible._1S6CCCQlcTTAAHh3LMTLh1, .DesktopUI .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer, .Y-UitQZyw1I- > div.DesktopUI, .DesktopUI .Y-UitQZyw1I- > div, .DesktopUI .JFSzUCtMXFw-, .avkhmtPZHyI- .JFSzUCtMXFw-, .lTCTwzSuWec- .HBoQhL-6o2c- .gxf2EZ21nhE- {
+._2a1N51LfkC0-, .-VCaHeSjjEY- ._4EzdSLE1Rtk-, span.ZoCZEWLduxk-, button, .DialogHeader, .YK98R-ezaSU-::after, ._0kKrRYVxhoM-, .JFSzUCtMXFw-.fXk6dtUE8Qc-.visible._1S6CCCQlcTTAAHh3LMTLh1, .DesktopUI .mT9IdiktM58-.mT9IdiktM58- ._DialogInputContainer, .Y-UitQZyw1I- > div.DesktopUI, .DesktopUI .Y-UitQZyw1I- > div, .DesktopUI .JFSzUCtMXFw-, .avkhmtPZHyI- .JFSzUCtMXFw-, .lTCTwzSuWec- .HBoQhL-6o2c- .gxf2EZ21nhE- {
     color: var(--Text-master) !important;
     font-weight: 100 !important;
 	font-size: 14px !important;
@@ -483,11 +483,11 @@ div.DX26wbzR1iU- > div.pcJlQbCSw0s-.lMK7gi3by4c- > div.gQw-04bIsx0-::before {
 
 /* Removing Stuff one by one so I don't forget stuff like an idiot */
 
-.sharedappdetailsheader_BoxSizerContainer_A14yd, .C-aKiFBaz1Q- /* Game logo images */ {
+.C-aKiFBaz1Q- /* Game logo images */ {
 	display: none !important;
 }
 
-.sharedappdetailsheader_TitleSection_30acA, .jwmOqyEZJ3c- /* Genre Images */ {
+.jwmOqyEZJ3c- /* Genre Images */ {
 	display: none !important;
 }
 
@@ -595,7 +595,7 @@ svg.SVGIcon_Button.SVGIcon_Achievement /* 100% achievement icon */ {
     display: none !important;
 }
 
-.appdetailsachievementssection_RareAchievementIconGlowContainerRoot_3OWVm /* Rare Achievement icon */ {
+.pZot2CAG0rQ- /* Rare Achievement icon */ {
     display: none !important;
 }
 
@@ -715,7 +715,7 @@ div._7mJocCW7zqE-.WDeStG3BNfE- > div._5uKxIzwAE-U- > div.ZwALGlXkFIw- /* Achieve
 
 /* Funky Re-ordering */
 
-img.aRYsvwVJVEc-.appdetailsachievementssection_IconGlow_2V3rF, .WDeStG3BNfE- .aRYsvwVJVEc- {
+img.aRYsvwVJVEc-, .WDeStG3BNfE- .aRYsvwVJVEc- {
 	padding: 3px;
     border-radius: var(--buttonradius);
     background-image: linear-gradient(var(--buttonface-master), var(--buttonbordersubtle-master));
@@ -736,7 +736,7 @@ img.aRYsvwVJVEc-.appdetailsachievementssection_IconGlow_2V3rF, .WDeStG3BNfE- .aR
 	padding-right: 0 !important;
 }
 
-.WDeStG3BNfE- .aRYsvwVJVEc-, .WDeStG3BNfE- .appdetailsachievementssection_RareAchievementIconWrapper_1j20N, .WDeStG3BNfE- ._5QIdf6NHEwk- {
+.WDeStG3BNfE- .aRYsvwVJVEc-, .WDeStG3BNfE- ._5QIdf6NHEwk- {
     margin-right: 0px;
 }
 
@@ -809,12 +809,12 @@ div._7Ul8rpgfZss- > div._7mJocCW7zqE-.WDeStG3BNfE- > div.hQnSW7-N0T8-.Panel {
     flex-direction: row !important;
 }
 
-.steamavatar_avatar_3h-QR /* smaller avatars (for the borders) */ {
+.SZjygYPGg9E- /* smaller avatars (for the borders) */ {
   height: 100% !important;
   width: 100% !important;
 }
 
-.overflowbox_OverflowBoxContent_3C0is {
+.tN6PITfhxgM- {
     max-height: var(--profilesize) !important;
 }
 
@@ -1110,24 +1110,24 @@ html.client_chat_frame body, html.web_chat_frame body {
 
 /* Mini-profile */
 
-.miniprofile_miniProfileBackground_3HzZh, .miniprofile_miniProfileContent_1xTAT {
+._84ZaP76AcBk-, .vOGePKVOcl4- {
     background-color: var(--dialogbg-master) !important;
     background-image: linear-gradient(to bottom, var(--buttonbordersubtle-master), transparent, transparent, var(--darkclientbg-master)) !important;
 }
 
-img.miniprofile_miniProfileBackgroundBlur_xUosY /* blurred pfp image in the background */ {
+img._5YE4gQ-Aa54- /* blurred pfp image in the background */ {
     display: none !important;
 }
 
-.miniprofile_miniProfileVideoBackgroundContainer_3MrYv /* Dumb background videos */ {
+.muiMo43G1Mg- /* Dumb background videos */ {
     display: none !important;
 }
 
-img.miniprofile_Frame_2nPON /* Profile Frames */ {
+img.lgtcHnfBxhs- /* Profile Frames */ {
     display: none !important;
 }
 
-.friendsnooze_SnoozeContainer_1Dsum.online.miniprofile_SnoozeContainer_1cAsx.friendsnooze_animating_2rXc7.friendsnooze_Large_3BESV /* Animated Icons */ {
+.SF1sJnuMqxw- /* Animated Icons */ {
     display: none !important;
 }
 
@@ -1574,10 +1574,6 @@ div.x5WmLt5lMmo-.CKqgdlAirlw-.Sxh-NqzOD80- > div.WIWglS74Z0M-.eHzSVcXty6w- {
     top: 75px !important;
 }
 
-.libraryhome_WhatsNewContainer_gdZT7 /* How did I forget to do this for so long? */ {
-    display: none !important;
-}
-
 /* Box-shadow test in other parts */
 
 ._8yMpZzQWXLQ-:not(._2n9HKAAhaXs-) {
@@ -1756,19 +1752,6 @@ div.NarrowRightPanel .r-2mVh4ikSM- .Uk-wRb-fCww- {
     max-height: 100%;
     height: auto !important;
 }
-
-/* cloud fix */
-/*
-.appdetailsplaysection_PlayBarCloudStatusContainer_2cRYm  {
-    position: absolute;
-    width: 100%;
-}
-
-.appdetailsplaysection_PlayBarCloudStatusContainer_2cRYm {
-    height: 16px;
-}
-*/
-/* more fixes */
 
 .YThg3AmXCFU-.CKqgdlAirlw-.Sxh-NqzOD80- {
     z-index: 999999;
@@ -2088,14 +2071,6 @@ img.oAbYPcN6xMk-.EqH7klwhYE0- {
 .ziPcljHzxAg- {
     width: 60px !important;
 }
-
-/*
-
-.titlebarcontrols_AccountMenu_3yD46 .steamavatar_avatarHolder_1YGAH.avatarHolder.no-drag.X-Small {
-    display: none;
-}
-
-*/
 
 .VqBHOVNze5M- .smhvevvCFp8-.avatarHolder {
     position: absolute;
@@ -2607,10 +2582,6 @@ div.jMO7czlJARs- > div.S-tynbigxQA- > div > input {
 
 button.DialogButton::before {
 	display: none !important;
-}
-
-.UqEiVDhZ47cn3vWxM7cR0.DesktopUI svg, .DesktopUI .UqEiVDhZ47cn3vWxM7cR0 svg {
-    display: none;
 }
 
 .JqoiMAwN0oQ-, .mrLdX-Ov09I-.DesktopUI, .DesktopUI .mrLdX-Ov09I-, .aLCVyKOVeOA-.aLCVyKOVeOA-.DesktopUI, .DesktopUI .aLCVyKOVeOA-.aLCVyKOVeOA- {
