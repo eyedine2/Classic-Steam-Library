@@ -1,8 +1,8 @@
 // Collection Panel repositioned beneath linkssection, by shadow
 
-const h = '._2b6WkTnmJxMuX1biL7aS3C.Panel'
-const i = 'NZMJ6g2iVnFsOOp-lDmIP'
-const n = '.DgVQapkBmhAW6oPY5rPZo.Panel'
+const h = '.YK98R-ezaSU-.Panel'
+const i = 'i9KcRmbfbvg-'
+const n = '._7f4Zwi0wQiQ-.Panel'
 new MutationObserver((mo) => {
 	mo.forEach(function(m) {
 		m.addedNodes.forEach(function() {
