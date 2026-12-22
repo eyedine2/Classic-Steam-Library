@@ -698,11 +698,11 @@ div._7mJocCW7zqE-.WDeStG3BNfE- > div._5uKxIzwAE-U- > div.ZwALGlXkFIw- /* Achieve
     padding-left: 10px !important;
 }
 
-.xHIANR30EtQ- /* no background */ {
+._38t1mljBjmJfqjpVzMT1CG /* no background */ {
 	background: transparent !important;
 }
 
-._3ns9185LizH61StaAXuAp6 .HFPHZR2OIsY- {
+._3ns9185LizH61StaAXuAp6 ._3Rm36_oeAhvIg6ZYP9l1Jj {
 	background-color: var(--label-master) !important;
     border-radius: 0 !important;
 }
@@ -715,7 +715,7 @@ div._7mJocCW7zqE-.WDeStG3BNfE- > div._5uKxIzwAE-U- > div.ZwALGlXkFIw- /* Achieve
 
 /* Funky Re-ordering */
 
-img.aRYsvwVJVEc-, .WDeStG3BNfE- .aRYsvwVJVEc- {
+img.zcasgBSVIteabq-j_3g1m.appdetailsachievementssection_IconGlow_2V3rF, ._1j_gja8bHXjiS-BeSQk8hb .zcasgBSVIteabq-j_3g1m {
 	padding: 3px;
     border-radius: var(--buttonradius);
     background-image: linear-gradient(var(--buttonface-master), var(--buttonbordersubtle-master));
@@ -726,59 +726,83 @@ img.aRYsvwVJVEc-, .WDeStG3BNfE- .aRYsvwVJVEc- {
 	border-radius: var(--buttonradius);
 }
 
-._2aVnDeExEHiUFX0zwr_BTO.mAK1qeTmGYI- {
+._2aVnDeExEHiUFX0zwr_BTO._3llpbyrXsfwsh1apqHhPfB {
     background-size: contain;
     height: fit-content;
 }
 
-.xHIANR30EtQ- {
+._38t1mljBjmJfqjpVzMT1CG {
 	padding-left: 0 !important;
 	padding-right: 0 !important;
 }
 
-.WDeStG3BNfE- .aRYsvwVJVEc-, .WDeStG3BNfE- ._5QIdf6NHEwk- {
+._1j_gja8bHXjiS-BeSQk8hb .zcasgBSVIteabq-j_3g1m, ._1j_gja8bHXjiS-BeSQk8hb .appdetailsachievementssection_RareAchievementIconWrapper_1j20N, ._1j_gja8bHXjiS-BeSQk8hb ._2gISWIeEzZ9PNuAzVuMaWd {
     margin-right: 0px;
 }
 
-img.aRYsvwVJVEc- {
+img.zcasgBSVIteabq-j_3g1m {
     width: 40px;
     height: 40px;
 	margin: 3px;
 }
 
-.xHIANR30EtQ-.z6sl2O9fNqw- {
+._38t1mljBjmJfqjpVzMT1CG._2xTb6N-jUUQ-mIkMB6OVMm {
     margin-top: 42px;
-    margin-bottom: -114px;
+    margin-bottom: -92px;
 }
 
-.WDeStG3BNfE-._7mJocCW7zqE- {
-    margin-bottom: 27px;
+._1j_gja8bHXjiS-BeSQk8hb._14U8eM1W6Z4uJhCc5zvbKC {
+    margin-bottom: 15px;
 }
 
-.XBJQJ9hzHpI- {
+._3jC8om-5Sci_dkUB-6VYiU {
     margin-left: 88px;
     margin-bottom: 20px;
 }
 
-.WDeStG3BNfE- ._5uKxIzwAE-U- {
+._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH {
 	margin-bottom: 16px !important;
 }
 
-div._7Ul8rpgfZss- > div._7mJocCW7zqE-.WDeStG3BNfE- > div._5uKxIzwAE-U- > div.wbX1SNFc-dk-::before {
+div._5uvIN6jXDXzzck59F-nhv > div._14U8eM1W6Z4uJhCc5zvbKC._1j_gja8bHXjiS-BeSQk8hb > div._1s_9cSxUjb4609MSH0EjWH > div._39Y01uSRcLiDg5DneTTR0m::before {
 	content: "Most Recent";
 }
 
-.WDeStG3BNfE- ._5uKxIzwAE-U- .wbX1SNFc-dk- {
+._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m {
     display: flex !important;
     flex-flow: column !important;
 }
 
-div._7Ul8rpgfZss- > div._7mJocCW7zqE-.WDeStG3BNfE- > div.hQnSW7-N0T8-.Panel {
+div._5uvIN6jXDXzzck59F-nhv > div._14U8eM1W6Z4uJhCc5zvbKC._1j_gja8bHXjiS-BeSQk8hb > div._2CK1m9x0gtA_oSAQa2FpS3.Panel {
     transform: scale(1.35);
-    margin: 8px;
-    margin-right: 22px;
+    margin: 80px;
+    margin-right: 2px;
 }
-
+._3jC8om-5Sci_dkUB-6VYiU { /*raise achievements closer to header and fix unlocked achievements counter*/
+    margin: -10px;
+    color: #ccc;
+	margin-left: 58px;
+    margin-bottom: 5px;
+}
+._1R1QQtfmrxNkfIGlKSdDqG, .kt0NXHlg2kFjVkiN_2eEL { /*gets rid of rare achievements glow*/
+    display: none !important;
+}
+._1i6AhxSEgz1FAUyiEt1Xsk { /*achievements bar container*/
+    border-radius: 2px !important;
+    padding: 2px !important;
+    height: 14px !important;
+    border: 1px solid #777777 !important;
+    background: var(--background) !important;
+}
+._3WOeX9PHv29FSw4EKlG77h { /*achievements progress bar colour*/
+	background: #a6a6a6 !important;
+}
+.RightAchievementSection + .IconRow { /* hide locked achievements*/
+	display: none !important;
+}
+._2c-xpzS0W1WUVgT3vTqNDB { /*hide 100% badge*/
+	display: none !important;
+}
 /* End funky Re-ordering */
 
 /* End Achievements Panel */
