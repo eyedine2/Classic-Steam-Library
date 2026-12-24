@@ -1,0 +1,3 @@
+/* option: no coloured base layer behind the game page art */
+div[data-st11]{display:none!important}
+

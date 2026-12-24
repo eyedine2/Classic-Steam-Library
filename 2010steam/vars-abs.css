@@ -1,0 +1,30 @@
+/* The 2013/2015 colour sets (Classic Steam Library's own files) name their images relative to the theme folder. A variable that is used from a stylesheet in this folder would look in the wrong place, so the same variables are repeated with full addresses.
+   Generated from 2013steam/vars2013.css and 2015steam/vars2015.css. */
+:root {
+	--logotexture: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/logotexture.png");
+	--clientstretch: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/clientstretch.png");
+	--clientnostretch: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/clientnostretch.png");
+	--clientstretch3: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/clientstretch3.png");
+	--bpmimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/bpmimg.png");
+	--bpmimg2: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/bpmimg2.png");
+	--bpmimg3: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/bpmimg3.png");
+	--playbuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/playbuttonimg.png");
+	--playbuttonimghover: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/playbuttonimghover.png");
+	--pausebuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/pausebuttonimg.png");
+	--pausebuttonimghover: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/pausebuttonimghover.png");
+	--installbuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/installbuttonimg.png");
+	--installbuttonimghover: url("https://millennium.host/v1/themes/Classic-Steam-Library/2013steam/images/installbuttonimghover.png");
+}
+:root.st11-2015 {
+	--clientstretch: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/clientstretch.png");
+	--clientnostretch: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/clientnostretch.png");
+	--clientstretch2: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/clientstretch2.png");
+	--clientstretch3: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/clientstretch3.png");
+	--bpmimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/bpmimg.png");
+	--bpmimg2: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/bpmimg2.png");
+	--playbuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/playbuttonimg.png");
+	--playbuttonimghover: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/playbuttonimghover.png");
+	--pausebuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/pausebuttonimg.png");
+	--pausebuttonimghover: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/pausebuttonimghover.png");
+	--installbuttonimg: url("https://millennium.host/v1/themes/Classic-Steam-Library/2015steam/images/installbuttonimg.png");
+}

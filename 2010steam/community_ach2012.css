@@ -1,0 +1,457 @@
+﻿  
+
+#BG_top {
+	position:relative;
+	background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/bg_top.gif');
+	background-repeat:no-repeat;
+	width:958px;
+	height:98px;
+	text-align: left;
+}
+#BG_bottom {
+	background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/bg_bottom2.gif');
+	background-repeat:repeat-y;
+	width:958px;
+	text-align:left;
+}
+#BG_top h2 {
+	font-weight:normal;
+	margin:0;
+	padding:0;
+	padding-top:21px;
+	font-size: 26px;
+	color: #898989;
+	padding-left:12px;
+}
+#BG_top h1 {
+	font-weight:normal;
+	font-size: 26px;
+	color: #e1e1e1;
+	margin:0;
+	padding:0;
+	padding-top:0px;
+	padding-bottom:5px;
+	padding-left:12px;
+}
+#mainContents {
+	width:936px;
+	margin:0;
+	padding:0;
+	text-align:left;
+	padding-left:12px;
+	padding-top:8px;
+}
+#logo {
+	position:absolute;
+	width:192px;
+	left:748px;
+	top:7px;
+}
+
+#headerAvatar {
+	float:left;
+	width:72px;
+	height:72px;
+	padding:10px 8px 0px 12px;
+}
+
+#topSummaryBox {
+	width:921px;
+}
+
+#topSummaryBoxContent {
+	background-color:#000000;
+	padding:6px 0px 6px 10px;
+	width:911px;
+	color:#747474;
+}
+
+#tsblTitle {
+	float:left;
+	width:150px;
+	color:#747474;
+	line-height:18px;
+}
+
+#topSummaryLeft a,#topSummaryLeft a:hover,#topSummaryLeft a:visited,#topSummaryLeft a:active {
+	font-size:12px;
+}
+
+.pkBoxItemValue,#tsblVal {
+	float:left;
+	line-height:16px;
+	color:#aaaaaa;
+}
+
+#topSummaryLeft {
+	float:left;
+	width:585px;
+}
+
+#topSummaryVBreak {
+	float:left;
+	width:1px;
+	height:69px;
+}
+
+#topSummaryAchievements {
+	float:left;
+	width:309px;
+	padding:5px 0px 0px 6px;
+	line-height:18px;
+}
+
+.compareVal {
+	color:#aa5555;
+}
+
+#tabs {
+	margin:0;
+	padding-left:16px;
+	width:728px;
+}
+#subtabs {
+	width:918px;
+	height:43px;
+	background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/statsSubtabsBG.gif');
+	padding-left:14px;
+	clear:left;
+}
+
+.tab {
+	float:left;
+}
+.tab a,.tab a:hover,.tab a:visited,.tab a:active {
+	font-size:12px;
+	color: #ffffff;
+	text-decoration:none;
+}
+.tabOff,.tabOn {
+	float:left;
+	padding:8px 8px 6px 8px;
+	height:15px;
+	font-size:12px;
+	color: #ffffff;
+	background-color:#4f4f4e;
+}
+.tabOff {
+	background-color:#3a3a3a;
+}
+.tabOnL,.tabOnR,.tabOffL,.tabOffR {
+	float:left;
+	width:2px;
+	background-color:#4f4f4e;
+	height:29px;
+}
+.tabOffL,.tabOffR {
+	background-color:#3a3a3a;
+}
+.tabOnR,.tabOffR {
+	margin-right:6px;
+}
+#stats {
+	padding-left:16px;
+}
+#headerTimePlayed {
+	float:left;
+	width:292px;
+	margin:0;
+	padding:0;
+	padding-left:92px;
+}
+#personalAchieve {
+	padding-left:16px;
+}
+.achieveHeader {
+	font-weight:normal;
+	font-size: 22px;
+	color: #e1e1e1;
+	margin-bottom:8px;
+}
+
+.topAvatarsLeft {
+	float:left;
+	margin-left:-4px;
+	width:72px;
+	height:72px;
+}
+
+.topAvatarsRight {
+	float:right;
+	padding-right:23px;
+}
+
+.achieveImgHolder {
+	float:left;
+	width:64px;
+	height:64px;
+	padding:1px 9px 1px 0px;
+}
+
+.CachieveImgHolder {
+	float:left;
+	width:64px;
+	height:64px;
+	padding:1px 0px 1px 9px;
+}
+
+.achieveTxtHolder {
+	float:left;
+	position:relative;
+	width:747px;
+	height:66px;
+	padding:0px;
+}
+
+.achieveTxt {
+	position:absolute;
+	top:17px;
+	left:6px;
+	width:730px;
+}
+
+.achieveTxt h3 {
+	font-weight:bold;
+	font-size:15px;
+	color:#e1e1e1;
+}
+
+.achieveTxt h5 {
+	font-weight:normal;
+	font-size:12px;
+	color:#898989;
+}
+.whiteText {
+	color:#e0e0e0;
+}
+
+.returnLink {
+	margin:0px;
+	padding-bottom:10px;
+	font-size:11px;
+}
+.returnLink_bottom {
+	margin:0px;
+	padding-bottom:16px;
+	font-size:11px;
+}
+.lbentry, .lbentrySelf {
+	width:900px;
+	margin-bottom:4px;
+}
+
+.lbentrySelf {
+}
+
+.globalRank, .globalRankh {
+	float:left;
+	width:180px;
+	padding-top:18px;
+	padding-right:20px;
+	text-align:right;
+	background-color:#3a3a3a;
+	height:30px;
+	font-size:11px;
+}
+
+.globalRankh {
+	background-color:#505050;
+}
+
+.score, .scoreh {
+	float:left;
+	text-align:right;
+	width:250px;
+	padding-top:12px;
+	font-size:22px;
+	background-color:#3a3a3a;
+	height:36px;
+}
+
+.scoreh {
+	background-color:#505050;
+}
+
+.player,.playerh {
+	float:left;
+	width:350px;
+	padding:4px 0px 4px 4px;
+	height:40px;
+	background-color:#3a3a3a;
+	background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/sgb_left.gif');
+	background-position:top left;
+	background-repeat:no-repeat;
+}
+
+.playerh {
+	background-color:#505050;
+	background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/sgbh_left.gif');
+}
+
+.playerName,.playerName:hover,.playerName:active,.playerName:visited {
+	font-size:22px;
+	color:#e1e1e1;
+}
+
+.playerLink {
+	padding:8px 0px 0px 0px;
+}
+
+.relativeRank {
+	float:left;
+	margin-right:10px;
+}
+
+.rRLeft,.rRRight,.rightEnd {
+	float:left;
+	width:3px;
+	height:48px;
+	margin:0;
+	padding:0;
+}
+
+.rR, .rRh {
+	float:left;
+	height:37px;
+	font-size:22px;
+	font-weight:bold;
+	margin:0;
+	padding:11px 7px 0px 7px;
+	background-color:#3a3a3a;
+	text-align:center;
+	width:60px;
+}
+
+.rRh {
+	background-color:#505050;
+}
+	
+.friendBlockIcon {
+	padding-right:20px;
+}
+
+#leaderHeader {
+	width:894px;
+	font-size:22px;
+	margin:0px 0px 10px 0px;
+}
+
+#friendBoardLink {
+	float:right;
+	padding-top:6px;
+	font-size:12px;
+	color:#959595;
+}
+
+select {
+	color:#ffffff;
+}
+
+#showButton {
+	border:solid #8ECAFC 1px;
+	color:#8ECAFC;
+}
+
+.smallForm {
+	margin:0;
+	padding:0;
+}
+.achievementProgressBar {
+	width:500px;
+	height:14px;
+	margin:0;
+	padding:0;
+	background-color:#3a3a3a;
+}
+.progressFloatRight {
+	float:right;
+	width:220px;
+}
+.withProgress {
+	top:8px;
+}
+
+/* ---- Achievements page (2011-2012 layout) additions ---- */
+html.responsive, html { background:#2d2d2b !important; }
+body.ach12 { margin:0 !important; padding:0 !important; background-color:#2d2d2b !important; background-image:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/hub12/skin_1/bg.gif') !important; background-repeat:repeat-x !important; color:#939393 !important; text-align:center; font-size:0.75em !important; overflow-x:hidden; }
+body.ach12 > *:not(#ach12root) { display:none !important; }
+#ach12root { text-align:center; width:100%; }
+#ach12root #BG_top, #ach12root #BG_bottom { margin:0 auto; }
+#ach12root a { color:#8ecafc; text-decoration:none; } #ach12root a:hover { color:#fff; text-decoration:underline; }
+#ach12root h1, #ach12root h2, #ach12root h3, #ach12root h5 { margin:0; }
+#ach12root img { border:0; }
+#ach12root .gameLogoHolder_default { margin:0; }
+#ach12root .returnLink a, #ach12root .returnLink_bottom a { font-size:11px; }
+#ach12root #topSummaryBox { width:921px; }
+#ach12root #topSummaryBox > img { display:block; }
+#ach12root #topSummaryBoxContent { overflow:hidden; box-sizing:content-box; }
+#ach12root #topSummaryAchievements img { vertical-align:top; }
+#ach12root #topSummaryAchievements .achBar { height:12px; line-height:0; font-size:0; margin-top:2px; }
+#ach12root #topSummaryAchievements .achBar img { display:inline-block; }
+#ach12root .achieveUnlockTime { float:right; }
+#ach12root .achieveRowGap { clear:left; height:11px; line-height:0; font-size:0; }
+#ach12root .achieveGroupGap { clear:both; height:33px; }
+#ach12root .achieveTxtHolder > img.bgimg { display:block; }
+#ach12root .achieveHiddenTxt { color:#898989; }
+#ach12root #ach12foot { clear:both; }
+/* global-stats mode: rows use the 2012 global achievements layout (768px bar, percent at the right edge) */
+#ach12root #personalAchieve.glob .achieveTxtHolder { width:768px; }
+#ach12root #personalAchieve.glob .achieveFill { position:absolute; top:2px; left:2px; width:764px; height:62px; z-index:10; }
+#ach12root #personalAchieve.glob .achieveFillCover { position:absolute; top:2px; left:2px; width:764px; height:62px; z-index:20; font-size:0; line-height:0; white-space:nowrap; }
+#ach12root #personalAchieve.glob .achieveSurround { position:absolute; top:0; left:0; width:768px; height:66px; z-index:30; }
+#ach12root #personalAchieve.glob .achieveTxt { z-index:40; width:690px; }
+#ach12root #personalAchieve.glob .achievePercent { position:absolute; top:27px; left:716px; width:48px; text-align:right; color:#e1e1e1; font-size:11px; z-index:40; }
+#ach12root #personalAchieve:not(.glob) .achieveFill, #ach12root #personalAchieve:not(.glob) .achieveFillCover, #ach12root #personalAchieve:not(.glob) .achieveSurround, #ach12root #personalAchieve:not(.glob) .achievePercent { display:none; }
+#ach12root #personalAchieve.glob .achieveTxtHolder > img.bgimg { display:none; }
+#ach12root #globalHeaderTop, #ach12root #globalHeaderBottom { width:838px; height:4px; margin:0 0 0 3px; padding:0; line-height:0; font-size:0; }
+#ach12root #globalHeaderBottom { margin-bottom:15px; }
+#ach12root #globalHeaderContent { margin-left:3px; background-color:#2c2c2c; padding:5px 13px 5px 10px; width:815px; color:#898989; overflow:hidden; }
+#ach12root #globalHeaderContentRight { float:right; text-align:right; }
+#ach12root #globalHeaderContentLeft { padding-top:0; }
+#ach12root .wt { color:#e1e1e1; }
+#ach12root #globalHeader { display:none; }
+#ach12root #personalAchieve.glob #globalHeader { display:block; }
+#ach12root #ach12tog { font-size:12px; cursor:pointer; }
+#ach12root .achieveSectionHdr { clear:both; font-size:12px; color:#898989; padding:2px 0 8px 0; }
+#ach12root #personalAchieve { padding-left:16px; overflow:hidden; }
+#ach12root #footer { position:relative; text-align:left; width:958px; height:94px; font-size:10px; color:#777777; margin:0 auto; padding:6px 0 0 0; box-sizing:content-box; background:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/hub12/skin_1/footerBG.gif') no-repeat; }
+#ach12root #footerText { position:absolute; top:8px; left:120px; width:824px; margin:0; padding:0; }
+#ach12root #footerLogo { position:absolute; top:12px; left:16px; width:94px; margin:0; padding:0; }
+/* undo the Workshop/Greenlight #BG_top/#BG_bottom rules that community2012.css carries */
+#ach12root #BG_top { background:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/bg_top.gif') no-repeat 0 0 !important; width:958px; height:98px; margin:0 auto !important; position:relative; text-align:left; }
+#ach12root #BG_top h2 { padding:21px 0 0 12px !important; font-size:26px; color:#898989; }
+#ach12root #BG_top h1 { padding:0 0 5px 12px !important; font-size:26px; color:#e1e1e1; }
+#ach12root #BG_bottom { background:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/bg_bottom2.gif') repeat-y 0 0 !important; background-color:transparent !important; width:958px !important; margin:0 auto !important; text-align:left; }
+#ach12root #footer { margin:0 auto !important; background:url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ach12/footerBG.gif') no-repeat 0 0 !important; }
+#ach12root #footerText a { color:#777777; text-decoration:underline; }
+#ach12root #footerText, #ach12root #footerText * { color:#777777 !important; font-size:10px; }
+body.ach12 { background-position:0px -104px !important; }
+#ach12root .achieveHiddenBox { width:64px; height:64px; line-height:64px; text-align:center; font-size:22px; color:#898989; background:#3a3a3a; }
+#ach12root select { color:#ffffff; background:#2c2c2c; border:1px solid #5a5a5a; font-size:12px; max-width:240px; }
+#ach12root #showButton { border:solid #8ECAFC 1px; color:#8ECAFC; background:#2c2c2c; font-size:11px; cursor:pointer; padding:1px 8px; }
+#ach12root .smallForm { margin:0; padding:0; }
+#ach12root #tsblVal select { margin-top:-1px; }
+#ach12root #topSummaryAchievements .compareVal { color:#aa5555; display:inline-block; margin-top:4px; }
+#ach12root #tabs { width:auto; }
+#ach12root .topAvatarsLeft, #ach12root .topAvatarsRight { margin-bottom:6px; }
+#ach12root .achieveImgHolder .achieveHiddenBox { margin:0; }
+#ach12root .achieveTxt.withProgress { top:8px; }
+#ach12root .achievementProgressBar { width:250px; height:14px; margin:3px 8px 0 0; float:left; background-color:#3a3a3a; line-height:0; font-size:0; }
+#ach12root .achievementProgressBar img { display:block; }
+#ach12root .progressText { float:left; margin-top:3px; line-height:14px; font-size:11px; color:#e1e1e1; }
+#ach12root #achievementsSelector { padding:0 0 0 0; text-align:left; }
+#ach12root .tab a, #ach12root .tab a:hover { color:#ffffff; text-decoration:none; }
+/* archive-accurate links, selects and the Show button (global.css + playerstats_generic.css, 2011-2012) */
+#ach12root a, #ach12root a:visited, #ach12root a:active { color:#ebebeb; font-size:11px; text-decoration:none; }
+#ach12root a:hover { color:#ffffff; text-decoration:underline; }
+#ach12root .tab a, #ach12root .tab a:hover { color:#ffffff; font-size:12px; text-decoration:none; }
+#ach12root #topSummaryLeft a, #ach12root #topSummaryLeft a:hover, #ach12root #topSummaryLeft a:visited { font-size:12px; }
+#ach12root select { font-size:11px; background-color:#1a1a1a; color:#ffffff; border:1px solid #767676; max-width:none; margin:0; padding:0; }
+#ach12root input { background-color:#1a1a1a; color:#909090; border:solid 1px #707070; position:relative; top:3px; font-size:13.3333px; padding:1px 6px; cursor:default; }
+#ach12root #showButton { border:solid #8ECAFC 1px; color:#8ECAFC; font-size:13.3333px; padding:1px 6px; cursor:default; background-color:#1a1a1a; }
+#ach12root #tsblVal select { margin-top:0; }
+#ach12root .gameLogo { position:absolute; width:184px; height:69px; border:0; padding:0; margin:0; top:4px; left:4px; background:none; }
+#ach12root .gameLogo img { width:184px; height:69px; border:0; padding:0; margin:0; display:block; }
+#ach12root select { font-size:11px; background-color:#1a1a1a; color:#ffffff; border:1px solid #767676; padding:1px 2px; margin:0; max-width:none; }
+#ach12root { box-sizing:border-box; }
+#ach12root #showButton { top:0; vertical-align:middle; } #ach12root #ach12cmp { vertical-align:middle; }

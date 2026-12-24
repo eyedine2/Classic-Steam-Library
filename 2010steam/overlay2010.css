@@ -1,0 +1,87 @@
+/* In-game overlay (Shift+Tab), after the 2010 overlay. Applied only to the window titled "SP Overlay".
+   overlay2010.js builds the #ov10 layer; Steam's own overlay UI stays in the page, hidden, and is driven by it.
+   Sizes are in the pixels of Valve's 1128 by 636 "A Brand New Steam" overlay screenshot; the layer is zoomed to the window height.
+   Colours are the Steam 2014 client's own (steam.styles): Text 209,207,205  TextHover 229,226,223  Label 166,164,161  Label2 115,111,108
+   ButtonFace2 92,89,86  PropertySheetBG 74,72,70  ButtonBorder 112,109,105  InGame 140,179,89  Online 134,181,217. */
+
+* { font-family: Arial, Helvetica, sans-serif !important; transition: none !important; text-shadow: none !important; box-shadow: none !important; }
+
+/* Steam's own overlay UI: hidden, but still clickable from script */
+body.ov10on ._5WeQYVbKKuQ-,
+body.ov10on .XZEwe9qbRcY- { position: fixed !important; left: -9999px !important; top: 0 !important; width: 1px !important; height: 1px !important; overflow: hidden !important; opacity: 0 !important; pointer-events: none !important; }
+/* Dimming: the 2014 overlay's flat 43,43,43 at 38% */
+body.ov10on ._8ZdEUsSJfZk- { background: rgba(43,43,43,.376) !important; }
+
+#ov10 { position: fixed; left: 0; top: 0; height: 636px; z-index: 10; overflow: hidden; color: #D1CFCD; font-size: 8px; line-height: 1; transform-origin: 0 0; }
+#ov10 * { box-sizing: border-box; margin: 0; padding: 0; }
+#ov10 a { cursor: pointer; text-decoration: none; color: inherit; }
+#ov10 .topfade { position: absolute; left: 0; right: 0; top: 0; height: 424px; background: linear-gradient(to bottom, rgba(38,37,35,.55), rgba(38,37,35,0)); }
+#ov10 .botfade { position: absolute; left: 0; right: 0; bottom: 0; height: 92px; background: linear-gradient(to bottom, rgba(0,0,0,0), #000); }
+#ov10 .col { position: absolute; left: calc(50% - 357px); top: 0; width: 714px; height: 636px; }
+
+/* Top row */
+#ov10 .clock { position: absolute; left: 1px; top: 8.1px; font-size: 22px; color: #EAE9E6; white-space: nowrap; }
+#ov10 .clock small { font-size: 12.5px; color: #D1CFCD; }
+#ov10 .ret { position: absolute; left: 50%; top: 0; width: 300px; margin-left: -150px; text-align: center; }
+#ov10 .ret a { position: absolute; left: 0; right: 0; top: 7.9px; font-size: 8.5px; text-decoration: underline; color: #D1CFCD; }
+#ov10 .ret a:hover { color: #E5E2DF; }
+#ov10 .ret span { position: absolute; left: 0; right: 0; top: 18px; font-size: 7.5px; color: #A6A4A1; white-space: pre; }
+#ov10 .game { position: absolute; right: 2px; top: 8.1px; font-size: 22px; color: #EAE9E6; white-space: nowrap; text-align: right; }
+#ov10 .side { position: absolute; right: 1.5px; top: 38px; text-align: right; }
+#ov10 .side a { display: block; font-size: 8.5px; line-height: 16px; text-decoration: underline; color: #D1CFCD; white-space: nowrap; }
+#ov10 .side a:hover { color: #E5E2DF; }
+#ov10 .side .gap { height: 8px; }
+
+/* Detail panels: 233 by 169.5 at y 374, 7 apart; Valve's detailsbox gradient (0,0,0,240) to (32,32,32,220) */
+#ov10 .panels { position: absolute; left: 0; top: 374px; width: 714px; height: 169.5px; display: flex; gap: 7px; }
+#ov10 .p { position: relative; flex: 0 0 233px; height: 169.5px; background: linear-gradient(to bottom, rgba(0,0,0,.94), rgba(32,32,32,.86)); overflow: hidden; }
+#ov10 .p h3 { position: absolute; left: 11.5px; top: 12.6px; font-size: 18.7px; font-weight: 400; color: #D1CFCD; white-space: nowrap; }
+#ov10 .sm { position: absolute; font-size: 7.6px; color: #D1CFCD; white-space: nowrap; }
+#ov10 .have { left: 11px; top: 40px; }
+#ov10 .earned { left: 10.5px; top: 40px; }
+
+/* Steam buttons (steam.styles "Button": ButtonFace2 to PropertySheetBG, 1px ButtonBorder, cut corners) */
+#ov10 .btn { position: absolute; top: 140px; height: 16px; line-height: 17px; overflow: hidden; text-align: center; font-size: 8.7px; font-weight: 400; color: #D1CFCD; white-space: nowrap;
+  background: linear-gradient(to bottom, #5C5956, #4A4846); border: 1px solid #706D69; border-radius: 2px; }
+#ov10 .btn:hover { background: linear-gradient(to bottom, #696663, #52504D); color: #E5E2DF; }
+
+/* Friends */
+#ov10 .frd { position: absolute; width: 104px; height: 28px; display: block; }
+#ov10 .frd.c0 { left: 11px; } #ov10 .frd.c1 { left: 122px; } #ov10 .frd.r0 { top: 57px; } #ov10 .frd.r1 { top: 94px; }
+#ov10 .av { position: absolute; left: 0; top: 0; width: 28px; height: 28px; }
+#ov10 .av img { position: absolute; left: 2.8px; top: 2.8px; width: 22.4px; height: 22.4px; }
+#ov10 .av img.frm { left: 0; top: 0; width: 28px; height: 28px; }
+#ov10 .tx { position: absolute; left: 34.7px; top: 2.4px; width: 70px; font-size: 7.8px; line-height: 8.33px; }
+#ov10 .tx b, #ov10 .tx em { display: block; font-weight: 400; font-style: normal; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; height: 8.33px; }
+#ov10 .tx b { display: flex; }
+#ov10 .tx b u { text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 0 1 auto; }
+#ov10 .tx .dd { flex: none; width: 0; height: 0; margin: 3px 0 0 4px; border-left: 2.5px solid transparent; border-right: 2.5px solid transparent; border-top: 3px solid currentColor; }
+#ov10 .frd.ig .tx { color: #8CB359; }
+#ov10 .frd.on .tx { color: #86B5D9; }
+
+/* News */
+#ov10 .nw { position: absolute; left: 11px; right: 11px; display: block; }
+#ov10 .nw.i0 { top: 39.6px; } #ov10 .nw.i1 { top: 71.3px; } #ov10 .nw.i2 { top: 103px; }
+#ov10 .nw b { display: block; font-size: 10.5px; line-height: 10.5px; font-weight: 700; color: #E5E2DF; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#ov10 .nw:hover b { text-decoration: underline; }
+#ov10 .nw span { display: block; margin-top: 2.9px; font-size: 7.5px; line-height: 7.5px; color: #5C5956; white-space: nowrap; }
+
+/* Achievements */
+#ov10 .bar { position: absolute; left: 10px; top: 54.2px; width: 212px; height: 12.8px; border: 1px solid #A6A4A1; }
+#ov10 .bar i { position: absolute; left: 2.8px; top: 2.6px; bottom: 2.6px; background: #A6A4A1; }
+#ov10 .ai { position: absolute; top: 74px; width: 100px; height: 60px; }
+#ov10 .ai.a0 { left: 10.5px; } #ov10 .ai.a1 { left: 115.5px; }
+#ov10 .ai img { position: absolute; left: 0; top: 0; width: 45px; height: 45px; }
+#ov10 .ai .cap { position: absolute; left: 52px; top: 18.5px; font-size: 7.9px; color: #736F6C; white-space: nowrap; }
+#ov10 .ai .nm { position: absolute; left: 0; top: 48.4px; width: 100px; font-size: 7.8px; text-transform: uppercase; color: #D1CFCD; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Taskbar */
+#ov10 .logo { position: absolute; left: 0; top: 582px; width: 141px; height: auto; }
+#ov10 .tb { position: absolute; top: 588.8px; font-size: 9px; font-weight: 700; text-transform: uppercase; color: #A6A4A1; white-space: nowrap; }
+#ov10 .tb:hover { color: #D1CFCD; }
+#ov10 .vf { position: absolute; right: 43px; top: 583px; width: 120px; height: 24px; display: block; }
+#ov10 .vf span { position: absolute; right: 0; white-space: nowrap; text-align: right; }
+#ov10 .vf-t { top: 0; font-size: 7.8px; color: #D1CFCD; }
+#ov10 .vf:hover .vf-t { color: #E5E2DF; }
+#ov10 .vf-n { top: 12px; font-size: 8px; color: #736F6C; }
+#ov10 .vf-av { position: absolute; right: 10px; top: 583px; width: 28px; height: 28px; }

@@ -1,0 +1,7 @@
+﻿/* the client's own hover menus (real windows, so they show above the web page; the menu drawn inside the main window was clipped by it) in the 2014 SuperNavMenu look:
+   dd_texture carbon, 1px black edge left/right/bottom, padding 8; items 14px uppercase with 4px padding, hover/selected rgb(84,146,205) (steam.styles) */
+html, body, #popup_target { background: transparent !important; }
+.PP7LM0Ow1K5qkR8WElLpt { background: transparent !important; box-shadow: none !important; border: 0 !important; border-radius: 0 !important; min-width: 0 !important; }
+._2EstNjFIIZm_WUSKm5Wt7n { background: url("images/dd_texture.png") repeat !important; padding: 0 8px 1px !important; border: 1px solid #000 !important; border-top: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.contextMenuItem { font: 14px/16px Arial, Helvetica, sans-serif !important; text-transform: uppercase !important; padding: 4px !important; height: auto !important; color: #A6A4A1 !important; background: transparent !important; white-space: nowrap; }
+.contextMenuItem:hover, .contextMenuItem.Focused, .contextMenuItem.active { color: rgb(84,146,205) !important; background: transparent !important; }

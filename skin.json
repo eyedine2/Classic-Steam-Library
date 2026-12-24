@@ -1,5 +1,28 @@
 {
     "Conditions": {
+        "2010 Theme": {
+            "default": "no",
+            "description": "Steam's 2010 look (a skin by Qaspiel-DEV, in 2010steam/): library, store, community, overlay",
+            "values": {
+                "no": {},
+                "yes": {
+                    "TargetJs": {
+                        "affects": [".*"], "src": "2010steam/loader.js"
+                    },
+                    "TargetCss": {
+                        "affects": ["^https?://(store\\.steampowered|steamcommunity)\\.com/"], "src": "2010steam/webkit.css"
+                    }
+                }
+            }
+        },
+        "2010 Game page colour base": {
+            "default": "yes",
+            "description": "2010 skin: the dark coloured layer behind the game page art",
+            "values": {
+                "yes": {},
+                "no": { "TargetCss": { "affects": ["^Steam$"], "src": "2010steam/options/nobase.css" } }
+            }
+        },
         "2015 Theme": {
             "default": "no",
             "description": "Bluer but still old",
@@ -18,6 +41,18 @@
         }
     },
     "Configuration": [
+        {
+            "Name": "2010 Theme",
+            "ToolTip": "Steam's 2010 look instead of 2013/2015 (library, store, community, overlay)",
+            "Type": "CheckBox",
+            "Value": false
+        },
+        {
+            "Name": "2010 Game page colour base",
+            "ToolTip": "2010 skin: the dark coloured layer behind the game page art",
+            "Type": "CheckBox",
+            "Value": true
+        },
         {
             "Name": "2015 Theme",
             "ToolTip": "Bluer but still old",
