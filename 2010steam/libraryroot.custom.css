@@ -4485,12 +4485,17 @@ html[data-st11icons="off"] #st11view .st11ph.g .fr { display: none !important; }
 html.st11small .d6lC1DgobB8- { height: 56px; }
 html.st11small .XE0-5ReyAJc- { background-position: left -56px; padding-top: 0; }
 html.st11small .jsz9DAW75D8- { border: 1px solid #4d4b48; border-radius: 2px; box-sizing: border-box; margin: 0; background: linear-gradient(to bottom, rgba(23,22,20,0), #171614 150px), #171614 !important; }
-html.st11small .jMO7czlJARs- { top: -28px; left: 132px; width: min(160px, calc(100% - 140px)); height: 24px; background: rgba(20,20,20,0.6); border: 1px solid #4d4b48; box-sizing: border-box; }
-html.st11small #st11show { display: flex !important; top: 33px !important; left: 14px !important; }
 html.st11small .jMO7czlJARs-, html.st11small .jMO7czlJARs- * { visibility: visible !important; }
-html.st11small .jMO7czlJARs- input { font-size: 12px; font-style: italic; color: #d1cfcd; }
 html.st11small .XE0-5ReyAJc- { padding-bottom: 9px; }
 html.st11small #st11sub { display: none !important; }
 html.st11small #st11show .sl { display: none; }
-html.st11small #st11show { font-size: 12px !important; gap: 4px !important; }
-html.st11small #st11show .sv { color: #D1CFCD; text-shadow: 0 0 4px rgba(243,243,243,0.55); }
+html.st11small .S6nGVtyaaOo-.ytSNyYnMij4- { margin-right: 0 !important; padding-left: 1px !important; padding-right: 1px !important; }
+/* 2014 gamespage_mini.layout: the search (magnifier icon + an 80px entry, italic when empty, no box) sits on the LEFT at x=14, y=33, 17px high; the filter menu button is on the RIGHT (margin-right 11, y=31, 22px high), 14px uppercase with a glow */
+html.st11small .jMO7czlJARs- { top: -23px; left: 33px; width: 108px; height: 17px; background: none; border: 0; }
+html.st11small .jMO7czlJARs-::before { content: ""; position: absolute; left: -19px; top: -1px; width: 18px; height: 18px; background: url("images/sm_icon_button_search.png") no-repeat; }
+html.st11small .jMO7czlJARs-:hover::before { background-image: url("images/sm_icon_button_search_over.png"); }
+html.st11small .jMO7czlJARs- input { font-style: italic; color: #d1cfcd; font-size: 14px; padding: 0 0 0 4px; height: 17px; line-height: 17px; }
+html.st11small #st11show { left: auto !important; right: 11px !important; top: 31px !important; height: 22px !important; font-size: 14px !important; }
+html.st11small #st11show .sv { text-shadow: 0 0 3px rgba(243,243,243,0.6); }
+html.st11small #st11show { display: flex !important; gap: 4px !important; }
+html.st11small #st11show .sv { color: #D1CFCD; }

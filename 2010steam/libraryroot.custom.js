@@ -310,7 +310,7 @@ if (document.title == 'Steam') {
 // 2010 SHOW dropdown above the left sidebar: All Games / Recently Played / Ready to Play. It drives Steam's own two toggle buttons (sort by recent, ready to play), which stay hidden.
 (function () {
   if (document.title !== 'Steam' && document.title !== 'Steam Games List') return;
-  var opts = [['All Games', 0, 0], ['Recently Played', 1, 0], ['Installed', 0, 1]], dd = document.createElement('div'), menu = document.createElement('div');
+  var opts = [['All Games', 0, 0, 1], ['Recently Played', 1, 0, 1], ['Installed', 0, 1, 1], ['Media', 0, 0, 8192], ['Tools', 0, 0, 4]], smApplied, dd = document.createElement('div'), menu = document.createElement('div');
   dd.id = 'st11show'; dd.innerHTML = '<span class="sl">SHOW</span><span class="sv"></span><i></i>';
   menu.id = 'st11showmenu'; menu.innerHTML = opts.map(function (o, i) { return '<div data-i="' + i + '">' + o[0] + '</div>'; }).join('');
   document.body.appendChild(dd); document.body.appendChild(menu);
@@ -321,7 +321,13 @@ if (document.title == 'Steam') {
   function refresh() {
     // Small Mode: the 2014 mini games list had its filter menu as a plain button (ALL GAMES / RECENT / INSTALLED) with no SHOW label
     var small = document.documentElement.classList.contains('st11small'), nm = function (k) { return small && k === 1 ? 'Recent' : opts[k][0]; };
-    dd.querySelector('.sv').textContent = nm(idx).toUpperCase(); [].forEach.call(menu.children, function (c, k) { c.classList.toggle('on', k === idx); c.textContent = nm(k); });
+    // Media and Tools are only in the Small Mode menu (the big window has the GAMES / MEDIA / TOOLS headings); leaving Small Mode goes back to All Games
+    if (!small && idx > 2) { idx = 0; window.__st11show = 0; localStorage.setItem('st11_show', 0); }
+    if (!small) smApplied = undefined;
+    else if (smApplied !== opts[idx][3]) {  // the mini list follows Steam's app-type filter (1 games, 4 tools, 8192 soundtracks)
+      try { var uo = window.opener.uiStore; [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384].forEach(function (k) { uo.SelectCollectionsAppFilterOption(0, k, false); }); uo.SelectCollectionsAppFilterOption(0, opts[idx][3], true); smApplied = opts[idx][3]; } catch (e) { }
+    }
+    dd.querySelector('.sv').textContent = nm(idx).toUpperCase(); [].forEach.call(menu.children, function (c, k) { c.classList.toggle('on', k === idx); c.textContent = nm(k); c.style.display = (k > 2 && !small) ? 'none' : ''; });
     var s = state(), b = btns();  // keep Steam's own two toggles in step with the choice (they filter the sidebar list)
     if (s && !refresh.busy && (s[0] !== opts[idx][1] || s[1] !== opts[idx][2])) { refresh.busy = 1; if (s[0] !== opts[idx][1]) b[0].click(); if (s[1] !== opts[idx][2]) b[1].click(); setTimeout(function () { refresh.busy = 0; }, 600); }
   }
@@ -916,6 +922,28 @@ document.addEventListener('scroll', function () {
 			}
 			if (e.appid) for (i = 0; i < rows.length; i++) if (!rows[i].bIsCollection && rows[i].appOverview.appid == e.appid) return i;
 			return -1;
+		};
+		// Up/Down, Page Up/Down, Home and End must only land on games: Steam also stops on the group headers (TODAY, 2019, ...), which opens that group's page
+		var odi = inst.DelayedSelectIndex;
+		inst.DelayedSelectIndex = function (i, where) {
+			var rows = this.visibleRows, n = rows ? rows.length : 0, dir = where === 'end' ? -1 : 1, j = i;
+			if (n && rows[i] && rows[i].bIsCollection) {
+				while (j >= 0 && j < n && rows[j].bIsCollection) j += dir;
+				if (j < 0 || j >= n) { j = i; while (j >= 0 && j < n && rows[j].bIsCollection) j -= dir; }
+				if (j < 0 || j >= n) return;
+				i = j;
+			}
+			return odi.call(this, i, where);
+		};
+		inst.SelectFirstRow = function () {
+			var rows = this.visibleRows, i = 0; if (!rows || !rows.length) return;
+			while (i < rows.length && rows[i].bIsCollection) i++;
+			this.SelectIndex(i < rows.length ? i : 0);
+		};
+		inst.SelectLastRow = function () {
+			var rows = this.visibleRows, i; if (!rows || !rows.length) return;
+			i = rows.length - 1; while (i > 0 && rows[i].bIsCollection) i--;
+			this.SelectIndex(i);
 		};
 		// Steam re-centres the selected row whenever the sort or filter changes; in Tools and Media that threw the list far down after choosing SHOW > Recently Played
 		inst.__st11 = 1; refresh(inst);
