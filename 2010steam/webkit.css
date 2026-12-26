@@ -1,0 +1,785 @@
+/* No-flash gate: hidden until storehdr2011.js sets [data-st11r] (it always does, and a 2.8s animation reveals it if scripts fail). Only Steam site pages (html.responsive). */
+@keyframes st11fs { to { visibility: visible; } }
+html.responsive:not([data-st11r]) { background-color: #1b1b1b !important; }
+html.responsive:not([data-st11r]) > body { visibility: hidden; animation: st11fs 0s linear 2.8s forwards; }
+footer#footer:not(.st11f) { visibility: hidden; }
+/* Client */
+
+.messagelist_MessageListPage_1N7O3 {
+    background: linear-gradient(to top, #1A1917 30%, rgb(56,54,53) 70%) !important;
+}
+
+.image_GameImage_2It5b.image_IsBlur_2lGtR {
+    display: none;
+}
+
+.messagelist_MessageListScroll_2RW7G {
+    margin-top: 15px;
+}
+
+/* Global */
+
+* {
+  	font-family: Arial, Helvetica, sans-serif !important;
+}
+
+a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.underlinedLink:hover, .weblink a:hover {
+  	color: #ebebeb !important;
+  	text-decoration: underline !important;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar-thumb {
+	background-color: rgb(92,89,86) !important;
+	border-left: 2px solid transparent !important;
+	border-right: 2px solid transparent !important;
+	border-top: 0px !important;
+	border-bottom: 0px !important;
+	background-image: url("images/webkit_scrollbar_thumb.png") !important;
+	background-repeat: no-repeat !important;
+	background-position: center !important;
+	border-radius: 3.5px !important;
+	min-height: 21px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background-color: rgb(105,102,99) !important;
+	border-left: 2px solid transparent !important;
+	border-right: 2px solid transparent !important;
+	border-top: 0px !important;
+	border-bottom: 0px !important;
+	background-image: url("images/webkit_scrollbar_thumb.png") !important;
+	background-repeat: no-repeat !important;
+	background-position: center !important;
+	border-radius: 3.5px !important;
+}
+
+::-webkit-scrollbar {
+	width: 17px !important;
+}
+
+::-webkit-scrollbar-track {
+	display: block !important;
+	background-image: linear-gradient(to bottom, rgb(77,75,72) 0px, transparent 200px) !important;
+	background-repeat: no-repeat;
+	border-left: 2px solid transparent;
+	border-radius: 3.5px !important;
+	border-right: 2px solid transparent;
+}
+
+::-webkit-scrollbar-button:single-button {
+	display: block !important;
+	height: 24px !important;
+	width: 17px !important;
+	background-repeat: no-repeat !important;
+	background-position: center !important;
+	border-radius: 3.5px !important;
+	background-clip: content-box;
+	border: 2px solid transparent;
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement {
+	background-image: url("images/webkit_scrollbar_up.png");
+	background-color: rgb(92,89,86);
+}
+
+::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+	background-image: url("images/webkit_scrollbar_up_hover.png");
+	background-color: rgb(105,102,99);
+}
+
+::-webkit-scrollbar-button:single-button:vertical:increment {
+	background-image: url("images/webkit_scrollbar_down.png");
+	background-color: rgb(92,89,86);
+}
+
+::-webkit-scrollbar-button:vertical:single-button:increment:hover {
+	background-image: url("images/webkit_scrollbar_down_hover.png");
+	background-color: rgb(105,102,99);
+}
+
+
+/*=============
+===COMMUNITY===
+=============*/
+
+/*==Discussions Page==*/
+
+body {
+	background: #262627 !important;
+}
+
+.discussionSearchTextContainer {
+  	background-image: url(https://web.archive.org/web/20131118022222im_/http://cdn.steamcommunity.com/public/images/sharedfiles/ig/searchbox_workshop_bg_wide_blue.png);
+}
+
+.game_page_background.game {
+  	background-blend-mode: luminosity;
+  	background-color: #262627 !important;
+}
+
+.apphub_background {
+  	background-image: url( 'https://web.archive.org/web/20140301024027im_/http://cdn.steamcommunity.com/public/images/groups/group_page_background.png' ) !important;
+  	background-repeat: repeat-x;
+  	background-position: center top;
+  	background-color: #262627;
+  	background-size: auto;
+  	background-attachment: inherit;
+}
+
+/* Discussions leftcol */
+
+.discussions_page {
+  	background-image: url( 'https://community.cloudflare.steamstatic.com/public/images/groups/group_content_background.png');
+	background-repeat: no-repeat;
+	background-position: top center;
+}
+
+.group_content.bottomless {
+  	background: url( 'https://web.archive.org/web/20131118022223im_/http://cdn.steamcommunity.com/public/images/groups/group_content_topbackground.png' ) top left no-repeat;
+}
+
+.grouppage_content_area h2, a.large_title, h2.large_title {
+  	color: #529cde;
+  	font-size: 24px;
+  	padding: 0;
+  	text-decoration: none;
+}
+
+.steam_discussions_intro {
+  	color: #989898;
+}
+
+/* Discussions rightcol */
+
+.rightbox_header, .rightbox_footer {
+  	background-image: url( 'https://community.cloudflare.steamstatic.com/public/images/groups/rightcol_box_topbtm.png' ) !important;
+	background-repeat: no-repeat;
+}
+
+.rightbox {
+  	background-color: transparent !important;
+  	background-image: url( 'https://community.cloudflare.steamstatic.com/public/images/groups/rightcol_box_repeat.png' ) !important;
+	background-repeat: repeat-y;
+}
+
+.rightbox_list_header, .rightbox_content_header {
+  	color: #676765;
+}
+
+.rightbox .rule {
+  	width: 100%;
+  	background-color: #333;
+}
+
+/* Discussions header */
+
+.discussions_header {
+  	border-bottom: 5px solid #364862;
+}
+
+.group_tab, .group_tab:hover {
+  	margin-right: 3px !important;
+  	background-color: #444444 !important;
+  	line-height: 26px !important;
+  	border-top-left-radius: 3px !important;
+  	border-top-right-radius: 3px !important;
+	color: #dadada !important;
+	height: auto !important;
+	margin-top: 10px;
+}
+
+.group_tab.active {
+  	line-height: 34px;
+  	color: #ffffff;
+  	padding: 0 14px;
+  	margin-top: 0;
+  	border: 1px solid #57739d;
+  	border-bottom: none !important;
+  	background-color: #364862 !important;
+  	background-image: url( 'https://web.archive.org/web/20131118022223im_/http://cdn.steamcommunity.com/public/images/groups/tab_blue_active.png' );
+	background-repeat: repeat-x;
+	background-position: top center;
+	height: 35px !important;
+}
+
+.group_tab.active > span {
+  	background: none;
+  	padding: 0;
+  	border-radius: 0;
+}
+
+/* "Game Forums" Tab */
+
+.discussions_game_browseoption {
+  	background-color: #303031;
+  	border-radius: 3px;
+}
+
+.discussions_game_header, .forum_topic, .discussions_game_footer {
+  	background-color: #2f2f30;
+}
+
+.forum_topic:hover {
+  	background-color: #3c3c3d;
+}
+
+.forum_topic_op, .forum_topic:hover .forum_topic_op {
+  	color: #717171;
+}
+
+.forum_topic_lastpost, .forum_topic:hover .forum_topic_lastpost {
+  	color: #969696;
+  	line-height: 48px;
+}
+
+.forum_topic_tooltip {
+  	background-color: #2f2f30;
+  	border: 1px solid #3c3c3d;
+}
+
+/* Forum imgs */
+
+.forum_topic_icon a img, .discussions_forumlist_icon img, .recent_game_discussions_unread_indicator img, .discussions_recentlyplayed img {
+  	filter: grayscale(0.5);
+}
+
+.forum_topic_reply_count img {
+  	filter: contrast(0);
+}
+
+.forum_topic_award_count {
+	display: none;
+}
+
+/*==Forum Page==*/
+
+/* Footer */
+
+#footer {
+  height: 78px;
+}
+
+#footerLogo img {
+  	filter: brightness(0.5) grayscale(1);
+}
+
+#footerText {
+  	color: #777;
+	font-size: 11px;
+	padding: 2px 0 0 113px;
+}
+
+#footer a {
+  	color: #777;
+  	text-decoration: underline;
+}
+
+.valve_links {
+  	margin: 0;
+}
+
+/* Apphub sections */
+
+.apphub_sectionTab.active > span {
+  	background: linear-gradient(to bottom, #445b7c 5%,#364963 95%);
+}
+
+.apphub_sectionTab.active, .apphub_sectionTab.active:hover {
+  	background: linear-gradient(to bottom, #57749e 5%,#364963 95%);
+}
+
+.apphub_sectionTab:hover {
+  	background: linear-gradient(to bottom, #57749e 5%,#364963 95%);
+}
+
+.apphub_sectionTabsHR {
+  	background: #364963;
+}
+
+.apphub_HeaderTop {
+  	background: url(https://steamcommunity-a.akamaihd.net/public/shared/images/apphubs/bg_hub_header.png);
+  	height: 78px;
+}
+
+.apphub_sectionTabs {
+  	bottom: 5px;
+}
+
+.apphub_OtherSiteInfo {
+  	right: 11px;
+}
+
+/* Blue buttons */
+
+.btnv6_blue_hoverfade,
+.btn_darkblue_white_innerfade {
+  	color: #fff !important;
+  	background: linear-gradient(to bottom, #57749e 5%,#364963 95%);
+}
+
+.btnv6_blue_hoverfade:hover,
+.btn_darkblue_white_innerfade:hover {
+  	background: linear-gradient(to bottom, #688bb1 5%,#415877 95%) !important;
+}
+
+.btnv6_blue_hoverfade.btn_medium > span,
+.btn_darkblue_white_innerfade.btn_medium > span {
+  	background: linear-gradient(to bottom, #445b7c 5%,#364963 95%);
+}
+
+.btnv6_blue_hoverfade.btn_medium:hover > span,
+.btn_darkblue_white_innerfade.btn_medium:hover > span {
+  	background: linear-gradient(to bottom, #526d95 5%,#415877 95%) !important;
+}
+
+/* Forum leftcol */
+
+.forum_paging {
+  	background-color: #1c1c1d;
+  	color: #747474;
+	margin: 8px 0px;
+}
+
+/* Forum Rightcol */
+
+.rightbox_list_selection_background {
+  	background-image: url( 'https://web.archive.org/web/20140228191351im_/http://cdn.steamcommunity.com/public/images/groups/rightcol_option_selected.png' );
+}
+
+/* pagebtn */
+
+.pagebtn.disabled, .pagebtn.disabled:hover, a.pagebtn.disabled, a.pagebtn.disabled:hover {
+	border: 1px solid #333333;
+  	background-color: transparent;
+  	color: #333333;
+  	cursor: default;
+  	opacity: 1;
+}
+
+.pagebtn, a.pagebtn {
+  	display: inline-block;
+  	line-height: 24px;
+  	background-color: #000000;
+  	border: 1px solid #000000;
+  	color: #939393;
+}
+
+.pagebtn:not(.disabled):hover, a.pagebtn:not(.disabled):hover {
+  	background-color: #97C0E3 !important;
+  	border-color: #97C0E3 !important;
+  	color: #3C3D3E !important;
+  	text-decoration: none !important;
+}
+
+.forum_paging_pagelink.active, .forum_paging_controls .commentthread_pagelink.active {
+  	color: #747474;
+}
+
+/*==Forum Thread Page==*/
+
+/* Thread lefcol */
+
+/* Thread Breadcrumbs */
+
+.forum_breadcrumbs, .forum_breadcrumbs a {
+  	color: #9b9b9b;
+  	font-size: 14px;
+}
+
+/* OP And replies */
+
+.forum_op {
+  	position: relative;
+  	border: 1px solid #45484c;
+  	border-radius: 3px;
+  	background-color: #262627;
+  	background-image: url( 'https://web.archive.org/web/20131119201149im_/http://cdn.steamcommunity.com/public/images//skin_1/forum_op_gradient.png?v=2' );
+	box-shadow: none;
+}
+
+.forumtopic_comments .commentthread_comment {
+  	background-color: #343435;
+  	color: #898989;
+  	border: 1px solid #3d3d3e;
+	box-shadow: none;
+}
+
+.forum_comment_permlink a {
+  	color: #535354;
+}
+
+.commentthread_comment_text {
+  	font-size: 14px;
+}
+
+.forumtopic_comments .commentthread_comment_text {
+  	color: #ccc !important;
+}
+
+/* Avatar Borders */
+
+.playerAvatar {
+  	padding: 3px;
+  	border-radius: 3px;
+}
+
+.playerAvatar.online {
+  	background: linear-gradient(to bottom, #7bafd6 5%,#506d92 95%);
+}
+
+/* Thread Rightcol */
+
+.topicstats_label {
+  	color: #494947;
+}
+
+.topicstats_value {
+  	color: #82827e;
+}
+
+/*==Screenshots Page==*/
+
+/* Section Filter */
+
+.apphub_SectionFilter {
+  	margin-top: 8px;
+  	background-color: rgba( 0, 0, 0, 0.2 );
+  	border: 1px solid #364050;
+  	height: 46px;
+}
+
+.apphub_HeaderBottomBG {
+  	background: url('https://web.archive.org/web/20131104163049im_/http://cdn.steamcommunity.com/public/shared/images/apphubs/bg_filter_blue.png') no-repeat top center;
+  	z-index: 0;
+}
+
+.apphub_SectionFilterLabel {
+  	color: #58759f;
+}
+
+.filterselect {
+  	background: #7095ca !important;
+  	border: 1px solid #79a1db !important;
+  	color: white !important;
+}
+
+.filterselect_options {
+  	background: #7095ca !important;
+  	border: 1px solid #79a1db !important;
+}
+
+.appHubSearchTextInput {
+  	background-color: #1a1a1a !important;
+  	color: #909090 !important;
+  	border: 1px solid #707070 !important;
+}
+
+/* Cards */
+
+.apphub_Card {
+  	background-color: #1b1b1b;
+  	border: 1px solid #343434;
+  	box-shadow: 2px 2px 2px rgba(0,0,0,0.4);
+}
+
+.apphub_Card.interactable:hover {
+  	border: 1px solid #97c0e3;
+}
+
+.apphub_CardContentAuthorBlock.tall {
+  	border: none;
+  	background-color: #3e3d3d;
+}
+
+.apphub_Card.interactable:hover .apphub_CardContentAuthorBlock {
+  	background-color: #494949;
+}
+
+.apphub_CardContentType {
+  	background-color: #282B31CF;
+  	background-image: none;
+	font-weight: bold;
+}
+
+/* Awards tooltip begone */
+
+.review_award_aggregated {
+  	display: none !important;
+}
+
+/*=="All" Page==*/
+
+.apphub_StoreInfoHeader {
+  	background-image: url( 'https://community.cloudflare.steamstatic.com/public/images/apphubs/bg_gameinfo.png' );
+  	position: relative;
+}
+
+.apphub_CardContentMain .UserReviewCardContent_Footer .gradient {
+  filter: grayscale(1);
+}
+
+/*=="Guides" Page==*/
+/* ===== 2010-2011 store look (added) ===== */
+body.v6.app, body.v6.app .page_content, .v6.app .responsive_page_template_content { font-family: Arial, Helvetica, sans-serif !important; }
+body.v6.app { background-color:#1b1b1b !important; }
+body.v6.app .page_content_ctn { background: transparent; }
+body.v6.app *:not(video):not(img) { border-radius: 0 !important; }
+body.v6.app .apphub_AppName, body.v6.app .page_title_area .apphub_AppName { display:inline-block; background:#000; color:#fff; font:26px Arial,Helvetica,sans-serif !important; padding:2px 8px 4px; text-shadow:none; letter-spacing:0; }
+body.v6.app .breadcrumbs, body.v6.app .breadcrumbs a { color:#c6c6c6 !important; font-size:12px; text-shadow:none; }
+body.v6.app .highlight_ctn { background:#000 !important; border:1px solid #3a3a3a; box-shadow:none !important; padding:16px 16px 12px !important; margin-bottom:16px; }
+body.v6.app .highlight_overflow { background:#000; }
+body.v6.app #highlight_player_area { background:#000; }
+body.v6.app .highlight_strip_item { background:#000; border:0; margin-right:4px; opacity:.85; }
+body.v6.app .highlight_strip_item.focus, body.v6.app .highlight_strip_item.selected { outline:2px solid #fff; opacity:1; }
+body.v6.app .game_description_snippet, body.v6.app .game_area_description, body.v6.app .glance_ctn_responsive_left { color:#8f8f8f !important; font-size:13px; line-height:1.4; }
+body.v6.app .glance_details, body.v6.app .release_date, body.v6.app .dev_row { color:#8f8f8f; }
+body.v6.app .glance_details a, body.v6.app .dev_row a { color:#fff !important; }
+body.v6.app .game_area_purchase_game, body.v6.app .game_area_purchase_game_dropdown_subscription { background:#1c1c1c !important; border:1px solid #333; box-shadow:none !important; }
+body.v6.app .game_area_purchase_game h1, body.v6.app .game_area_purchase_game h2 { color:#fff !important; font:bold 20px Arial,sans-serif !important; text-shadow:none; }
+body.v6.app .game_area_purchase_game .game_purchase_action_bg, body.v6.app .game_purchase_action { background:transparent !important; }
+body.v6.app .game_area_purchase_platform .platform_img { opacity:.6; }
+body.v6.app .home_page_content h2, body.v6.app .block_header, body.v6.app .page_content .game_page_autocollapse_ctn h2 { background:linear-gradient(#5a5a5a,#2c2c2c) !important; color:#ddd !important; font:bold 12px Arial,sans-serif !important; text-shadow:0 1px 0 #000; padding:6px 16px; border:0; }
+body.v6.app .block, body.v6.app .game_page_background .rightcol .block, body.v6.app .block_content { background:#1b1b1b !important; border:1px solid #333; box-shadow:none; }
+body.v6.app .btn_green_steamui, body.v6.app .btn_addtocart .btn_green_steamui, body.v6.app .btn_addtocart a { background:linear-gradient(#a3d33f,#4c8a1c) !important; border:1px solid #2f5a10; color:#fff !important; text-shadow:0 1px 0 rgba(0,0,0,.5); box-shadow:none !important; }
+body.v6.app .btn_green_steamui span { background:transparent !important; color:#fff !important; }
+body.v6.app .btn_blue_steamui, body.v6.app .btn_medium, body.v6.app .btnv6_blue_hoverfade { background:linear-gradient(#6e6e6e,#3a3a3a) !important; border:1px solid #222; color:#fff !important; box-shadow:none !important; }
+body.v6.app .btn_blue_steamui span, body.v6.app .btnv6_blue_hoverfade span { background:transparent !important; color:#fff !important; }
+body.v6.app a { color:#fff; }
+body.v6.app .game_page_background .page_content a:hover { text-decoration:underline; }
+body.v6.app .highlight_strip_scroll { background:#000; }
+body.v6.app .slider_ctn .slider .handle { background:#444; }
+body.v6.app .slider_ctn .slider { background:#222; }
+body.v6.app .game_page_background { background-color:transparent; }
+body.v6.app .rightcol, body.v6.app .leftcol { color:#8f8f8f; }
+/* ===== 2010-2011 store home (added; home only) ===== */
+body.v6.no_home_gutter { background:#000 linear-gradient(#3b3a38 0,#393836 70px,#31302e 110px,#1e1e1e 190px,#080808 290px,#000 390px) no-repeat !important; }
+body.v6.no_home_gutter .responsive_page_frame, body.v6.no_home_gutter .responsive_page_content, body.v6.no_home_gutter .page_content_ctn { background:transparent !important; font-family:Arial,Helvetica,sans-serif !important; }
+body.v6.no_home_gutter *:not(video):not(img) { border-radius:0 !important; box-shadow:none; }
+body.v6.no_home_gutter .carousel_container, body.v6.no_home_gutter .home_page_content, body.v6.no_home_gutter .home_pagecontent_ctn { background:transparent !important; }
+body.v6.no_home_gutter .carousel_items, body.v6.no_home_gutter .carousel_items.store_capsule_container, body.v6.no_home_gutter .home_ctn, body.v6.no_home_gutter .tab_content, body.v6.no_home_gutter .store_capsule, body.v6.no_home_gutter .home_content_item { background:#262626 !important; border:1px solid #3a3a3a; }
+body.v6.no_home_gutter .home_page_content h2, body.v6.no_home_gutter .home_page_content h3, body.v6.no_home_gutter .home_title, body.v6.no_home_gutter .home_section_title, body.v6.no_home_gutter .block_title { background:linear-gradient(#3a4a5a,#222c36) !important; color:#fff !important; font:bold 12px Arial,sans-serif !important; padding:6px 16px; border:0; text-shadow:none; }
+body.v6.no_home_gutter .discount_pct, body.v6.no_home_gutter .discount_block .discount_pct { background:#4c6b22 !important; color:#beee11 !important; }
+body.v6.no_home_gutter .discount_final_price, body.v6.no_home_gutter .discount_prices, body.v6.no_home_gutter .discount_original_price { background:#000 !important; }
+body.v6.no_home_gutter .tab_item, body.v6.no_home_gutter .tab_item_content { background:#262626 !important; color:#ddd; border-bottom:1px solid #3a3a3a; }
+body.v6.no_home_gutter a { color:#fff; }
+body.v6.no_home_gutter #store_nav_area, body.v6.no_home_gutter .store_nav_bg { background:#4a4a4a !important; border:0; }
+body.v6.no_home_gutter .tab_item_name, body.v6.no_home_gutter .tab_item_top_tags, body.v6.no_home_gutter .tab_item_details { color:#ccc !important; font-size:12px; }
+/* ===== 2010-2011 store game page: 940px client layout (added) ===== */
+body.v6.app { background:#000 linear-gradient(#3b3a38 0,#393836 70px,#31302e 110px,#1e1e1e 190px,#080808 290px,#000 390px) no-repeat !important; }
+body.v6.app .game_page_background, body.v6.app .page_content_ctn, body.v6.app .responsive_page_frame, body.v6.app .responsive_page_content { background-color:transparent !important; }
+body.v6.app .page_content, body.v6.app .page_title_area, body.v6.app .page_content_ctn > .page_content { width:940px !important; max-width:940px !important; margin-left:auto !important; margin-right:auto !important; box-sizing:border-box; }
+body.v6.app .page_title_area .breadcrumbs { width:940px; margin:0 auto; }
+body.v6.app .apphub_HeaderStandardTop { width:940px !important; margin:0 auto !important; }
+body.v6.app .game_highlights { width:940px !important; display:flex; background:#000; border:1px solid #3a3a3a; box-sizing:border-box; margin:0 auto 16px; padding:0; }
+body.v6.app .game_highlights .highlight_ctn { width:616px !important; flex:0 0 616px; border:0 !important; background:#000 !important; box-sizing:border-box; padding:16px 0 12px 16px !important; margin:0 !important; float:none !important; }
+body.v6.app .game_highlights .rightcol { width:308px !important; flex:0 0 308px; float:none !important; margin:0 0 0 14px !important; padding:16px 16px 0 0; box-sizing:border-box; }
+body.v6.app .game_highlights .rightcol .game_header_image_ctn img, body.v6.app .game_highlights .rightcol img.game_header_image_full { width:100% !important; height:auto !important; }
+body.v6.app .leftcol, body.v6.app .page_content .leftcol { width:616px !important; float:left; }
+body.v6.app .rightcol, body.v6.app .page_content .rightcol { width:308px !important; float:right; margin-left:14px; }
+body.v6.app .block_content, body.v6.app .block_content_inner { background-color:#1b1b1b; }
+/* let the game's own background art show behind the top of the page */
+body.v6.app .page_top_area .block, body.v6.app .page_top_area, body.v6.app .game_background_glow { background:transparent !important; border:0 !important; }body.v6.app img.gameTexture, body.v6.app img.gameColor, body.v6.app .game_page_background_ctn { display:none !important; }
+body.v6.app .game_background_lighten { display:none !important; }
+
+/* tighten the gap between the menu bar and the breadcrumb, as in the 2010 client */
+body.v6.app .game_page_background { padding-top:0 !important; }
+body.v6.app #st11nav { margin-bottom:3px !important; }
+
+/* 2010 trailer/screenshot strip: chevron + thick outline come from Valve's original sprite (game_highlight_activethumb.png) */
+body.v6 .highlight_strip { overflow:visible !important; clip-path: inset(-12px 0 -2px 0); }
+body.v6 .highlight_strip_item { opacity:1 !important; margin:2px !important; border:0 !important; outline:0 !important; }
+body.v6 .highlight_strip_item.focus, body.v6 .highlight_strip_item.selected { outline:0 !important; border:0 !important; margin:2px !important; }
+body.v6 .highlight_strip_item.focus::after { content:''; position:absolute; left:0; top:-10px; width:116px; height:77px; background:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/game_highlight_activethumb.png) no-repeat; z-index:50; pointer-events:none; }
+body.v6 .highlight_strip_item.highlight_strip_movie::before { content:''; position:absolute; top:16px; left:42px; width:32px; height:32px; background:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/ico_game_highlight_video.png) no-repeat; z-index:40; pointer-events:none; }
+/* ===== 2010 buy box, Add to Cart, prices and discounts (values from the archived July 2010 stylesheet) ===== */
+body.v6 .game_area_purchase_game { position:relative; border:1px solid #4d4b49 !important; background:#262626 !important; font-size:12px; color:#898a8c; }
+body.v6 .game_area_purchase_game h1 { font-size:21px !important; color:#fff !important; font-weight:normal; }
+body.v6 .game_area_purchase_game b { font-weight:normal; color:#8bc53f; }
+body.v6 .game_area_purchase_game p.package_contents { color:#626366; }
+body.v6 .game_purchase_action .game_purchase_price { background:#000 !important; color:#b0aeac; font:13px Tahoma,Arial,sans-serif !important; padding:8px 12px 0 !important; height:26px !important; }
+body.v6 .btn_addtocart { position:relative; height:34px; }
+body.v6 .btn_addtocart::before, body.v6 .btn_addtocart::after { content:''; position:absolute; top:0; width:2px; height:34px; background:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_addtocart_corners.gif) no-repeat; z-index:2; }
+body.v6 .btn_addtocart::before { left:0; background-position:left; }
+body.v6 .btn_addtocart::after { right:0; background-position:right; }
+body.v6 .btn_addtocart a.btn_green_steamui, body.v6 .btn_addtocart a.btn_blue_steamui { display:inline-block !important; height:34px !important; min-width:0 !important; padding:0 11px !important; margin:0 !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; background:#6b9831 url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_addtocart_repeat.gif) repeat-x !important; color:#fff !important; font:11px/34px Arial,Helvetica,sans-serif !important; text-transform:uppercase; text-align:center; text-shadow:none !important; }
+body.v6 .btn_addtocart a.btn_green_steamui span, body.v6 .btn_addtocart a.btn_blue_steamui span { background:transparent !important; padding:0 !important; margin:0 !important; line-height:34px !important; height:34px !important; font:11px/34px Arial,Helvetica,sans-serif !important; color:#fff !important; display:inline !important; }
+body.v6 .btn_addtocart.btn_packageinfo::before, body.v6 .btn_addtocart.btn_packageinfo::after { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_packageinfo_corners.gif); }
+body.v6 .btn_addtocart.btn_packageinfo a { background:#416182 url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_packageinfo_repeat.gif) repeat-x !important; }
+body.v6 .game_purchase_discount { background:#000 !important; }
+body.v6 .game_purchase_discount .discount_pct { font:25px Arial,sans-serif !important; text-align:center; background:#4c6b22 !important; color:#fff !important; }
+
+body.v6 .game_purchase_discount .discount_original_price { font:11px Tahoma,Arial,sans-serif !important; color:#626366 !important; text-decoration:line-through; display:block; line-height:13px; }
+body.v6 .game_purchase_discount .discount_final_price { font:14px Tahoma,Arial,sans-serif !important; color:#d6d7d8 !important; display:block; line-height:16px; }
+body.v6 .discount_block .discount_pct { background:#4c6b22 !important; color:#fff !important; }
+body.v6 .discount_block .discount_original_price { color:#626366 !important; font-family:Tahoma,Arial,sans-serif !important; }
+body.v6 .discount_block .discount_final_price { color:#d6d7d8 !important; font-family:Tahoma,Arial,sans-serif !important; }
+body.v6 .bundle_base_discount, body.v6 .discount_block .bundle_base_discount { background:#4c6b22 !important; color:#fff !important; font-family:Arial,sans-serif !important; }
+
+body.v6 .game_purchase_action_bg { background:#3c3d3e !important; padding:3px 3px 3px 0 !important; box-sizing:content-box; }
+
+html body.v6 .game_area_purchase_game .game_purchase_action .game_purchase_action_bg, html body.v6 .game_purchase_action_bg { background-color:#3c3d3e !important; background-image:none !important; }
+
+/* make the real 2010 Add to Cart gradient win over the earlier home-page rule */
+html body.v6.app .btn_addtocart a.btn_green_steamui, html body.v6 .btn_addtocart a.btn_green_steamui { background:#6b9831 url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_addtocart_repeat.gif) repeat-x 0 0 !important; background-size:auto !important; border:0 !important; box-shadow:none !important; }
+html body.v6 .btn_addtocart.btn_packageinfo a.btn_green_steamui, html body.v6 .btn_addtocart.btn_packageinfo a { background:#416182 url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/btn_packageinfo_repeat.gif) repeat-x 0 0 !important; }
+html body.v6 .btn_addtocart a span { box-shadow:none !important; text-shadow:none !important; }
+html body.v6 .game_area_purchase_game h1 { font-weight:normal !important; font-family:Arial,Helvetica,sans-serif !important; }
+
+/* 2010: small game icon to the left of the title, inside the same black box */
+html body.v6.app .apphub_AppIcon { display:block !important; float:left !important; background:#000 !important; padding:5px 0 5px 5px !important; width:32px !important; height:32px !important; margin:0 !important; position:relative; }
+html body.v6.app .apphub_AppIcon img { display:block !important; width:32px !important; height:32px !important; }
+html body.v6.app .apphub_AppIcon .overlay { display:none !important; }
+html body.v6.app .apphub_AppName { float:left !important; height:42px !important; line-height:42px !important; padding:0 8px 0 8px !important; box-sizing:border-box; }
+html body.v6 .game_area_purchase_game h2.title, html body.v6 .game_area_purchase_game h2 { font-weight:normal !important; font-size:21px !important; font-family:Arial,Helvetica,sans-serif !important; }
+
+/* ===== layout values measured from the archived July 2010 page (title block and highlight block) ===== */
+html body.v6.app .page_title_area { padding-top:7px !important; margin-bottom:18px !important; }
+html body.v6.app .page_title_area .breadcrumbs { padding:0 !important; height:16px !important; margin:0 !important; font-size:14px !important; color:#626467 !important; }
+html body.v6.app .breadcrumbs .blockbg { float:left !important; background:#262626 !important; padding:0 4px !important; height:16px !important; line-height:16px !important; font-size:14px !important; }
+html body.v6.app .breadcrumbs, html body.v6.app .breadcrumbs a { font-size:14px !important; }
+html body.v6.app .breadcrumbs a { color:#b0aeac !important; }
+html body.v6.app .apphub_HeaderStandardTop { height:40px !important; padding:0 !important; margin:0 !important; }
+html body.v6.app .apphub_AppIcon { height:36px !important; width:32px !important; padding:4px 6px 0 4px !important; }
+html body.v6.app .apphub_AppName { font-size:30px !important; line-height:40px !important; height:40px !important; color:#d6d7d8 !important; padding:0 4px 0 0 !important; font-weight:normal !important; font-family:Arial,Helvetica,sans-serif !important; }
+html body.v6.app #highlight_player_area, html body.v6.app .highlight_player_item { width:600px !important; height:338px !important; }
+html body.v6.app #highlight_strip { width:602px !important; }
+html body.v6.app .game_highlights .highlight_ctn, html body.v6.app .highlight_ctn { padding:16px 0 0 16px !important; width:616px !important; box-sizing:border-box; }
+html body.v6.app .game_header_image_full { width:292px !important; height:136px !important; }
+html body.v6.app .game_description_snippet { width:292px !important; font-size:12px !important; }
+html body.v6.app .page_title_area { height:63px !important; margin-bottom:16px !important; }
+html body.v6.app .game_highlights .rightcol .game_description_snippet, html body.v6.app .rightcol .game_description_snippet { width:292px !important; max-width:292px !important; box-sizing:border-box; }
+/* buy strip: 3px on every side, 3px between items (measured from the archived July 2010 page: strip 40px tall, items at 3/3/3/3) */
+html body.v6 .game_purchase_action_bg { padding:3px !important; height:34px !important; box-sizing:content-box !important; display:inline-block !important; }
+html body.v6 .game_purchase_action_bg > * { float:left !important; margin:0 0 0 3px !important; }
+html body.v6 .game_purchase_action_bg > *:first-child { margin-left:0 !important; }
+html body.v6 .game_purchase_action_bg .game_purchase_price, html body.v6 .game_purchase_action_bg .game_purchase_discount { margin-top:0 !important; }
+html body.v6 .game_purchase_action_bg .game_purchase_discount, html body.v6 .game_purchase_action_bg .discount_block { height:34px !important; box-sizing:border-box; }
+
+/* deal green fills the full 34px of its black block (no black strip underneath) */
+html body.v6 .game_purchase_action_bg .game_purchase_discount .bundle_base_discount, html body.v6 .game_purchase_action_bg .game_purchase_discount .discount_pct { height:34px !important; line-height:34px !important; box-sizing:border-box; vertical-align:top; padding-top:0 !important; padding-bottom:0 !important; margin:0 !important; }
+html body.v6 .game_purchase_action_bg .game_purchase_discount .discount_prices { height:34px !important; vertical-align:top; box-sizing:border-box; }
+/* the hidden store header leaves 46px of padding above the menu bar; 2010 had 32px (measured from the client screenshot) */
+html body.v6 .responsive_page_template_content { padding-top:0 !important; }
+
+/* the trailer area is 600px wide but its wrapper was only 582px with overflow hidden, which cut off the right edge */
+html body.v6.app .highlight_overflow { width:602px !important; max-width:none !important; overflow:visible !important; }
+
+/* trailer block centred in its 616px box: 8px each side, 600px wide, nothing overhanging */
+html body.v6.app .game_highlights .highlight_ctn, html body.v6.app .highlight_ctn { padding:16px 8px 0 8px !important; }
+html body.v6.app .highlight_overflow, html body.v6.app #highlight_strip, html body.v6.app #highlight_player_area { width:600px !important; max-width:600px !important; margin-left:0 !important; margin-right:0 !important; }
+html body.v6.app .game_highlights .highlight_ctn, html body.v6.app .highlight_ctn { padding:16px 8px 0 7px !important; }
+html body.v6.app .game_highlights .highlight_ctn, html body.v6.app .highlight_ctn { padding:15px 8px 0 7px !important; }
+
+/* 2010 trailer block: gradient background, 16px padding, archive slider (no arrows) */
+html body.v6.app .game_highlights { background:#000 url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/game_highlight_bg.png) repeat-x top !important; border:0 !important; height:466px; }
+html body.v6.app .game_highlights .highlight_ctn, html body.v6.app .highlight_ctn { background:transparent !important; border:0 !important; padding:16px 0 0 16px !important; }
+html body.v6.app .highlight_overflow { background:transparent !important; }
+html body.v6.app .slider_ctn .slider_left, html body.v6.app .slider_ctn .slider_right, html body.v6.app .highlight_ctn .slider_left, html body.v6.app .highlight_ctn .slider_right { display:none !important; }
+html body.v6.app .highlight_ctn .slider { margin:0 !important; width:600px !important; height:13px !important; background:#323232 !important; }
+html body.v6.app .highlight_ctn .slider .handle { height:13px !important; background:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/control_slider.png) no-repeat left !important; }
+html body.v6.app .highlight_ctn .slider .handle:hover { background-position:right !important; }html body.v6.app .highlight_ctn .slider_ctn .slider { left:0 !important; right:auto !important; }
+
+/* 2010 title: 30px text centred in the 40px black box (line-height 40px) */
+html body.v6.app #appHubAppName, html body.v6.app .apphub_AppName { font-size:30px !important; line-height:40px !important; height:40px !important; padding-top:0 !important; padding-bottom:0 !important; margin-top:0 !important; margin-bottom:0 !important; }
+
+/* the long thumbnail strip overflowed the page container and made a page-wide scrollbar: clip sideways only, so the selector chevron above still shows */
+html body.v6.app #highlight_strip { overflow-x:clip !important; overflow-y:visible !important; }
+html body.v6.app .page_top_area { overflow-x:clip !important; overflow-y:visible !important; }
+
+/* 2010 Windows icon (Vista/7 flag shape, white) in place of the Windows 11 one; same 20px size */
+html body .platform_img.win, html body .game_area_purchase_platform .platform_img.win { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_win_white.png) !important; background-size:23px 23px !important; background-repeat:no-repeat !important; background-position:center !important; }
+
+/* 2010 platform icons from the July 2010 archive: 22px with grey tile in purchase boxes, 16px transparent elsewhere */
+html body .platform_img.win { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_win_16.png) !important; background-size:16px 16px !important; background-repeat:no-repeat !important; background-position:center !important; }
+html body .platform_img.mac { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_mac_16.png) !important; background-size:16px 16px !important; background-repeat:no-repeat !important; background-position:center !important; }
+html body .game_area_purchase_platform .platform_img.win { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_win_22.png) !important; background-size:22px 22px !important; width:22px !important; height:22px !important; }
+html body .game_area_purchase_platform .platform_img.mac { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_mac_22.png) !important; background-size:22px 22px !important; width:22px !important; height:22px !important; }
+/* SteamOS / Linux: a grey penguin silhouette in the same grey, size and tile as the 2010 Windows and Mac icons */
+html body .platform_img.linux { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_linux_16.png) !important; background-size:16px 16px !important; background-repeat:no-repeat !important; background-position:center !important; }
+html body .game_area_purchase_platform .platform_img.linux { background-image:url(https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/platform_linux_22.png) !important; background-size:22px 22px !important; width:22px !important; height:22px !important; }
+/* the modern store dims platform icons to 60% opacity; the 2010 icons were shown at full strength */
+html body .platform_img { opacity:1 !important; }
+/* pane border copied from the 2014 client's own steam.styles ("HTML" panel): bg #171614 (almostBlack), 1px line #4d4b48 (ButtonBorderDisabled) that stops 2px short of each corner,
+   one diagonal pixel #4d4b48, and the two "cornering" pixels #43413f (ButtonBorderDisabled2) beside it; the content is inset 2px so a 1px #171614 ring shows inside the line.
+   the outermost corner pixel is the bg fill at top-left and the client gutter at the other three. st11fr is set by storehdr2011.js on top-level store and community pages only;
+   st11ns marks a page with no scrollbar. The scrollbar column draws the right-hand edge and corners. */
+html.st11fr::after { content:""; position:fixed; left:0; top:0; right:0; bottom:0; pointer-events:none; z-index:2147483647;
+  --l:#4D4B48; --c:#43413F; --r:#171614; --gt:#22211F; --gs:#383635;
+  background:
+    linear-gradient(var(--l),var(--l)) 2px 0 / calc(100% - 2px) 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 2px 100% / calc(100% - 2px) 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 0 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--r),var(--r)) 2px 1px / calc(100% - 2px) 1px no-repeat,
+    linear-gradient(var(--r),var(--r)) 2px calc(100% - 1px) / calc(100% - 2px) 1px no-repeat,
+    linear-gradient(var(--r),var(--r)) 1px 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--r),var(--r)) 0 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 1px 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 1px / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 1px 1px / 1px 1px no-repeat,
+    linear-gradient(var(--gs),var(--gs)) 0 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 1px 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 calc(100% - 1px) / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 1px calc(100% - 1px) / 1px 1px no-repeat; }
+html.st11fr.st11ns::after { background:
+    linear-gradient(var(--l),var(--l)) 2px 0 / calc(100% - 4px) 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 2px 100% / calc(100% - 4px) 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 0 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--l),var(--l)) 100% 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--r),var(--r)) 2px 1px / calc(100% - 4px) 1px no-repeat,
+    linear-gradient(var(--r),var(--r)) 2px calc(100% - 1px) / calc(100% - 4px) 1px no-repeat,
+    linear-gradient(var(--r),var(--r)) 1px 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--r),var(--r)) calc(100% - 1px) 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(var(--r),var(--r)) 0 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 1px 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 1px / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 1px 1px / 1px 1px no-repeat,
+    linear-gradient(var(--gs),var(--gs)) 0 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 1px 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 0 calc(100% - 1px) / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) 1px calc(100% - 1px) / 1px 1px no-repeat,
+    linear-gradient(var(--gt),var(--gt)) 100% 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) calc(100% - 1px) 0 / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% 1px / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) calc(100% - 1px) 1px / 1px 1px no-repeat,
+    linear-gradient(var(--gs),var(--gs)) 100% 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) calc(100% - 1px) 100% / 1px 1px no-repeat,
+    linear-gradient(var(--c),var(--c)) 100% calc(100% - 1px) / 1px 1px no-repeat,
+    linear-gradient(var(--l),var(--l)) calc(100% - 1px) calc(100% - 1px) / 1px 1px no-repeat; }
+html.st11fr body::-webkit-scrollbar { background:
+    linear-gradient(#4D4B48,#4D4B48) 0 0 / 15px 1px no-repeat,
+    linear-gradient(#4D4B48,#4D4B48) 0 100% / 15px 1px no-repeat,
+    linear-gradient(#4D4B48,#4D4B48) 100% 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(#171614,#171614) 0 1px / 15px 1px no-repeat,
+    linear-gradient(#171614,#171614) 0 calc(100% - 1px) / 15px 1px no-repeat,
+    linear-gradient(#171614,#171614) calc(100% - 1px) 2px / 1px calc(100% - 4px) no-repeat,
+    linear-gradient(#43413F,#43413F) 15px 0 / 1px 1px no-repeat,
+    linear-gradient(#22211F,#22211F) 100% 0 / 1px 1px no-repeat,
+    linear-gradient(#43413F,#43413F) 100% 1px / 1px 1px no-repeat,
+    linear-gradient(#4D4B48,#4D4B48) 15px 1px / 1px 1px no-repeat,
+    linear-gradient(#43413F,#43413F) 15px 100% / 1px 1px no-repeat,
+    linear-gradient(#383635,#383635) 100% 100% / 1px 1px no-repeat,
+    linear-gradient(#43413F,#43413F) 100% calc(100% - 1px) / 1px 1px no-repeat,
+    linear-gradient(#4D4B48,#4D4B48) 15px calc(100% - 1px) / 1px 1px no-repeat !important; }
+/* fullscreen trailer: the 600x338 size rule above also hit the fullscreen container and its video, so the video stayed in the top-left corner */
+html body.v6.app .highlight_player_item.highlight_movie:-webkit-full-screen { width:100% !important; height:100% !important; background:#000 !important; }
+html body.v6.app .highlight_player_item.highlight_movie:-webkit-full-screen > video.highlight_player_item { position:absolute !important; left:0 !important; top:0 !important; width:100% !important; height:100% !important; object-fit:contain !important; background:#000 !important; }
+html body.v6.app .highlight_movie:-webkit-full-screen > .html5_video_overlay { top:auto !important; bottom:0 !important; }
+/* Community Hub button: only when .hubtight is set by webkit.js (title too long to share the row): button moves to the breadcrumb row */
+html body.v6.app .apphub_HeaderStandardTop.hubtight .apphub_OtherSiteInfo { position:absolute !important; float:none !important; right:0 !important; top:-17px !important; width:auto !important; height:16px !important; margin:0 !important; padding:0 !important; z-index:2; }
+html body.v6.app .apphub_HeaderStandardTop.hubtight .apphub_OtherSiteInfo a { display:block !important; height:16px !important; line-height:16px !important; padding:0 8px !important; margin:0 !important; font-size:11px !important; }
+html body.v6.app .apphub_HeaderStandardTop.hubtight .apphub_OtherSiteInfo a span { line-height:16px !important; height:16px !important; padding:0 !important; display:inline !important; }
+
+/* game page: the modern "part of an event", "More from <developer>" and "More like this" carousels sit between the system requirements and the reviews; the 2010-2013 page had nothing like them, so they are hidden, along with the tinted band behind them */
+.related_items_ctn > .game_description_column > div:not(.steam_curators_block):not(.rightcol):not(.block) { display: none !important; }
+.related_items_ctn { background: none !important; margin-top: 0 !important; padding: 0 !important; }
+/* Steam Curators did not exist until September 2014 and its "View all" page is unthemed, so the block is hidden as well */
+.related_items_ctn .steam_curators_block, .steam_curators_block { display: none !important; }
+
+/* review graph "Period of off-topic review activity detected" note: the two text lines are centred in the box (they sat at the top of a taller text block) */
+.J-G-xWZNN9s- { display: flex !important; flex-direction: column; justify-content: center; }
+.VGqk3BdZ85o- { position: relative; top: 5px; }
+
+/* the home page background overlay is 100vw wide and centred, which is wider than the page when the vertical scrollbar is showing (horizontal scrollbar for no reason): fit it to the page */
+.page_background_overlay { width: 100% !important; }

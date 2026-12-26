@@ -1,0 +1,1215 @@
+/* fixes on top of the archived 2012 stylesheets */
+.responsive_tab_ctn, .sharedfiles_responsive_tab, .apphub_recentFriendsArea, .apphub_friends_who_played_recently_title { display: none !important; }
+html { overflow-x: hidden; }
+.apphub_Card { margin-left: 2px; margin-right: 2px; }
+.forum_topic { position: relative; }
+.forum_topic_overlay { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 5; }
+.forum_topic_name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.apphub_HeaderTop, .apphub_sectionTabsHR { margin-left: auto; margin-right: auto; }
+body.hub12flat .sectionTabs, body.hub12flat #ig_bottom .sectionTabs { position: relative !important; top: 0 !important; }
+body.hub12flat .responsive_page_template_content { padding-top: 0 !important; }
+.apphub_HomeHeaderContent, .apphub_HomeHeader { margin-left: auto; margin-right: auto; }
+.apphub_StoreInfoHeader { margin: 0 auto; }
+body { background-position: 0 0 !important; }
+.apphub_sectionTabs a.apphub_sectionTab, .apphub_sectionTabs .apphub_sectionTabActive { position: relative; top: 5px; }
+.inlibrary { display: none !important; }
+.forum_op:hover .forum_comment_action_trigger, .commentthread_comment:hover .forum_comment_action_trigger { visibility: visible; }
+.forum_comment_action_menu > .forum_comment_action.reply, .forum_comment_action_menu > .forum_comment_action.award { display: block; }
+footer#footer { display: none !important; }
+.forum_pagesize_options .commentthread_pagination_link { margin: 0 4px; }
+input.discussionSearchText { position: absolute !important; border: none !important; outline: none !important; background: transparent !important; top: 13px !important; left: 12px !important; width: 244px !important; height: 20px !important; box-shadow: none !important; }
+.responsive_page_frame #footer, .responsive_page_frame footer, .responsive_optin_link { display: none !important; }
+body #hub12footer { position: relative !important; left: auto !important; right: auto !important; bottom: auto !important; text-align: left; width: 958px !important; height: 94px !important; font-size: 10px !important; color: #777777 !important; border: 0; margin: 0 auto !important; padding: 6px 0 0 0 !important; background: url('https://millennium.host/v1/themes/Classic-Steam-Library/2010steam/img2011/hub12/skin_1/footerBG.gif') no-repeat !important; }
+#hub12footer .footer_content { width: 958px; margin: 0 auto; position: relative; height: 94px; padding: 0 !important; }
+#hub12ftr { margin-top: 10px; }
+#ig_bottom, .responsive_page_template_content, .sharedfiles_item_page_header + div, #profileBlock { display: flow-root; }
+#hub12footer #footerLogo { left: 0 !important; }
+.browseAppDetails .customBrowseDesc { float: none !important; margin: 0 50px 0 auto !important; }
+.browseAppDetails .customBrowseLink { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; z-index: 1; }
+.browseAppDetails .customBrowseDescContainer { position: relative; }
+.browseAppDetails .customBrowseDesc { position: relative; z-index: 2; }
+/* post actions popup (tooltip.js clones the menu into body) */
+body > div.forum_comment_action_menu { background: #172436 !important; padding: 2px !important; border: 1px solid #000 !important; box-shadow: 0 0 6px rgba(0,0,0,.6); color: #c6d4df !important; width: auto !important; min-width: 170px; }
+.forum_comment_action_menu .forum_comment_action_menu { display: flex !important; flex-direction: column; background: none !important; padding: 0 !important; width: auto !important; height: auto !important; }
+.forum_comment_action_menu a.forum_comment_action { display: flex !important; align-items: center; width: auto !important; height: 28px !important; line-height: 28px !important; padding: 0 10px 0 6px; margin: 0 0 2px 0 !important; text-align: left; white-space: nowrap; color: #c6d4df !important; background: rgba(0,0,0,0.25); border-radius: 2px; text-decoration: none; }
+.forum_comment_action_menu a.forum_comment_action:hover { background: #3d5a80; color: #fff !important; }
+.forum_comment_action_menu a.forum_comment_action img { width: 16px; height: 16px; margin: 0 8px 0 0; vertical-align: middle; }
+.forum_comment_action_menu a.forum_comment_action .non_breaking_space { display: none; }
+.forum_comment_action_menu a.forum_comment_action .playername { margin-left: 4px; }
+.apphub_sectionTab span, .apphub_sectionTab.active span, .apphub_sectionTab:hover span { background: none !important; }
+/* --- tab layout fixes: filter bar search, learnMore buttons, card row fit --- */
+.responsive_menu_only { display: none !important; }
+.apphub_SectionFilter > .responsive_local_menu:not(.apphub_UploadImageLink) { position: absolute !important; top: 7px; right: 6px; width: 258px; height: 34px; margin: 0; padding: 0; }
+.apphub_SectionFilter .localmenu_subarea { margin: 0; padding: 0; }
+.apphub_SectionFilter .appHubSearchContainer { position: relative; background: none !important; border: 0 !important; border-radius: 0 !important; padding: 0 !important; width: 258px !important; height: 34px; outline: none !important; box-sizing: border-box; }
+.apphub_SectionFilter .appHubSearchTextForm { float: none; margin: 0; padding: 0; }
+.apphub_SectionFilter .appHubSearchTextInput { position: absolute; left: 8px; top: 3px; box-sizing: content-box; outline: none; }
+.apphub_SectionFilter .appHubSearchTextForm img { position: absolute; left: 224px; top: 6px; width: 23px; height: 18px; cursor: pointer; }
+.apphub_SectionFilter > .apphub_UploadImageLink { position: absolute !important; top: 8px; right: 272px; margin: 0; }
+.apphub_SectionFilter > .apphub_UploadImageLink a.btn_medium { height: 30px; line-height: 30px; }
+.apphub_SectionFilter .learnMore { position: absolute; top: 8px; right: 272px; padding: 0 !important; margin: 0; }
+.apphub_SectionFilter .learnMore a { display: inline-block; height: 30px; line-height: 30px; padding: 0 14px; border-radius: 3px; background: linear-gradient(#57749e 5%, #364963 95%); color: #fff !important; font-size: 12px; text-decoration: none !important; white-space: nowrap; }
+.apphub_SectionFilter .learnMore a:hover { background: linear-gradient(#6a8ab8 5%, #435a7a 95%); }
+.apphub_SectionFilter .learnMore a > span { display: inline; padding: 0; background: none; line-height: inherit; }
+.apphub_Card { box-sizing: content-box; margin: 0 2.5px 10px 2.5px !important; }
+
+.apphub_SectionFilter:not(:has(.appHubSearchContainer)) .learnMore { right: 8px; }
+.apphub_Card { max-width: 953px; }
+/* "More Ways To Connect" social links (today's React block, hashed class names): small grey icons in a row */
+.social_links { padding: 8px 4px 10px; }
+.social_links > div > div:first-child { color: #8f98a0; font-size: 12px; margin: 0 0 8px; }
+.social_links > div > div:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.social_links a { display: block; line-height: 0; text-decoration: none; }
+.social_links .tool-tip-source { display: block; line-height: 0; }
+.social_links svg { display: block; width: 28px; height: 28px; fill: #8c98a8; color: #8c98a8; }
+.social_links a:hover svg { fill: #ffffff; color: #ffffff; }
+.social_links img { display: block; width: 28px; height: 28px; }
+/* social icons as era silhouettes: official logo files (Facebook f tile, 2010 Twitter bird with its tuft, YouTube 2011 logo, Twitch.tv 2012 logo, Discord 2015 logo), turned into one-colour masks at their exact display size with the inner details cut out. */
+.social_links a[href*="facebook.com"], .social_links a[href*="twitter.com"], .social_links a[href*="//x.com"], .social_links a[href*="//www.x.com"], .social_links a[href*="youtube.com"], .social_links a[href*="twitch.tv"], .social_links a[href*="discord"] { display: block; background: #8c98a8; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; -webkit-mask-size: 100% 100%; }
+.social_links a[href*="facebook.com"]:hover, .social_links a[href*="twitter.com"]:hover, .social_links a[href*="//x.com"]:hover, .social_links a[href*="//www.x.com"]:hover, .social_links a[href*="youtube.com"]:hover, .social_links a[href*="twitch.tv"]:hover, .social_links a[href*="discord"]:hover { background: #ffffff; }
+.social_links a[href*="facebook.com"] > *, .social_links a[href*="twitter.com"] > *, .social_links a[href*="//x.com"] > *, .social_links a[href*="//www.x.com"] > *, .social_links a[href*="youtube.com"] > *, .social_links a[href*="twitch.tv"] > *, .social_links a[href*="discord"] > * { visibility: hidden; }
+.social_links a[href*="facebook.com"] { width: 26px; height: 26px; -webkit-mask-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAAXNSR0IArs4c6QAAAWJJREFUSEvt1b1KHVEUxfHfVaPJCwimjgga04tlikAgKWwU9EJQQx7BzkrfQEUsEshHk3SBkF60i0QJJIidnZVgqYXOxrkwTISRO2ca8cBUM3P+Z6+99jotzOKzZle7hctmGde7pwLt4hBnhYM/w/NOESlAL/AXJ7goqPMWW6lAL/HzBul7EKDNFKBzPCz1OBTqRYAWsZ4C9AOvSqDXmMpBTzCRAvQRb0qgo2xUAvDfqmOGb5gugELGPylB/xB2/pW7qjOHD7CCwbycYUzWke49FiqGPAyxhNU6oA+YrwA9wlrxu256FEP47hax9T13ZdcRFM7ayTbZy/qxUTBDP5azvj3OJIt+RfwM1ZGu8+9XzBRAAzjASGp7f0G7BIoqx+5BVca6+9L14TeeNm2GRkFzhdPHZbeP8dQVxTURURTpHU9UtI3R1KDTLDSP800DFLkZqRD30o0XX5T/qcrLNd+3rwCXMmG7hibZDwAAAABJRU5ErkJggg=='); }
+.social_links a[href*="twitter.com"], .social_links a[href*="//x.com"], .social_links a[href*="//www.x.com"] { width: 34px; height: 24px; -webkit-mask-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAYCAYAAACfpi8JAAAAAXNSR0IArs4c6QAAAiZJREFUSEu11jvoT2EYB/DPP4P7LTYGhQwGsbgMLsUkkmSRIpJklEmKMrIhGVBWURSRTK4RpSjKgIFcIgrFn/PoHB0/5/L6Od7xvN/n+3zPc3ufAd2f0ViJhXiLOziDr02uBrrX4TkmlXiPYkubnyohwzECbxD339tI8vvAXsaSEv4aHmJzG0eVkLF4h9vYgZv43EaEBbjagNuOg3X3dal5hYklo31Zjne1iEmJ3AlsqOKpEzIKH3oMIipnsbbne3AszSJyMSFqAVmDU73YpmJdhAsYVuFgK46UvqdEo4BH94zBpzJvnZCo+qj+pvMSkzEnr6PEgPyErcC5FCGBeYIpeefUOfmI9z3tmiLoFuaWgCObUhMiLmFaCnOfmOjOcVidMtAijFHt4/t0Vmf2AMeyejmAwTYhu7PU7OlYQJnuBYZiU5uQyOON/yQk3p8v2ImnbUIKDc/yDulK03FsTO2aXqcnsa4jJbNxr18hfzO0mvTGIItV4Vu/QubhegcRmZrPqN+ookYiTHcTHUReD+eVnmjyCxYRPY/lVYYhZBbW41CV0txoJvbG4Plb7yX8I8yosy+6ZgLi6Y8XNx6zWGaG5NHa9g/OC9NYGcNH7Sm373TERlXeQzrQYH++YDVylYUUa+HprLVWdaAgUhHtHpte62kaaFewuJXhT0BMy9hXYmgln7bJGnmdn+2iy/JnO1qvSN0gXmd//Rjx97FERW3dT/ZeAv4AP+tZxvb0h5cAAAAASUVORK5CYII='); }
+.social_links a[href*="youtube.com"] { width: 55px; height: 22px; -webkit-mask-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADcAAAAWCAYAAABkKwTVAAAAAXNSR0IArs4c6QAABE1JREFUWEfNmHnIplMYxn9j37LvJJEYWbLvSTNItmiSNVnKTih/IGtkGEJI9rFmaNLIOshWmGTf4w/GWIrB2A3D+X1dR8fX+y3vzLy+OfX2Ps/znuecc537uq/7Ou8oetsWApYCTgeWBdYFVgEWBpYDlm6uR2UpPu/f/gB+Sd+ZwOzcz8r3D8BnwLfAjWU+7+fUAXsFcVvgBWCxXk0wwEbsA0ztJbjlgfeANf5HYHWqGcBowd0XipwDvB6qnAFsA9wNTJrLxW0AfJR3J0sT4G9gUWBJ4C9gE2CdQcZ/KhTbG1iiy3WMFdwUYN+SC9cDpwLrA++H3/MS2V2A57Oggca5EnAjB2qjgQ+Ar4DVugQ33knl58PAdGA9YDfgSeDTCECXY/7b3TF2z91lEYFngGfLxl0M/F6Ysj+w9SATbAG8C3wOrNrlQiYJTvX6AlgE8H58UaCzymKk6aXNgNLity4mkIL920WFmueHkipp2+zfP8IVnOtbuYu57fqSg8n/e4ADgBOBc4E1gU2za2eWPLwiAyu9awM/lnw6NO8ZhfOST3Y7IrnaCZzABPhzSoT9XbT5qMS7hocUg4hRBfdoYdYxkfuvmyh+XNZgbttMqaubDZped0pQ5txrJQe3TM5JT6nwVmhhHdkReBoYC4wDHiijXlAGvLABd3BZ3P3NfbvhncCppoJz0UeXVLgjG/smILg3wir7mTqrA1/mub+vAGxkpIC9ADfCNquC2yHCUkN/A3ASUBPe6F2VBf8E7Jwdm1twFmQZY2vBHRVwm5UoVnBvA/dGVFzHSrk+LM+vLcX7lKznk2yU486u4My35xIZd/G0QpfrinLeBRyeHb19PoIzdxcfJrh3kh6aARm2YiJ3UJjzahHErYDNwzij26esbQLfVOh3bCyMpeHl7Mwh4ftt8xGcdsp6N5zIDQWupb22TnB9xqEFd3zyztzaPjkgHRZ0cHs01FaBLwHWstS04E4uyXlNkCscyu+CAk4bpyHoRMsXi4/cqUOZmDkUuDsj7dL11hGk5WDgBK0bUuW1e/bV0s0YCpwhPjt1bGJci8cKB7MOKvmqlR9rjm04paB/znmE+RA4snjaR4BWLc25qYmcNVVBsWxUtbSE6T13Tcn6HlgGmNaCUyEtgtYQjypano2jVG3ULbIHAnL98Q50qJM+kT5tl+p6WnCe8zQFnvt+DTs2jKd0fn2u30bENqaUIg31NGC7PLP26T/3bNY0uQVn0Tbvvik7c0JTL8w/XYsTas2sbd9F7fSkHm3sr3/UwUwoxfSV1ELlu22P5f1bilOp9uvB1FBrle8LwjE1Bpdns4+LS9LFqOpaRpu1UNYI1Lqs+NXD7oR5cf0dgvafR+2RZ6i+vfh9TC/BjeRhVaXvO6z2so3E3wyK037mXq/BtX8QmScmvsJhXmh4VTVPD17XHPR3nUbbPEX8mQd6W4XH7/oxV3UmKvnNOWHM+QfikWNSnsC6PQAAAABJRU5ErkJggg=='); }
+.social_links a[href*="twitch.tv"] { width: 73px; height: 24px; -webkit-mask-image: url('data:image/png;base64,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'); }
+.social_links a[href*="discord"] { width: 25px; height: 29px; -webkit-mask-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAAdCAYAAABfeMd1AAAAAXNSR0IArs4c6QAAAfdJREFUSEvt1surjWEUx/HPcYkoJZQ4lMuElAzcZ5KUOQN/AkmRTKSUgcTI+RPOxD/gOkMYUHJJiRBGEuck98teu7Xr8fbu87bPbsvAqt3ued611vd51vN7LkOYjn04gjn4pX8bwhhOYSQah3G6/7xdMxwMyCssHiDkeUA+ZJkGxRn/G5CxfwbyE/GbihhUx0KF3zElv3Urd+NM9qcoIvlTvE2JR3tVS5Wz8QmPcT4HUQ4kwBNCduUeuogvE6hiFrbhagKrrl0hrzE8Cbmdy41dhnaFbMHNSUBW40Fl7WohP7AcLwtI1LnuuKn2hzg+YkYRWwuJhYw6lxbAF9iRdZ+WaxCDWVrxvYt1TZBL2Fk4RTuSh61MlcX/k+x7iDWF/wkca4Icah0zZwunDbid7RV4luUMSYeFzEcqsylLW1uuuXhfCdqOz7he9G9C+F6oEUgjJO6U8Qzci/t4lLu7TnCxJrtxphBHI+QdFuJbZlyA0YRczt0dM4gyhtSj/tHfsSjnsqY1ie9fW6M6ngp6g3uYXzcNrM2za3OrpEexpOLXeHZ1ydtT939I7+W61dL6xp7C6p1jA++peZS012Q9buTd0Q/rSh4/1ddPGxK2KEcxrw9KbOIDmIk7eXO2H3nVq7IPxh+hkfcatg4S0iHGcTQ8qJmU0zr5GwrwfYCOpMKJAAAAAElFTkSuQmCC'); }
+.social_links > div > div:last-child { gap: 12px; align-items: flex-start; }
+.social_links a[href*="facebook.com"] { margin-top: 2px; }
+.social_links a[href*="twitch.tv"], .social_links a[href*="twitter.com"], .social_links a[href*="//x.com"], .social_links a[href*="//www.x.com"] { margin-top: 3px; }
+.social_links a[href*="youtube.com"] { margin-top: 4px; }
+
+/* one game-info tile only: the 2012 one built by communityhub2011.js; hide today's duplicate */
+.apphub_HomeHeader > .apphub_StoreInfoHeader { display: none !important; }
+
+/* modal content window (community/uploaded screenshot, guide, workshop item popups): the 2014 modalContent.css, which nothing loaded; without it the frame is 300px wide and Valve's script sizes the popup from that */
+
+.modalBody
+{
+	overflow-y: scroll;
+	overflow-x: auto;
+}
+
+#modalContent.modal_frame
+{
+	min-width: 480px;
+	height: 600px;
+	border: 2px solid #4b4b4b;
+	border-radius: 2px;
+	background-color: black;
+}
+
+#modalContentTitleBar
+{
+	color: white;
+	padding: 4px 2px;
+	text-align: left;
+
+	background: rgb(88,88,88); /* Old browsers */
+	background: linear-gradient(to bottom,  rgba(88,88,88,1) 0%,rgba(76,76,76,1) 100%); /* W3C */
+}
+
+.modalContentDismissImage
+{
+	position: absolute;
+	top: 5px;
+	right: -5px;
+	cursor: pointer;
+	width: 18px;
+	height: 14px;
+}
+
+#modalContentWait
+{
+	position: absolute;
+	top: 24px;
+	bottom: 11px;
+	right: 11px;
+	left: 11px;
+	background-color: black;
+	padding-top: 267px;
+	text-align: center;
+}
+
+#modalContentScrollbarHack
+{
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	overflow-y: scroll;
+	overflow-x: auto;
+	z-index:901;
+}
+
+#modalContentFrameContainer
+{
+	background-color: black;
+}
+
+.modalContent_iFrame
+{
+	width: 100%;
+	border: none;
+}
+
+/* the popup is as wide as the 2012 layout wants (Valve's script sizes it from the page's aspect ratio, which gives a thin column for tall pages) */
+#modalContent.modal_frame { width: min(1000px, 95vw) !important; }
+
+/* Steam Discussions home and forum lists: rules from Valve's discussions.css, forums.css and groupv2.css for classes the theme's 2012 stylesheets have no rule for */
+.discussions_forumlist_header {
+	font-size: 11px;
+	color: #a6a4a1;
+	margin-bottom: 8px;
+}
+.discussions_forumlist_topiccount, .discussions_forumlist_lastpost {
+	float: right;
+	text-align: end;
+}
+.discussions_forumlist_topiccount {
+	width: 140px;
+	padding-inline-end: 16px;
+	overflow: hidden;
+}
+.discussions_forumlist_lastpost {
+}
+.forum_list_ctn .forum_list_left {
+	width: 608px;
+	float: left;
+}
+.forum_list_ctn .forum_list_right {
+	float: right;
+	width: 289px;
+	background: rgba( 0, 0, 0, 0.2 );
+	padding: 16px;
+}
+.discussions_forum_row {
+	position: relative;
+	height: 67px;
+	background-color: rgba( 84, 133, 183, 0.2);
+	margin-bottom: 2px;
+	color: #858381;
+}
+.discussions_forum_row:hover {
+	background-color: rgba( 117, 186, 255, 0.3);
+}
+.discussions_forum_row .discussions_forumlist_topiccount, .discussions_forum_row .discussions_forumlist_lastpost {
+	line-height: 67px;
+}
+.discussions_forum_row.unread .discussions_forumlist_topiccount, .discussions_forum_row.unread .discussions_forumlist_lastpost {
+	color: #e1e1e1;
+}
+.discussions_forumlist_forumname {
+	color: #e1e1e1;
+}
+.discussions_forum_row.unread .discussions_forumlist_forumname {
+	font-weight: bold;
+}
+.discussions_forumlist_forumname.no_description {
+	line-height: 67px;
+}
+.discussions_forumlist_linkoverlay {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+}
+.discussions_forumlist_linkoverlay img {
+	width: 100%;
+	height: 67px;
+}
+.discussions_link_icon {
+	width: 16px;
+	height: 16px;
+	margin-inline-end: 6px;
+	display: inline-block;
+
+	background-image: url( 'https://community.akamai.steamstatic.com/public/images/skin_1/discussions_links_icons.png' );
+	background-repeat: no-repeat;
+
+	vertical-align: middle;
+}
+.discussions_link_icon.guidelines {
+	background-position: 0 0;
+}
+.discussiontab_loading {
+	text-align: center;
+	padding-top: 64px;
+}
+.discussion_tab_content_area h2 {
+	font-size: 18px;
+	line-height: 22px;
+	margin: 0 0 18px;
+}
+.discussion_tab_content_area h2.discussion_primary_header {
+	font-size: 24px;
+	margin-bottom: 22px;
+}
+.discussion_tab_content_rule {
+	border-top: 1px solid #34455d;
+	margin-bottom: 12px;
+	margin-top: 20px;
+}
+.discussions_view_more_link {
+	float: right;
+	line-height: 22px;
+}
+.discussions_view_more_link a {
+	color: #529CDE;
+	font-size: 11px;
+}
+.discussions_view_more_link a:hover {
+	color: #529CDE;
+	text-decoration: underline;
+}
+a.recent_game_discussion.quasi_official_group
+{
+	display: block;
+	margin-inline-end: 0;
+	margin-bottom: 10px;
+	width: 280px;
+}
+.recent_game_discussion_name {
+	color: #e1e1e1;
+	font-size: 14px;
+	font-weight: bold;
+}
+.recent_game_discussion_count {
+	color: #939393;
+}
+.forumselector .responsive_tab_control {
+	align-items: center;
+	display: flex;
+	flex-direction: row;
+	gap: 8px;
+	justify-content: center;
+}
+.group_tabs .responsive_hidden {
+	align-items: end;
+	border-bottom: 5px solid #417B9C;
+	display: flex;
+	flex-direction: row;
+	gap: 5px;
+}
+.group_tabs .nonresponsive_hidden {
+	margin-inline: 1%;
+}
+a.recent_game_discussion {
+	display: inline-block;
+	position: relative;
+	width: 296px;
+	height: 36px;
+
+	padding: 3px;
+
+	margin-inline-end: 16px;
+	margin-bottom: 16px;
+
+	background-color: rgba( 84, 133, 183, 0.2);
+}
+a.recent_game_discussion:hover {
+	background-color: rgba( 117, 186, 255, 0.3);
+}
+a.recent_game_discussion.last
+{
+	margin-inline-end: 0;
+}
+.recent_game_discussion .playerAvatar {
+	float: left;
+	margin-inline-end: 8px;
+}
+.recent_game_discussion .recent_game_discussions_unread_indicator {
+	float: right;
+	margin-inline-start: 8px;
+
+	height: 40px;
+	line-height: 40px;
+
+	padding: 0px 8px;
+}
+
+/* tabs on the Discussions pages are the hub's tabs (apphub_sectionTab): the same 26px grey boxes, the active one only in a blue gradient (not taller), sitting 5px lower over the 5px bar. !important because webkit.css has an older group-tab design (35px active tab) */
+.discussions_header.responsive_hidden { position: relative; display: flex; flex-direction: row; align-items: flex-end; gap: 0; border-bottom: 5px solid #364963 !important; padding: 0 0 0 10px; margin-bottom: 16px; }
+html { overflow-y: scroll; }
+.discussions_header a.group_tab, .discussions_header a.group_tab:hover, .discussions_header a.group_tab.active, .discussions_header a.group_tab.active:hover { position: relative; top: 0; display: block; float: none; margin: 4px 0 0 5px !important; padding: 0 12px !important; height: 26px !important; line-height: 26px !important; color: #dadada !important; background: #3A3A3A !important; border: 0 !important; border-radius: 2px 2px 0 0 !important; text-decoration: none; font-size: 14px; }
+.discussions_header a.group_tab:hover { background: #454545 !important; }
+.discussions_header a.group_tab.active, .discussions_header a.group_tab.active:hover { background: linear-gradient(#57749E 5%, #364963 95%) !important; }
+.discussions_header a.group_tab > span { display: inline; padding: 0 !important; height: auto; line-height: inherit; background: none !important; color: inherit; border: 0; }
+
+/* Steam Discussions forum lists: the rest of Valve's discussions.css rules the theme has no equivalent for */
+.steam_discussions_moderationdisclaimer {
+	color: #8F98A0;
+	font-size: 12px;
+}
+.discussions_frame_header {
+	padding-top: 18px;
+}
+.discussions_frame_header h1 {
+	color: #fffffa;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: 300; 
+
+			font-weight: normal;
+	font-size: 26px;
+	margin: 0;
+}
+.discussions_breadcrumbs {
+	margin-bottom: 0px;
+}
+.discussions_tab_message {
+	float: left;
+	margin-top: 9px;
+	padding-inline-start: 14px;
+	line-height: 26px;
+}
+.discussions_link_icon.moderators {
+	background-position: 0 -32px;
+}
+.discussions_game_ctn {
+	margin-bottom: 32px;
+}
+.discussions_game_header .discussions_game_logo {
+	float: left;
+	margin-inline-end: 13px;
+}
+.discussions_game_header .discussions_game_logo, .discussions_game_header .discussions_game_logo img {
+	width: 120px;
+	height: 45px;
+}
+.discussions_game_header .discussions_game_discussioncount {
+	float: right;
+	line-height: 16px;
+	font-size: 12px;
+	color: #8e8e8e;
+	padding-top: 6px;
+
+	text-align: end;
+}
+.discussions_game_discussioncount .discussions_total_count {
+	color: #e1e1e1;
+	font-size: 14px;
+}
+.rightbox .content.discussions_recentlyplayedbox {
+	padding-top: 0px;
+}
+.discussions_game_controls {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 16px;
+	padding-bottom: 32px;
+}
+.discussions_game_searchoption {
+	flex: 1 0 200px;
+}
+div.quicklistselect
+{
+	position: relative;
+	display: inline-block;
+	cursor: pointer;
+	width: 269px;
+	height: 30px;
+	line-height: 30px;
+	color: white;
+	font-size: 12px;
+	border-radius: 3px;
+	background-color: #424242;
+	border: 1px solid #535455;
+	text-align: start;
+	text-transform: uppercase;
+
+	margin-inline-start: 12px;
+}
+div.quicklistselect_options {
+	text-align: start;
+	width: 269px;
+	line-height: 26px;
+	color: white;
+	font-size: 12px;
+	background-color: #424242;
+	border: 1px solid #535455;
+	cursor: pointer;
+	text-transform: uppercase;
+	z-index: 3;
+}
+div.quicklistselect #quicklistselect_arrow {
+	position: absolute;
+	right: 4px;
+	top: 5px;
+	width: 17px;
+	height: 20px;
+	background-image: url( 'https://community.akamai.steamstatic.com/public/images/sharedfiles/workshop_dateselect_arrow.png' );
+	background-repeat: no-repeat;
+	background-position: top center;
+}
+div.quicklistselect #quicklistselect_active
+{
+	cursor: pointer;
+}
+div.quicklistselect #quicklistselect_activestats
+{
+	background-color: #719F33;
+	color: #ffffff;
+	border-bottom: 1px solid #707070;
+}
+.report_secondary_links {
+	font-size: 12px;
+}
+.report_secondary_links a {
+	color: #999999;
+}
+.report_secondary_links a:hover {
+	color: #ffffff;
+	text-decoration: underline;
+}
+.report_row {
+	padding: 3px 2px;
+	margin-bottom: 4px;
+	background: rgba(0, 0, 0, 0.2);
+}
+.report_row .report_icons {
+	float: left;
+	padding: 8px 8px;
+	font-size: 16px;
+	line-height: 20px;
+	width: 73px;
+}
+.report_row .report_icons img {
+	vertical-align: middle;
+}
+.report_row .report_author {
+	float: left;
+	width: 160px;
+	margin-inline-end: 8px;
+}
+.report_row .report_content {
+}
+.report_row .report_reporter {
+	float: right;
+	width: 160px;
+}
+.report_reporter .report_content_line1 {
+	font-size: 12px;
+	line-height: 18px;
+}
+.report_content_line1, .report_content_line2 {
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+.report_content_line1 {
+	font-size: 16px;
+	margin-bottom: 4px;
+}
+.report_content_line2 {
+	font-size: 12px;
+}
+.report_comment {
+	width: 650px;
+}
+.forum_report.withpost {
+	padding-bottom: 12px;
+	border-bottom: 1px solid #00adee;
+	margin-bottom: 12px;
+}
+.forum_report.withpost .report_row {
+	background: rgba( 80, 121, 173, 0.1);
+}
+.wordfilter_status {
+	font-size: 16px;
+	margin: 12px;
+	color: #ffffff;
+}
+.wordfilter_status.wordfilter_status_error {
+	color: #ff0000;
+}
+table.wordfilter_table {
+	border-collapse: collapse;
+	width: 100%;
+}
+.wordfilter_table th {
+	padding-inline-end: 10px;
+}
+.wordfilter_table td {
+	padding-inline-start: 2px;
+	padding-inline-end: 2px;
+}
+tr.wordfilter_row.inactive *.apply_inactive {
+	opacity: .3;
+}
+tr.wordfilter_row:hover {
+	background-color: #3C3C3D;
+}
+tr.wordfilter_row.begin_group {
+	border-top: 1px solid #8F98A0;
+}
+td.wordfilter_word {
+	color: #ffffff;
+	word-break: break-all;
+	word-wrap: break-word;
+}
+td.wordfilter_word:before {
+  content: '';
+  display: block;
+  width: 200px;
+}
+td.wordfilter_word_already_filtered {
+	color: #ffa500;
+}
+td.wordfilter_word_broken a {
+	color: #bf4640;
+}
+.wordfilter_hidden {
+	display: none;
+}
+td.wordfilter_action a {
+	color: #828282;
+	text-decoration: underline;
+}
+td.wordfilter_action a:hover {
+	color: #ffffff;
+	text-decoration: underline;
+}
+.wordfilter_addword_container {
+	background-color: rgba( 0, 0, 0, 0.2 );
+	padding: 15px;
+}
+.wordfilter_addword_header {
+	font-size: 11px;
+	color: #8f98a0;
+	text-transform: uppercase;
+	padding-bottom: 5px;
+}
+.wordfilter_addword_options {
+	float: right;
+}
+.wordfilter_testword_container {
+	margin: 30px 0 0 0;
+}
+.wordfilter_import_succeeded {
+}
+.wordfilter_import_failed {
+	color: #bf4640
+}
+.wordfilter_sync_delete > div > span {
+	display: inline-block;
+	cursor: pointer;
+	width: 12px;
+	height: 12px;
+	margin-block: 3px 4px;
+	margin-inline: 5px 0;
+	vertical-align: top;
+	background-image: url( '/store/public/images/v6/delete_search_term.png' );
+	margin-inline-start: 5px;
+}
+.moderator_list_group {
+	max-width: 898px;
+	margin-bottom: 18px;
+}
+.moderator_list_group p {
+	line-height: 18px;
+	margin-top: 0;
+}
+.moderator_list {
+	padding-top: 12px;
+}
+.report_search_form_box {
+	background: rgba( 0, 0, 0, 0.2 );
+	padding: 15px;
+}
+.report_search_form_input {
+	float: left;
+	margin-inline-end: 10px;
+}
+
+.discussions_forumlist_icon { float: left; width: 44px; line-height: 60px; text-align: center; }
+.discussions_forumlist_icon img { vertical-align: middle; }
+
+/* remaining Discussions rules (game header, recently played list, option lists) */
+.discussions_page.in_client {
+	background-position: center top;
+}
+.steam_discussions_intro b {
+	color: #C6D4DF;
+	font-weight: normal;
+}
+.discussions_links .weblink {
+	margin-bottom: 8px;
+}
+.discussions_link_icon.faq {
+	background-position: 0 -16px;
+}
+.discussions_game_header {
+	height: 45px;
+	line-height: 45px;
+	padding: 11px 9px;
+	margin-bottom: 2px;
+}
+.discussions_recentlyplayed {
+	line-height: 38px;
+	color: #bcbcbc;
+
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.discussions_recentlyplayed.unread {
+	font-weight: bold;
+	color: #fefefe;
+}
+div.quicklistselect.focus #quicklistselect_arrow{
+	background-position: bottom;
+}
+div.quicklistselect div.option, div.quicklistselect_options div.option {
+	padding-left: 7px;
+	height: 30px;
+	line-height: 30px;
+	cursor: default;
+	border-bottom: none;
+}
+div.quicklistselect_options div.option{
+	border-bottom: none;
+	cursor: pointer;
+}
+div.quicklistselect_options div.option:hover {
+	background-color: #333333;
+}
+div.quicklistselect div.option img, div.quicklistselect_options div.option img {
+	vertical-align: middle;
+}
+.report_row.checked {
+	background-color: #3C3C3D;
+}
+.report_comment .forum_op {
+	background: rgba( 80, 121, 173, 0.1);
+}
+#testfilter_results {
+	float:right;
+	margin-right: 15px;
+}
+.moderator_list .friendBlock {
+	position: relative;
+	float: left;
+	width: 290px;
+	margin-right: 8px;
+}
+.moderator_list .friendBlock:nth-child(3n) {
+	margin-right: 0;
+}
+
+.discussions_game_footer { text-align: right; font-size: 11px; padding: 0 10px; height: 28px; line-height: 28px; }
+.discussions_game_footer a { color: #e1e1e1; }
+
+/* Workshop discussions / about pages: the Home / Browse / Discussions / About row in the same tab design as the hub and the other workshop pages (grey 26px tabs, the active one blue, a 5px bar under them) */
+.workshop_browse_menu_area { align-items: flex-end !important; padding: 0 5px 0 10px !important; height: auto !important; min-height: 0; border-bottom: 5px solid #364963; }
+.workshop_browse_menu_area .workshop_browse_tab, .workshop_browse_menu_area .workshop_browse_tab.drop, .workshop_browse_menu_area .workshop_browse_tab.active { display: block; box-sizing: content-box; height: 26px; margin: 4px 0 0 5px; padding: 0 12px !important; border: 0 !important; border-radius: 2px 2px 0 0; background: #3A3A3A; line-height: 26px; }
+.workshop_browse_menu_area .workshop_browse_tab:hover { background: #454545; }
+.workshop_browse_menu_area .workshop_browse_tab.active, .workshop_browse_menu_area .workshop_browse_tab.active:hover { background: linear-gradient(#57749E 5%, #364963 95%); }
+.workshop_browse_menu_area .workshop_browse_tab a, .workshop_browse_menu_area .workshop_browse_tab a.dropdown { display: inline-block; padding: 0 !important; margin: 0 !important; height: 26px; line-height: 26px; color: #dadada !important; font-size: 14px; text-decoration: none; }
+.workshop_browse_menu_area .workshop_browse_tab a.dropdown { padding-right: 14px !important; background-position: right center; }
+
+/* the Workshop's Browse / Your Items dropdowns (today's navContent popover) in the theme's popup menu look */
+.navContent { background: #3b3938 !important; border: 1px solid #82807c !important; padding: 2px 0; box-shadow: 2px 3px 8px rgba(0,0,0,0.6); color: #e5e4dc; }
+.navContent a { display: block !important; padding: 5px 12px; color: #e5e4dc !important; font-size: 12px; font-weight: normal; line-height: normal; text-decoration: none; white-space: nowrap; }
+.navContent a:hover { background-color: #212d3d; color: #fff !important; text-decoration: none; }
+.navContent hr { margin: 3px 0; border: 0; border-top: 1px solid #5a5856; height: 0; }
+
+/* workshop item grid: every row starts on a new line even when a title (Cyrillic, CJK) makes one item a few pixels taller */
+.workshopItem.left { clear: left; }
+
+/* Workshop collection and item pages: rules from Valve's workshop.css / workshop_itemdetails.css for classes the 2012 stylesheets lack */
+#SubscribeItemBtn:hover .subscribeIcon
+{
+	background-position: 0px -30px;
+}
+.subscribeIcon, .unsubscribeIcon, .duplicateCollectionIcon
+{
+	position: absolute;
+	top: 0px;
+	left: 8px;
+	height: 30px;
+	width: 16px;
+	background-image:url('https://community.akamai.steamstatic.com/public/images/sharedfiles/ico_subscribe_tiled.png');
+	background-position: 0px 0px;
+	background-repeat: no-repeat;
+}
+.unsubscribeIcon
+{
+	background-position: 0px -90px;
+}
+.duplicateCollectionIcon {
+	background: url( 'https://community.akamai.steamstatic.com/public/shared/images/buttons/icons_16.png?v=5' );
+	background-position: 1392px 0px;
+	height: 16px;
+	width: 16px;
+	top: 7px;
+}
+#SubscribeItemBtn.toggled .subscribeIcon
+{
+	background-position: 0px -60px;
+}
+#SubscribeItemBtn.toggled:hover .subscribeIcon
+{
+	background-position: 0px -90px;
+}
+.collectionTopNoBackgroundImage
+{
+	position: relative;
+}
+.collectionTopContents
+{
+	position: relative;
+	padding-left: 21px;
+}
+.collectionNotifications
+{
+	position: relative;
+}
+.collectionHeader
+{
+	position: relative;
+	background: #1b1b1b;
+	background: rgba(27,27,27,.8);
+	min-height: 68px;
+	padding-bottom: 4px;
+	width: 100%;
+}
+.collectionHeaderContent
+{
+	position: relative;
+	padding-left: 16px;
+	padding-top: 16px;
+}
+.collectionHighlightVideoEdit .general_btn
+{
+	position: relative;
+	color: black;
+	background-color: white;
+	margin-left: 145px;
+	margin-top: 130px;
+}
+.collectionEditCancel .general_btn
+{
+	position: relative;
+	top: 20px;
+	display: inline;
+	padding-left: 25px;
+	padding-right: 25px;
+	color: black;
+	background-color: white;
+}
+.collectionBackgroundImageEditContents .general_btn
+{
+	margin-top: 5px;
+	float: left;
+	color: black;
+	background-color: #ffffff;
+}
+.collectionControls
+{
+	margin-bottom: 20px;
+}
+.parentCollection .fileRating
+{
+	margin-top: 0px;
+}
+.childCount
+{
+	color: #939393;
+}
+.collectionChildren
+{
+	padding-top: 5px;
+}
+.collectionChildren .collections .workshopItem {
+	width: unset;
+	margin-left: 15px;
+}
+.collectionChildren .collections .workshopItem:nth-child(3n-2) {
+	margin-left: 0px;
+}
+.subscribeCollection
+{
+	padding: 10px;
+	background-color: rgba( 0, 0, 0, 0.2 );
+	display: flex;
+}
+.collectionItemAuthor
+{
+	font-size: 12px;
+	color: #95afcb;
+
+	border-radius: 3px;
+	-moz-border-radius: 3px;
+	margin-right: 4px;
+	text-decoration: none;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	max-width: 200px;
+	float: left;
+	margin-top: 3px;
+}
+.collectionItemAuthor a
+{
+	color: #66c0f4;
+	text-decoration: none;
+	padding: 3px 6px 2px 6px;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	line-height: 20px;
+}
+.collectionItemAuthor:hover a
+{
+	color: white;
+	background-color: rgba( 102, 192, 244, 1 );
+}
+.collectionItem
+{
+	position: relative;
+	background-color: rgba( 84, 133, 183, 0.2);
+	margin-top: 2px;
+	display: flex;
+}
+.collectionItem .workshopItem
+{
+	height: 100px;
+	width: 100px;
+	min-height: 100px;
+	margin-bottom: 5px;
+}
+.collectionItem .workshopItemPreviewHolder
+{
+	height: 100px;
+	width: 100px;
+}
+.collectionItem .workshopItemTitle
+{
+	padding-top: 13px;
+	font-size: 16px;
+	font-weight: normal;
+}
+.collectionItem .workshopItemPreviewImage
+{
+	width: 100px;
+	max-height: 100px;
+}
+.collectionItemDetails
+{
+	margin-left: 10px;
+	margin-right: 10px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.workshopItemAuthor
+{
+	font-size: 12px;
+}
+.collectionItem .subscriptionControls
+{
+	margin-right: 10px;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	flex: 1;
+}
+.collectionItem .general_btn.subscribe
+{
+	padding-right: 4px;
+	background-image: url( https://community.akamai.steamstatic.com/public/images/sharedfiles/btn_green.png);
+	color: #ffffff
+}
+.collectionItem .general_btn.subscribe:hover .subscribeIcon
+{
+	background-position: 0px -30px;
+}
+.collectionItem .subscribeIcon
+{
+	position: absolute;
+	top: 0px;
+	left: 8px;
+	height: 30px;
+	width: 16px;
+	background-image:url('https://community.akamai.steamstatic.com/public/images/sharedfiles/ico_subscribe_tiled.png');
+	background-position: 0px 0px;
+	background-repeat: no-repeat;
+}
+.collectionItem .general_btn.subscribe.toggled .subscribeIcon
+{
+	background-position: 0px -60px;
+}
+.collectionItem .general_btn.subscribe.toggled:hover .subscribeIcon
+{
+	background-position: 0px -90px;
+}
+.collection#profileBlock {
+	padding-left: 0px;
+}
+.game_area_already_owned_btn .subscribeIcon {
+	top: auto;
+}
+.detailBox .btn_grey_black {
+	margin-bottom: 16px;
+}
+.detailBox h1,h3
+{
+	color: #67c1f5;
+	font-weight: normal;
+}
+.detailBox P
+{
+	margin-top: 6px;
+	font-size: 14px;
+	line-height: 19px;
+	color: #bfc3c7;
+}
+.detailBox ul, .detailBox ol
+{
+	font-size: 14px;
+	line-height: 19px;
+	margin-bottom: 8px;
+}
+.detailBox h3
+{
+	font-size: 17px;
+	font-weight: normal;
+	margin-bottom: 0px;
+	margin-top: 24px;
+}
+.detailBox h1
+{
+	font-size: 24px;
+}
+.rightDetailsBlock a
+{
+	font-size: 14px;
+}
+.rightDetailsBlock hr {
+	margin-top: 10px;
+	margin-bottom: 10px;
+	background-color: #1f2c41;
+	color: transparent;
+	height: 1px;
+	border-style: none;
+}
+.rightDetailsBlock label:hover {
+	color: #66c0f4;
+	cursor: pointer;
+}
+.workshopItemTitle:hover {
+	text-decoration: none;
+}
+.sharedfiles_item_page_header .breadcrumbs,
+.breadcrumbs
+{
+	text-decoration: none;
+	text-align: start;
+	max-width: 948px;
+	padding: 20px 0 0 0;
+	margin: 0 auto;
+	width: 100%;
+}
+.sharedfiles_item_page_header .breadcrumbs,
+.sharedfiles_item_page_header .breadcrumbs a,
+.breadcrumbs,
+.breadcrumbs a{
+	font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+	color: #8f98a0;
+	font-size: 12px;
+}
+.sharedfiles_item_page_header .breadcrumbs a:hover,
+.breadcrumbs a:hover{
+	color: #ffffff;
+	text-decoration: none;
+}
+.workshopItemAuthorName a {
+	color: #8F98A0;
+}
+.workshopItemAuthorName a:hover {
+	color: #66C0F4;
+}
+
+/* more Workshop item/collection page rules from Valve's stylesheets */
+.workshopItemDetails {
+	position: relative;
+	margin-top: 30px;
+	padding-bottom: 20px;
+}
+.general_btn.subscribe
+{
+	position: relative;
+	height: 30px;
+	padding: 0px;
+	padding-left: 28px;
+	padding-right: 12px;
+	background-repeat: no-repeat;
+	display: inline-block;
+	line-height: 30px;
+}
+.general_btn.subscribe:hover
+{
+	text-decoration: none;
+	background-color: #97C0E3;
+	color: #3C3D3E;
+}
+.workshopItemDescriptionForCollection
+{
+	font-size:14px;
+	word-wrap:break-word;
+	margin-top: 10px;
+}
+.workshopItemAuthorName
+{
+	color: white;
+}
+.workshopItemShortDesc
+{
+	padding-top: 10px;
+	font-size: 14px;
+	line-height: 15px;
+	max-height: 15px;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+.workshopItem > a {
+	display: block;
+}
+.workshopItemDescription img {
+		max-width: 630px;
+	}
+.sharedfiles_item_page_header { width: 948px; margin: 0 auto; }
+
+#SubscribeItemBtn { position: relative; }
+.btn_medium > span.subscribeText { padding-left: 35px; }
+
+/* Workshop item media gallery (main picture, thumbnail strip and the blue selector) */
+.highlight_overflow {
+	overflow: hidden;
+	max-width: 636px;
+	position: relative;
+	margin-top: 5px;
+
+}
+#highlight_strip_bg {
+	position: relative;
+	z-index: 4;
+	background:	rgba( 0, 0, 0, 0.5 );
+	margin-top: 1px;
+	padding-top: 7px;
+}
+#highlight_strip {
+	position: relative;
+	height: 71px;
+	margin-bottom: 0px;
+	width: 593px;
+	left: 7px;
+	z-index: 40;
+}
+#highlight_strip_scroll {
+	position: absolute;
+}
+.highlight_strip_item {
+	display: table-cell;
+	vertical-align: middle;
+	float: left;
+	height: 65px;
+	width: 116px;
+	cursor: pointer;
+	text-align: center;
+	margin-block: 0px;
+	margin-left: 0px; margin-right: 3px;
+	background-color: #000000;
+	position: relative;
+}
+.highlight_strip_item img.movie_thumb {
+	width: 87px;
+	height: 65px;
+}
+.highlight_movie_marker {
+	position: absolute;
+	top: 16px;
+	left: 42px;
+
+	width: 32px;
+	height: 32px;
+
+	background-image: url( https://community.akamai.steamstatic.com/public/images/sharedfiles/ico_game_highlight_video.png );
+}
+.highlight_strip_item img {
+	height: 65px;
+	max-width: 116px;
+}
+#highlight_selector_strip {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: 600px;
+	height: 77px;
+
+	overflow: hidden;
+	z-index: 30;
+}
+#highlight_selector_strip_scroll {
+	position: relative;
+	z-index: 30;
+}
+.highlight_selector {
+	position: absolute;
+	background-image: url( https://community.akamai.steamstatic.com/public/images/sharedfiles/game_highlight_activethumb_blue.png );
+	width: 116px;
+	height: 65px;
+	z-index: 50;
+	top: 0px;
+}
+.workshopItemPreviewImageEnlargeableContainer {
+
+}
+.highlight_ctn {
+	max-width: 638px;
+	width: 100%;
+}
+
+/* Guides pages: rows no longer run past their box (today's guide rows are flex rows, the 2012 collection-row rules assume blocks), and the content is left aligned like the rest of the hub */
+.apphub_ContentGuides { text-align: left; }
+.guides_home_list_ctn .workshopItemCollection { display: block !important; overflow: hidden; }
+.guides_home_list_ctn .workshopItemCollection .workshopItemDetails { margin-left: 90px !important; margin-top: 0 !important; width: auto !important; }
+#guides_content_ctn .sidebar { text-align: left; }
+#guides_content_ctn #AppHubSearch .searchTextContainer { position: relative; top: 0; height: 32px; margin: 0 0 8px; }
+
+.apphub_GetMoreContent, .apphub_GetMoreContentWait { text-align: center; }
+
+/* the Follow button sits in the filter bar (it was drawn below it, partly behind the first post) */
+.apphub_SectionFilter .apphub_FollowGame { position: absolute; right: 10px; top: 14px; width: auto; height: auto; padding-right: 0; }
+
+/* the Artwork "Upload Your Artwork" button matches the Videos and Screenshots header buttons (30px, 12px text) */
+.apphub_UploadImageLink a.btn_medium { height: 30px; line-height: 30px; }
+.apphub_UploadImageLink a.btn_medium > span { font-size: 12px; line-height: 30px; padding: 0 14px; height: 28px; }
+.apphub_UploadImageLink a.btn_medium { background: linear-gradient(#57749E 5%, #364963 95%); border-radius: 3px; padding: 0; }
+.apphub_UploadImageLink a.btn_medium > span { background: none; color: #fff; font-weight: 400; }
+
+
+/* Workshop front page: the 75px spacer was made for today's 102px banner; the 2012 banner is 135px, which left a gap above the tabs. The active tab is blue like the other tab rows */
+.homeTabSpacer { padding-top: 12px; }
+a.sectionTab.active, a.sectionTab.active:hover { background: linear-gradient(#57749E 5%, #364963 95%); color: #fff; }
+
+/* Workshop front page in the 2012 layout (August 2012 capture): no tab row and no "Browse All Workshops" bar, five tiles to a row across the full width; the sort links stay, as one line above the tiles */
+.homeTabSpacer { display: none; }
+.browseApps { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.browseApps .browseAppsTitleContainer { display: none; }
+.browseApps .workshopAppsSort { order: 1; width: 100%; height: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin: 14px 0 6px; padding: 0 2px; float: none; }
+.browseApps .workshopAppsSort .workshopAppsSortTitle { display: block; height: auto; width: auto; padding: 0; margin: 0; font-size: 11px; color: #8f98a0; text-transform: uppercase; }
+.browseApps .workshopAppsSort .browseOption { width: auto; height: auto; margin: 0; padding: 0; background: none; }
+.browseApps .workshopAppsSort .browseOption .rightbox_list_option_content { height: auto; width: auto; padding: 0 2px; line-height: 16px; }
+.browseApps .workshopAppsSort .browseOption.selected .rightbox_list_option_content { color: #fff; border-bottom: 1px solid #67c1f5; }
+.browseApps .workshopApps { order: 2; width: 950px; }
+.browseApps .workshopApps #workshop_appsRows, .browseApps .workshopApps #publicBrowseHighlightedApps { width: 930px; }
+.browseApps .workshop_apps_paging { order: 3; width: 950px; }
+.browseApps { background: none !important; border: 0 !important; }
+.workshopApps, .workshopApps #workshop_appsRows { background: none !important; }
+.workshopAppsRow { display: flex; justify-content: space-evenly; align-items: flex-start; width: 948px !important; margin: 0 0 20px; padding: 16px 0 6px; border: 1px solid rgba(0,0,0,0.5); border-radius: 3px; background-color: rgba(0,0,0,0.25); }
+.workshopAppsRow .app { float: none; margin: 0; }
+.browseApps .workshopApps #workshop_appsRows, .browseApps .workshopApps #publicBrowseHighlightedApps { width: 950px; }
+.workshopAppsRow { margin-left: -10px; padding-bottom: 16px; box-sizing: border-box; width: 950px !important; }
+.workshop_apps_paging { margin-top: -6px; }
+.workshopAppsRow > :not(.app) { display: none; }

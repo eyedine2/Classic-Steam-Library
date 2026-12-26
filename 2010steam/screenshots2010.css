@@ -1,0 +1,79 @@
+/* Screenshot manager, 2014 screenshotmanager.layout: colours from steam.styles (DialogBG 56 54 53, almostBlack 23 22 20, Text 209 207 205, Label 166 164 161, ButtonBorder 112 109 105, ButtonBorderDisabled 77 75 72) */
+body.st11ss-on .ModalPosition { visibility: hidden !important; }
+body.st11ss-on, body.st11ss-on .PopupFullWindow { background: #383635 !important; }
+.st11ss { position: fixed; left: 1px; right: 1px; top: 33px; bottom: 1px; z-index: 50; background: #383635; color: #D1CFCD; font: 13px Arial, sans-serif; overflow: hidden; user-select: none; }
+.st11ss *, .st11ss *::before, .st11ss *::after { box-sizing: border-box; }
+.st11ss ::-webkit-scrollbar { width: 17px; }
+.st11-title { position: fixed; left: 10px; top: 9px; z-index: 60; font: 12px Arial, sans-serif; color: #D1CFCD; pointer-events: none; }
+
+/* selector bar: label, then the 190px game box */
+.st11-sel { position: absolute; left: 10px; top: 8px; height: 26px; display: flex; align-items: center; }
+.st11-lbl { color: #A6A4A1; margin-right: 6px; }
+.st11-combo { position: relative; min-width: 190px; max-width: 330px; width: auto; height: 22px; padding: 0 22px 0 7px; display: flex; align-items: center; font-weight: 700; font-size: 13px; color: #D1CFCD; background: linear-gradient(#5C5956, #4A4846); border: 1px solid #706D69; border-radius: 3px; cursor: default; }
+.st11-combo:hover { background: linear-gradient(#6A6764, #555250); }
+.st11-combo-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+.st11-combo i { position: absolute; right: 7px; top: 8px; border: 4px solid transparent; border-top: 5px solid #D1CFCD; }
+.st11-menu { position: absolute; z-index: 70; max-height: 360px; overflow-y: auto; background: #23211F; border: 1px solid #706D69; padding: 1px; }
+.st11-mi { padding: 3px 8px; white-space: nowrap; color: #D1CFCD; }
+.st11-mi:hover { background: #4A4846; color: #fff; }
+.st11-mi.on { background: #353331; }
+
+/* wrap panel: gradient from the dialog colour to almost black, 1px frame, a faint dark band at the top */
+.st11-list { position: absolute; left: 10px; right: 350px; top: 36px; bottom: 40px; overflow-y: auto; overflow-x: hidden; padding: 5px; background: linear-gradient(#383635, #171614); border: 1px solid #4D4B48; border-radius: 3px; }
+.st11-list::before { content: ""; position: sticky; display: block; top: -5px; height: 0; }
+.st11-grid { display: flex; flex-wrap: wrap; gap: 5px; align-content: flex-start; }
+.st11-th { position: relative; width: 202px; height: 115px; padding: 1px; background: #000; border: 1px solid #000; }
+.st11-th img { display: block; width: 198px; height: 111px; object-fit: contain; background: #000; }
+.st11-th:hover { border-color: #5C5956; }
+.st11-th.on { border-color: #8BB9E0; box-shadow: 0 0 0 1px #8BB9E0; }
+.st11-th .up { position: absolute; right: 4px; bottom: 4px; width: 14px; height: 14px; background: rgba(35,33,31,.85); border: 1px solid #706D69; border-radius: 2px; }
+.st11-th .up::after { content: ""; position: absolute; left: 3px; top: 2px; width: 5px; height: 3px; border-left: 2px solid #8CB359; border-bottom: 2px solid #8CB359; transform: rotate(-45deg); }
+.st11-empty { text-align: center; padding-top: 60px; color: #A6A4A1; font-size: 16px; }
+.st11-empty:empty { display: none; }
+
+/* details region, 335 wide, no background of its own */
+.st11-det { position: absolute; right: 10px; top: 8px; bottom: 8px; width: 335px; }
+.st11-pv { position: absolute; left: 1px; top: 0; width: 333px; height: 250px; background: #000; display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
+.st11-pv img { max-width: 333px; max-height: 250px; display: block; }
+.st11-dt { position: absolute; left: 8px; right: 7px; top: 254px; display: flex; justify-content: space-between; color: #D1CFCD; }
+.st11-size { color: #A6A4A1; }
+.st11-cap { position: absolute; left: 5px; right: 3px; bottom: 84px; height: 44px; padding: 2px 4px; background: #000; color: #DEDEDE; border: 1px solid #4D4B48; font: italic 14px Arial, sans-serif; resize: none; overflow: hidden; user-select: text; }
+.st11-cap.ro { background: transparent; border-color: transparent; }
+.st11-cap::placeholder { color: #6F6F6F; }
+.st11-left { position: absolute; right: 5px; bottom: 66px; color: #A6A4A1; font-size: 11px; }
+.st11-vis { position: absolute; left: 8px; bottom: 38px; display: flex; align-items: center; gap: 6px; color: #A6A4A1; }
+.st11-vis select { height: 22px; background: linear-gradient(#5C5956, #4A4846); color: #D1CFCD; border: 1px solid #706D69; border-radius: 3px; font: 12px Arial; }
+.st11-chk { position: absolute; left: 8px; bottom: 9px; display: flex; align-items: center; gap: 6px; color: #D1CFCD; }
+.st11-chk input { display: none; }
+.st11-chk i { width: 13px; height: 13px; background: #000; border: 1px solid #706D69; position: relative; }
+.st11-chk input:checked + i::after { content: ""; position: absolute; left: 3px; top: 0; width: 4px; height: 8px; border: solid #D1CFCD; border-width: 0 2px 2px 0; transform: rotate(40deg); }
+.st11-btns { position: absolute; right: 7px; bottom: 5px; display: flex; gap: 5px; }
+.st11-bl { position: absolute; left: 10px; bottom: 10px; display: flex; gap: 5px; }
+.st11-btn { height: 23px; padding: 0 11px; font: 11px Arial, sans-serif !important; text-transform: uppercase !important; color: #D1CFCD; background: linear-gradient(#5C5956, #4A4846); border: 1px solid #706D69; border-radius: 3px; cursor: default; }
+.st11-btn:hover { background: linear-gradient(#6A6764, #555250); color: #fff; }
+.st11-btn:active { background: linear-gradient(#4A4846, #3B3937); }
+.st11-btn:disabled { color: #8E8C89; background: #3B3937; border-color: #4D4B48; }
+
+/* nothing selected */
+.st11-nt { position: absolute; left: 15px; right: 15px; top: 20px; font-size: 24px; color: #D1CFCD; line-height: 28px; }
+.st11-ni { position: absolute; left: 15px; right: 15px; top: 118px; font-size: 16px; color: #A6A4A1; line-height: 18px; }
+/* several selected */
+.st11-mimg { position: absolute; left: 50%; top: 80px; width: 136px; height: 88px; margin-left: -68px; background: url("images/ss_multi.png") no-repeat center / contain; }
+.st11-mcount { position: absolute; left: 0; right: 0; top: 92px; text-align: center; font-size: 60px; font-weight: 700; color: #D1CFCD; line-height: 66px; }
+.st11-msel { position: absolute; left: 0; right: 0; top: 180px; text-align: center; color: #D1CFCD; }
+.st11-mrow { position: absolute; left: 0; right: 0; top: 205px; text-align: center; color: #A6A4A1; }
+.st11-mrow .st11-sz { color: #D1CFCD; }
+.st11-mbtns { position: absolute; left: 0; right: 0; top: 260px; display: flex; justify-content: center; gap: 8px; }
+
+/* delete / upload dialogs and the full size view */
+.st11-modal { position: absolute; inset: 0; z-index: 80; background: rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+.st11-modal[hidden], .st11-menu[hidden], .st11-ctx[hidden], .st11-light[hidden] { display: none !important; }
+.st11-dlg { width: 325px; background: #383635; border: 1px solid #706D69; box-shadow: 0 0 0 1px #171614; }
+.st11-dlg-t { height: 26px; line-height: 26px; padding: 0 10px; font-size: 12px; background: linear-gradient(#4A4846, #2B2927); border-bottom: 1px solid #171614; }
+.st11-dlg-b { position: relative; padding: 18px 15px 8px 62px; min-height: 80px; color: #D1CFCD; }
+.st11-warn { position: absolute; left: 20px; top: 20px; width: 30px; height: 30px; border-radius: 50%; background: #C9A227; color: #171614; font: 700 20px/30px Arial; text-align: center; }
+.st11-dlg-b .st11-chk { position: static; margin-top: 12px; }
+.st11-dlg-f { display: flex; justify-content: flex-end; gap: 5px; padding: 10px 15px 14px; }
+.st11-light { position: absolute; inset: 0; z-index: 90; background: rgba(0,0,0,.94); display: flex; align-items: center; justify-content: center; }
+.st11-light img { max-width: 100%; max-height: 100%; display: block; }
+.st11-lc { position: absolute; bottom: 8px; left: 0; right: 0; text-align: center; color: #A6A4A1; font-size: 12px; }

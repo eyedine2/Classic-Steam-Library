@@ -1,0 +1,1565 @@
+/* modern rules for classes that the 2012 stylesheets do not know (generated) */
+.apphub_background{background-position: center top;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;}
+.apphub_HeaderBottomBG_ctn{position: relative;}
+.social_links{display: flex;
+	flex-direction: row;
+	margin-top: 4px;}
+.apphub_CardContentType.guide{margin: 0px;
+	visibility: visible;
+	background: none;}
+.apphub_CardControls{display: flex;}
+.apphub_CardRating.withRateButtons{}
+.apphub_CardRating.withRateButtons.starRating{min-width: 0px;}
+.apphub_CardRating.news{min-width: 0px;
+	margin-inline-end: 10px;}
+.apphub_CardRatingButtons{height: 22px;
+	padding-inline-start: 5px;}
+.apphub_CardMetaData .reward_btn_icon{vertical-align: middle;
+	margin-inline-end: 5px;}
+.apphub_CardMetaData .review_award_aggregated,
+.apphub_UserReviewCardContent .review_award_aggregated{display: inline-block;
+	color: #7cc5fb;
+	font-size: 14px;
+	padding-inline-start: 5px;}
+.apphub_UserReviewCardContent .review_award_aggregated{padding-inline-start: 10px;}
+.apphub_CardMetaData .review_award_aggregated > img,
+.apphub_UserReviewCardContent .review_award_aggregated > img{height: 16px;
+	margin-top: -3px;}
+.apphub_UserReviewCardContent .review_award_aggregated > img{vertical-align: middle;
+	margin-inline-end: 5px;}
+.review_award_ctn_hover .review_award{display: inline-block;
+	background-color: rgba(255, 255, 255, 0.05);
+	border-radius: 5px;
+	padding: 3px;
+	margin: 1px;}
+.review_award_ctn_hover .review_award_icon{width: 16px;
+	height: 16px;
+	vertical-align: middle;}
+.review_award_ctn_hover .review_award_count{color: #66c0f4;
+	font-size: 12px;
+	vertical-align: middle;
+	font-weight: bold;}
+.review_award_ctn_hover .review_award_count.hidden{display: none;}
+.apphub_CardRightData{display: flex;
+	margin-inline-start: auto;}
+.apphub_CardCommentCount.alignNews{position: relative;
+	margin-inline-start: auto;}
+.apphub_CardBG{width: 305px;
+	height: 126px;
+	position: absolute;
+	bottom: 42px;
+	right: 0px;
+	background-image: url( 'https://community.fastly.steamstatic.com/public/shared/images/apphubs/bg_workshopitem.png' );
+	background-repeat: no-repeat;}
+.apphub_CardBG.workshop{background-image: url( 'https://community.fastly.steamstatic.com/public/shared/images/apphubs/bg_workshopitem.png?v=1' );}
+.apphub_CardBG.guide{background-image: url( 'https://community.fastly.steamstatic.com/public/shared/images/apphubs/bg_guide.jpg' );}
+.apphub_NewsCardStats{display: flex;
+	position: absolute;
+	bottom: 15px;
+	right: 0px;}
+.apphub_CardContentGuideImage{float: left;
+	width: 64px;
+	height: 64px;
+	padding-inline-end: 10px;}
+.apphub_CardContentGuideTitle{background-color: #272f38;
+    border: 1px solid transparent;
+	
+	padding: 12px 9px 12px 9px;
+	margin: 0px 9px;
+	overflow: hidden;
+	color: white;
+	font-size: 14px;}
+.apphub_CardContentGuideDesc{padding: 12px 9px;
+    overflow: hidden;
+    height: 69px;
+    font-size: 13px;
+    line-height: 20px;
+    color: #8c8b8a;}
+.apphub_UserReviewCardContent{padding: 10px;
+	position: relative;}
+.apphub_UserReviewCardContent .appSmallLogo{float: left;
+	padding-inline-end: 15px;
+	margin-bottom: 5px;}
+.apphub_UserReviewCardContent .reviewInfo{float: left;
+	width: 300px;}
+.apphub_UserReviewCardStats{padding-top: 7px;
+	display: flex;}
+.apphub_CardContentMain .UserReviewCardContent_Footer{position: absolute;
+	width: 100%;
+	left: 0;
+	bottom: 0px;}
+.apphub_CardContentMain .UserReviewCardContent_Footer .gradient{background: -webkit-linear-gradient( top, rgba(13,19,27,0) 5%, rgba(13,19,27,1) 95%);
+	background: linear-gradient( to bottom, rgba(13,19,27,0) 5%, rgba(13,19,27,1) 95%);
+	height: 50px;}
+.apphub_CardContentMain .apphub_CardTextContent .date_posted{font-size: 11px;
+	color: #a0a08b;}
+.apphub_CardContentMain .apphub_CardTextContent .received_compensation{font-size: 11px;
+	color: #AB9569;}
+.apphub_CardContentMain .apphub_CardTextContent .refunded{font-size: 11px;
+	color: #DD8763;}
+.apphub_CardContentMain .UserReviewCardContent_Footer .content{background-color: #0d131b;
+	padding: 0 10px;}
+.apphub_UserReviewCardContent .found_helpful{font-size: 12px;
+	color: #636363;
+	margin: 0 0 14px 0;}
+.apphub_UserReviewCardContent .vote_header{margin-bottom: 13px;}
+.apphub_UserReviewCardContent .vote_header .title{font-size: 16px;
+	color: #d6d7d8;
+	font-family: 'Motiva Sans', arial, tahoma;
+	padding: 5px 0 0 0;}
+.apphub_UserReviewCardContent .vote_header .hours{font-size: 12px;
+	color: #d6d7d8;}
+.apphub_UserReviewCardContent .vote_header .thumb{float: left;
+	margin-inline-end: 10px;}
+.apphub_UserReviewCardContent .apphub_CardTextContent{line-height: 22px;
+	font-size: 14px;
+	color: #8c8b8a;
+	font-family: 'Motiva Sans', arial, tahoma;}
+.UserReviewCardContent_Footer .control_block .text{display: inline-block;
+	margin-inline-end: 9px;
+	color: #636363;
+	font-size: 12px;}
+.UserReviewCardContent_Footer .developer_response{margin-top: -10px;
+	padding-bottom: 5px;
+	color: #7cb8e4;}
+.Broadcast_Card .apphub_CardContentAppName{margin-left: 0px;
+	margin-right: 5px;
+	padding: 0px;}
+.Broadcast_Card a{outline: 0;}
+.Broadcast_Card.apphub_Card.interactable:hover .apphub_CardContentAppName a,
+.Broadcast_Card.apphub_Card.interactable:hover .apphub_CardContentViewers,
+.Broadcast_Card.apphub_Card.interactable:hover .apphub_CardContentTitle{color: #898989;}
+.Broadcast_Card .apphub_CardContentViewers{font-size: 13px;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; 
+
+			color: #636363;
+	float: right;
+	padding: 5px;}
+.Broadcast_Card.apphub_Card{max-width: 468px;
+	max-height: 362px;}
+.Broadcast_Card .apphub_CardContentMain{max-height: 267px;}
+.Broadcast_Card .apphub_CardContentPreviewImage{display: none;
+	max-width: 458px;
+	max-height: 257px;}
+.Broadcast_Card .apphub_CardContentMain{background-image: url( 'https://community.fastly.steamstatic.com/public/images/broadcast/apphub_default_thumbnail.jpg?v=2' );
+    background-repeat: no-repeat;
+    background-size: 100% 100%;}
+.apphub_ContentGuides{max-width: 638px;
+	width: 100%;
+	margin: 0;
+	float: left;
+	padding-bottom: 7px;
+	text-align: left;}
+.apphub_Guides .subtitle_ctn{background: rgba( 0, 0, 0, 0.4 );
+	padding: 16px;
+	display: flex;
+	align-items: top;
+	gap: 24px;
+	margin-bottom: 8px;}
+.apphub_Guides .subtitle{font-size: 14px;
+	color: #c6d4df;}
+.apphub_Guides #create_guide_btn{margin-left: auto;
+	white-space: nowrap;
+	height: fit-content;}
+.apphub_Guides .subtitle a{color: #c6d4df;
+	text-decoration:underline;}
+.apphub_Guides .subtitle a:hover{color: #fff;}
+.apphub_ContentGuides .workshopItemCollectionContainer{margin-bottom: 4px;}
+.apphub_ContentGuides .backgroundImg{display: none;}
+.apphub_ContentGuides .workshopItemCollection{display: flex;
+	background-color: rgba( 50, 77, 107, 0.8);
+	margin-bottom: 0px;}
+.apphub_ContentGuides .workshopItemCollection:hover{background-color: rgba( 59, 91, 127, 0.9);}
+.apphub_ContentGuides .workshopItemCollection .workshopItemShortDesc{font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; 
+
+			padding-top: 6px;
+	padding-bottom: 6px;}
+.apphub_ContentGuides .workshopItemCollection:hover .workshopItemShortDesc{color: #86adc6;}
+.apphub_ContentGuides .workshopItemCollection .workshopItem{height: 74px;
+	width: 74px;
+	min-height: 74px;}
+.apphub_ContentGuides .workshopItemCollection .workshopItemPreviewHolder,
+.apphub_ContentGuides .workshopItemCollection .workshopItemPreviewImage{height: 74px;
+	width: 74px;}
+.apphub_ContentGuides .workshopItemCollection .workshopItemDetails{margin-left: 10px;
+	width: 100%;}
+.apphub_ContentGuides .workshopItemCollection .workshopItemTitle{font-size: 17px;
+	font-weight: normal;
+	border-bottom: 1px #8F98A0 dotted;
+	padding-bottom: 5px;
+	line-height: 18px;}
+.apphub_ContentGuides .workshopItemPreviewHolder:hover{border-color: #3A3A3A;}
+.guides_home_section_title{color: #66C0F4;
+	font-size: 17px;
+	padding-bottom: 7px;
+	padding-top: 4px;}
+.guides_home_section_desc{color: #b2b2b2;
+	font-size: 12px;}
+.guides_home_section_title img{float: left;
+	padding-right: 5px;}
+.guides_home_view_all_link,
+.guides_home_view_all_link a,
+.guides_home_view_all_link a:visited{float: right;
+	color: #e5e5e5;
+	text-transform: uppercase;
+	font-size: 11px;
+	padding-top: 2px;}
+.guide_category_tags{position: relative;
+	top: -14px;
+	z-index: -1;}
+.guide_category_tags.collapsed{overflow: hidden;
+	height: 15px;}
+.guide_category_tags.collapsed .rightSectionDivider{display: none;}
+.guide_category_tags .rightSectionBrowseBarArrow{background-position: 0px 0px;
+	margin-top: -2px;
+	width: 17px;
+	height: 18px;
+	background-image: url('https://community.fastly.steamstatic.com/public/images//sharedfiles/workshop_section_arrow.png');
+	background-repeat: no-repeat;
+	background-position: bottom center;
+	margin-right: 0px;}
+.guide_category_tags.collapsed .rightSectionBrowseBarArrow{background-position: 0px 0px;
+	margin-top: -2px;
+	background-image: url('https://community.fastly.steamstatic.com/public/images//sharedfiles/workshop_dateselect_arrow.png');
+	background-repeat: no-repeat;
+	background-position: top center;
+	margin-right: 0px;}
+.guide_category_tags label{color: #fff;}
+.guide_category_tags label:hover{color: #66c0f4;
+	cursor: pointer;}
+.guide_category_tags_title{text-transform: uppercase;
+	cursor: pointer;
+	font-size: 12px;
+	color: #bebebe;}
+.guide_categories.collapsed{height: 125px;
+	overflow: hidden;
+	margin-bottom: 20px;
+	padding-bottom: 31px;}
+.guide_home_category_selection{display: block;
+	height: 56px;
+	width: 202px;
+	margin-right: 8px;
+	margin-bottom: 8px;
+	float: left;
+	background: #464646; 
+	background: -webkit-linear-gradient( top, #17435c 5%, #21658a 95%);
+	background: linear-gradient( to bottom, #17435c 5%, #21658a 95%);
+	border: 1px solid #1C1D1D;
+	cursor: pointer;;}
+.guide_home_category_selection:hover{background: #464646; 
+	background: -webkit-linear-gradient( top, #2f89bc 5%, #66c0f4 95%);
+	background: linear-gradient( to bottom, #2f89bc 5%, #66c0f4 95%);
+	border: 1px solid #5a5a5a;}
+.guide_home_category_selection .guide_category_icon{float: left;
+	height: 56px;
+	width: 56px;
+	margin-right: 4px;}
+.guide_home_category_selection:hover .guide_category_icon{display:none;}
+.guide_category_icon.highlightState{display: none;}
+.guide_home_category_selection:hover .guide_category_icon.highlightState{display: inline;}
+.guide_home_category_name{color: white;
+	font-size: 14px;
+	padding-top: 5px;}
+.guide_home_category_count{padding-top: 0px;
+	color: #2f89bc;}
+.guide_home_category_selection:hover .guide_home_category_count{color: #c6d4df;}
+.guideInfo{margin-top: 12px;
+	margin-left: -2px;
+	left: -5px;
+	max-width: 275px;
+	width: 100%;
+	height: 112px;
+	background-repeat:no-repeat;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/Guides_moreinfo.png');
+	cursor: pointer;}
+.guideInfoTitle{font-family: "Motiva Sans", Sans-serif;
+		font-weight: normal; 
+
+			font-size: 17px;
+	color: white;
+	padding-top: 28px;
+	padding-left: 12px;}
+.apphub_SectionFilterLabel.language{padding-left: 20px;}
+.apphub_SectionFilter .learnMore{padding: 16px;
+	color: #c6d4df;}
+.apphub_SectionFilter .learnMore a{text-decoration: underline;
+	color: #c6d4df;}
+.apphub_SectionFilter .learnMore a:hover{color: #fff;}
+.apphub_FollowGame{padding-right: 10px;}
+.apphub_FollowGameTooltip{font-size: 12px;
+	color: #6ca1d5;
+	cursor: pointer;
+	padding-left: 10px;
+	padding-right: 2px;}
+div.filterselect_options.language{width: auto;}
+div.filterselect .filterselect_arrow{position: absolute;
+	right: 0px;
+	top: 2px;
+	width: 17px;
+	height: 20px;
+	background-image: url( 'https://community.fastly.steamstatic.com/public/images/sharedfiles/workshop_dateselect_arrow.png' );
+	background-repeat: no-repeat;
+	background-position: top center;}
+div.filterselect.user_reviews_rating_filter{width: auto;
+	min-width: 150px;}
+div.filterselect_options.user_reviews_rating_filter{width: auto;
+	min-width: 150px;}
+.appHubSearchContainer{background-color: rgba( 0, 0, 0, 0.2 );
+	border: 1px solid #000000;
+	border-radius: 3px;
+	box-sizing: border-box;
+	max-width: 100%;
+	padding-left: 5px;
+	width: 242px;}
+.appHubSearchContainer:has( .appHubSearchTextInput:focus-visible ){outline: Highlight auto 1px;}
+.current_player_workshop_link a.dropdown{line-height: 27px;
+	padding-right: 18px;
+	background-image: url(  'data:image/gif;base64,R0lGODlhEwAMAIABAMXDwgAAACH5BAEAAAEALAAAAAATAAwAAAIUjI+py+0PEZh0wmpjjSfzD4aiUQAAOw==' );
+	background-position: right center;
+	background-repeat: no-repeat;}
+.right_column{position: relative;
+	float: right;
+	width: 295px;
+	margin: 0;
+	padding: 0;}
+.right_column .panel{background: linear-gradient(to right, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%) repeat scroll 0 0 rgba(0, 0, 0, 0);
+	padding: 12px;
+	margin-bottom: 12px;}
+.right_column .panel.adminArea{background: #50362e;}
+.right_column .panel.adminArea .title{padding-top: 0px;
+		margin-top: 0px;
+		color: #ca5029;}
+.right_column .primary_panel .browsePageGotoSharedFiles{background: rgba( 107, 135, 5, 0.4 );
+	padding: 12px;
+	margin-top: 1px;
+	font-size: 14px;
+	margin-bottom: 10px;}
+.right_column .primary_panel .browsePageGotoSharedFiles .viewMyRevenue .revenue_subtitle{color: #769106;
+	font-size: 12px;}
+.primary_panel_border{background: linear-gradient(to bottom, rgba(34, 50, 73, 1) 0%, rgba(11, 16, 23, 1) 100%);
+	padding: 1px;
+	box-shadow: 0 0 6px 0 #000000;
+	margin-top: 27px;}
+.primary_panel_border.panel_margin_small{margin-top: 33px;}
+.primary_panel_border.panel_margin_none{margin-top: 20px;}
+.primary_panel_border.panel_margin_large{margin-top: 65px;}
+.primary_panel{background: url('https://community.fastly.steamstatic.com/public/images/workshop/primary_panel_background.jpg') no-repeat 0px 0px #040508;}
+.primary_panel .playerAvatar img,
+.primary_panel .playerAvatar{padding: 0px;}
+.avatar_ctn{position: relative;
+	height: 84px;
+	float: left;}
+.avatar_workshop_overlay{background: url('https://community.fastly.steamstatic.com/public/images/workshop/avatar_overlay.png') no-repeat 0px 0px;
+	height: 84px;
+	width: 84px;
+	position: absolute;
+	top: 0px;
+	left: 0px;}
+.menu_panel{padding: 12px;}
+.right_column .panel .title{font-size: 11px;
+	text-transform: uppercase;
+	margin: 16px 0 3px 0;
+	color: #67c1f5;}
+.playerAvatar.float_left{float: left;
+	margin-bottom: 20px;}
+.current_player_workshop_title a{padding-top: 10px;
+	padding-left: 50px;
+	float: left;
+	color: #67c1f5;
+	font-size: 16px;
+	font-family: 'Motiva Sans Light', Arial, Tahoma;}
+.current_player_workshop_title a:hover{color: #67c1f5;}
+.current_player_workshop_link{padding-left: 50px;
+	float: left;}
+.current_player_workshop_link a{font-size: 14px;
+	color: #ffffff;}
+.section_title_ctn .ico16{margin-top: -4px;
+	margin-right: 4px;}
+.slider{position: absolute;
+	left: 39px;
+	right: 39px;
+	top: 0px;
+	bottom: 0px;
+	background-color: rgba( 0, 0, 0, 0.2 );
+	border-radius: 3px;}
+.slider .handle{position: absolute;
+	top: 0;
+	background-color: rgba( 35, 60, 81, 0.4 );
+	border-radius: 3px;
+	height: 18px;
+	width: 60px;
+	cursor: pointer;}
+.slider_container .handle:hover{opacity: 1;
+	background: #3d6c8d; 
+	background: -moz-linear-gradient(-45deg,  #3d6c8d 0%, #2e5470 100%); 
+	background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#3d6c8d), color-stop(100%,#2e5470)); 
+	background: -webkit-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: -o-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: -ms-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: linear-gradient(135deg,  #3d6c8d 0%,#2e5470 100%); 
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#3d6c8d', endColorstr='#2e5470',GradientType=1 );}
+.filterOption{margin-left: -10px;
+	padding-left: 10px;
+	margin-right: -10px;
+	padding-top: 0px;
+	padding-bottom: 3px;}
+.filterOption:hover{cursor: pointer;
+	background-color: rgba(27,43,59,1);}
+.selectTagsFilter{color: white;
+	font-size: 14px;
+	width: 100%;}
+.tooltip.small{font-size: 11px;
+	cursor: help;
+	color: #9099a1;}
+.btn_medium .ico16{margin: 7px 0;
+	vertical-align: top;}
+.ico18.thumb_down{background-position: -18px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico18.thumb_down{background-position: -90px 0px;}
+.btn_active .ico18.thumb_down,
+.active .ico18.thumb_down{background-position: -54px 0px;}
+.ico18.thumb_up{background-position: 0px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico18.thumb_up{background-position: -72px 0px;}
+.btn_active .ico18.thumb_up,
+.active .ico18.thumb_up{background-position: -36px 0px;}
+.ico16{display: inline-block;
+	width: 16px;
+	height: 16px;
+	background: url(https://community.fastly.steamstatic.com/public/shared/images/buttons/icons_16.png?v=5);
+	vertical-align: text-top;}
+.ico16.comment{background-position: 0px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.comment{background-position: -16px 0px;}
+.ico16.thumb_down{background-position: -32px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.thumb_down{background-position: -48px 0px;}
+.btn_active .ico16.thumb_down,
+.active .ico16.thumb_down{background-position: -64px 0px;}
+.ico16.thumb_up{background-position: -80px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.thumb_up{background-position: -112px 0px;}
+.btn_active .ico16.thumb_up,
+.active .ico16.thumb_up{background-position: -96px 0px;}
+.ico16.thumb_downv6{background-position: -64px -16px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.thumb_downv6{background-position: -80px -16px;}
+.btn_active .ico16.thumb_downv6,
+.active .ico16.thumb_downv6{background-position: -96px -16px;}
+.ico16.thumb_upv6{background-position: -112px -16px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.thumb_upv6{background-position: -144px -16px;}
+.btn_active .ico16.thumb_upv6,
+.active .ico16.thumb_upv6{background-position: -128px -16px;}
+.ico16.arrow_up{background-position: 0px -16px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.arrow_up{background-position: -16px -16px;}
+.ico16.arrow_down{background-position: -48px -16px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.arrow_down{background-position: -32px -16px;}
+.ico16.report{background-position: -128px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.report{background-position: -144px 0px;}
+.btn_active .ico16.report,
+.active .ico16.report{background-position: -160px 0px;}
+.ico16.reportv6{background-position: -256px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.reportv6{background-position: -272px 0px;}
+.btn_active .ico16.reportv6,
+.active .ico16.reportv6{background-position: -288px 0px;}
+.ico16.arrow_next{background-position: -176px 0px;}
+.ico16.checkbox{background-position: -192px 0px;}
+.ico16.bucketnew{background-position: -208px 0px;}
+.ico16.bucketqueue{background-position: -224px 0px;}
+.ico16.bucketrefresh{background-position: -240px 0px;}
+.ico16.bucketfollow{background-position: -176px -16px;}
+.ico16.bucketfavorite{background-position: -192px -16px;}
+.ico16.funny{background-position: -208px -16px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.funny{background-position: -224px -16px;}
+.btn_active .ico16.funny,
+.active .ico16.funny{background-position: -224px -16px;}
+.ico16.bluearrow_down{background-position: -304px 0px;}
+.ico_hover:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):hover .ico16.bluearrow_down{background-position: -304px -16px;}
+.btn_active .ico16.bluearrow_down,
+.active .ico16.bluearrow_down{background-position: -304px -16px;}
+.forum_newtopic_input_area{overflow: hidden;}
+.forum_topic_award_count{font-size: 14px;
+	float: right;
+	color: #c6d4df;
+	padding-left: 5px;}
+.forum_topic_award_count{padding-left: 10px;
+	padding-right: 5px;}
+.forum_topic_award_count img{vertical-align: middle;
+	height: 20px;}
+.forum_topic_award_count img{padding-right: 3px;}
+.forum_topic_details.has_reactions .forum_topic_lastpost{padding-right: 2px;}
+.forum_topic_answer{width: 12px;
+	height: 12px;}
+.forum_paging_summary{overflow: hidden;
+	flex: 1;}
+.forum_op .community_award_ctn > .community_award.purchaseable:nth-child(n+4),
+.forum_op .community_award_ctn > .community_award.unpurchaseable,
+.commentthread_comment_content .community_award_ctn > .community_award.purchaseable:nth-child(n+4),
+.commentthread_comment_content .community_award_ctn > .community_award.unpurchaseable{display: none;}
+.forum_op .community_award_ctn > .community_award.more_btn,
+.commentthread_comment_content .community_award_ctn > .community_award.more_btn{display: block;}
+.forum_op .community_award_ctn.show_all_awards > .community_award.purchaseable,
+.forum_op .community_award_ctn.show_all_awards > .community_award.unpurchaseable,
+.commentthread_comment_content .community_award_ctn.show_all_awards > .community_award.purchaseable,
+.commentthread_comment_content .community_award_ctn.show_all_awards > .community_award.unpurchaseable{display: block;}
+.forum_op .community_award_ctn.show_all_awards > .community_award.more_btn,
+.commentthread_comment_content .community_award_ctn.show_all_awards > .community_award.more_btn{display: none;}
+.forumtopic_comments .commentthread_comment_actions{margin-right: 0px;}
+.forum_op_footer{display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: baseline;
+	margin-top: 16px;
+	color: #56636b;
+	font-size: 11px;}
+.forum_op_footer .link_ctn{display: flex;
+	flex-direction: row;
+	justify-content: flex-end;
+	align-items: center;}
+.forum_op_footer a{color: #56636b;}
+.forum_topic_blocked .forum_op_header{display: none;}
+.forumtopic_answer .answer_quote div.bb_code{border: 1px solid #457592;}
+.forum_author_menu{}
+.forum_op_header{margin-bottom: 20px;}
+.forum_comment_actions_ctn{margin-left: auto;
+	display: flex;
+	flex-direction: row-reverse;
+	justify-content: flex-end;}
+.bottom_breadcrumbs{margin-top: 16px;}
+.discussions_searchSort{float: right;
+	line-height: 32px;	
+	width: 100%;
+	text-align: right;}
+.forum_search_notice{padding: 0 6px;}
+.forum_banuser_header > .playername{font-weight: bold;}
+.grouped_searchresults_forumname{margin: 12px 0 0 0;
+	padding: 4px 8px;
+	line-height: 24px;
+	border-top-left-radius: 3px;
+	border-top-right-radius: 3px;
+	background: -webkit-linear-gradient( top, rgba( 0, 0, 0, 0.2 ) 5%, rgba( 0, 0, 0, 0 ) 95%);
+	background: linear-gradient( to bottom, rgba( 0, 0, 0, 0.2 ) 5%, rgba( 0, 0, 0, 0 ) 95%);}
+.forumselector label{color: #ffffff;
+	line-height: 25px;
+	margin-inline-start: 1%;}
+.comment_footer_ctn{display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 16px;}
+input[type=text]:where(:not(.noOpinionatedGlobalStyles input[type=text])),
+input[type=password]:where(:not(.noOpinionatedGlobalStyles input[type=password])),
+input[type=number]:where(:not(.noOpinionatedGlobalStyles input[type=number])),
+select:where(:not(.noOpinionatedGlobalStyles select)){color: #909090;
+	background-color: rgba( 0, 0, 0, 0.2 );
+	border: 1px solid #000;
+	
+	
+	border-radius: 3px;}
+div#footer.compact{position: sticky;
+    bottom: 0;
+    left: 0;
+    width: fit-content;
+    padding: 0;
+    background: none;
+    z-index: 3;}
+div#footer.compact .footer_content{width: calc((100vw - 948px)/2);}
+div#footer.compact .footer_content #footerText{padding: 0 0 24px 12px;
+    line-height: 16px;
+    color: #537793;}
+div#footer.compact .footer_content #footerText a{display: inline-block;
+    margin-right: 12px;
+    margin-bottom: 7px;
+    color: #799AB4;}
+div#footer.compact .footer_content #footerText a:hover{color: white;}
+div#footer.compact .footer_content #footerText .link_ssa,
+div#footer.compact .footer_content #footerText .copyright{display: block;}
+.commentthread_header_and_count{background-image: url( data:image/png;base64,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 );
+	background-repeat: no-repeat;
+	background-position: 0 4px;
+	padding-left: 24px;
+	overflow: hidden;
+	display: flex;
+	justify-content: space-between;}
+.commentthread_count_label{margin-right: 8px;}
+.commentthread_subscribe_checkbox_ctn{display: flex;
+	gap: 4px;}
+.commentthread_subscribe_ctn{display: inline-block;
+	white-space: nowrap;
+	font-size: 12px;
+	cursor: pointer;}
+.commentthread_subscribe_hint{font-size: 10px;
+	line-height: 12px;
+	vertical-align: text-top;
+	cursor: default;}
+.commentthread_subscribe_hint .commentthread_subscribe_hint_q{color: #66c0f4;}
+.commentthread_subscribe_checkbox{display: inline-block;
+	position: relative;
+	height: 12px;
+	width: 12px;
+	vertical-align: middle;
+
+	border: 1px solid #385377;
+	border-top-color: #070a0f;
+	border-left-color: #070a0f;
+
+	border-top-right-radius: 1px;
+	border-bottom-left-radius: 1px;
+
+	background: rgba( 0, 0, 0, 0.2 );}
+.commentthread_subscribe_check{position: absolute;
+	display: none;
+	top: -1px;
+	left: -1px;
+	right: -1px;
+	bottom: -1px;
+
+	background: url( 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAASJJREFUeNpi/P//PwMlgIVcjcGLD70H0UzkaA6cv/cpkBIgywC/mdvOMLGwSsHMIskA145FM1m5eIxB7B+Pnz9YG2t3gGgDrArbi/mkFdJA7J+fPxzYWhWuSLQXlF0CfSUMLOtB7H9/fj87NaW+ESaHYoBJelWaXdWkBnQDdMIzehiZmHhB7Du71pS8unb+AFYD5G08ZopqGtQ7Nc3uZWRkBPvVa9K6TSwcnGog9uvrFxovL5++HFkPI3JC8p+98yayYhANMhBEf3//ZvP2/OBGoPqzOA1AN+T/v3+fQU7/8+P7reP9FenITsfqBRAAKQRpAJsO1Awy5MrKGSXYNGN1AQwELTzwCWTA83NHS471V/biiiFGSjMTEwOFgGIDAAIMAKHJfj735eNRAAAAAElFTkSuQmCC' ) no-repeat center;}
+.commentthread_subscribe_ctn.checked .commentthread_subscribe_check{display: block;}
+.commentthread_subscribe_ctn.waiting .commentthread_subscribe_check{display: block;
+	background-image: url( 'https://community.fastly.steamstatic.com/public/images/login/throbber.gif' );
+	background-size: contain;}
+.commentthread_pagelinks_ctn{height: fit-content;
+	line-height: normal;}
+.commentthread_pagelinks{margin: 0 8px;}
+.commentthread_pagedropdown{display: none;}
+.commentthread_pagedropdown select{width: auto;
+	cursor: pointer;}
+.commentthread_comment_content{display: flex;
+	flex-direction: column;
+	width: 100%;}
+.commentthread_comment_content .forum_comment_moderate,
+.forum_op .forum_comment_moderate{visibility: hidden;}
+.commentthread_comment_content:hover .forum_comment_moderate,
+.forum_op:hover .forum_comment_moderate{visibility: visible;}
+.author_name_group{display: flex;
+	flex-direction: column;
+	align-items: flex-start;}
+.commentthread_comment_author .flex_row{display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;}
+.commentthread_comment_actions{margin-right: 8px;
+	display: flex;
+	flex-grow: 1;
+	justify-content: flex-end;
+	align-items: flex-start;}
+.commentthread_comment_actions .actionlink{margin-left: 10px;}
+.share_ctn{display: flex;}
+.group_content_bodytext{padding-left: 5px;
+	padding-right: 9px;}
+.grouppage_content_area{padding-top: 10px;}
+.grouppage_content_area h1{color: #ffffff;
+	font-size: 1.7em;
+	font-weight: normal;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;}
+.grouppage_content_area h2{color: #66C0F4;
+	font-size: 1.7em;
+	font-weight:normal;
+	margin: 0;
+	text-decoration: none;}
+.admin_option_icon{vertical-align: middle;
+	margin-right: 8px;}
+.grouppage_content_area .forum_paging_header{margin-top: 0px;}
+#group_tab_content_curation.grouppage_content_area h2{font-size: 17px;}
+.curation_app_form div.subheader{padding-top: 0px;}
+.curation_app_details_header .thumb{float: left;
+	margin-right: 10px;}
+.modalContentDismissImage{position: absolute;
+	top: 5px;
+	right: -4px;
+	cursor: pointer;
+	width: 18px;
+	height: 14px;}
+.playerAvatar.profile_header_size .playerAvatarAutoSizeInner .profile_avatar_frame{}
+.playerAvatar.profile_header_size .playerAvatarAutoSizeInner .profile_avatar_frame > img,
+.playerAvatar.profile_header_size .playerAvatarAutoSizeInner .profile_avatar_frame > picture > img{transform: scale(1.22);}
+.btn_profile_action > span > .reward_btn_icon{vertical-align: middle;}
+.screenshot_showcase_staticon.favorite{display: inline-block;
+	background-image: url( 'https://community.fastly.steamstatic.com/public/images/sharedfiles/ico_fav_tiled.png' );
+	background-repeat: no-repeat;
+	background-position: 0 -65px;
+	width: 17px;
+	height: 17px;}
+.published_file_icon.guide{background-position: -57px center;}
+.profile_comment_area .author_name_group{flex-direction: column;
+	align-items: flex-start;
+	gap: 1px;}
+.profile_comment_area .commentthread_header_and_count{width: 100%;
+	background-image: none;
+	padding-left: 0;;}
+.profile_comment_area .commentthread_subscribe_checkbox{display: inline-block;
+    position: relative;
+    height: 12px;
+    width: 12px;
+    vertical-align: middle;
+    border: 1px solid rgba(255, 255, 255, .1);
+    border-top-color: rgba(255, 255, 255, 0.2);
+    border-left-color: rgba(255, 255, 255, 0.2);
+    border-top-right-radius: 1px;
+    border-bottom-left-radius: 1px;
+    background: rgba(255, 255, 255, 0.2);}
+.profile_comment_area .commentthread_subscribe_ctn{display: flex;
+	flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+	font-weight: 400;}
+.newmodal_content a.bb_link:hover,
+.profile_summary a.bb_link:hover,
+.showcase_notes a.bb_link:hover{text-decoration: underline;}
+.playerAvatar .profile_avatar_frame{position: absolute;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+	pointer-events: none;}
+.playerAvatar .profile_avatar_frame > img,
+.playerAvatar .profile_avatar_frame > picture > img{transform: scale(1.23);
+	width: 32px;
+	height: 32px;
+	background: none;}
+.playerAvatar.medium .profile_avatar_frame > img,
+.playerAvatar.medium .profile_avatar_frame > picture > img{width: 64px;
+	height: 64px;
+	transform: scale(1.225);}
+.persona,
+a.persona,
+.persona a{color:#898989;}
+.persona.online,
+a.persona.online,
+.persona.online a{color:#57cbde;}
+.persona.in-game,
+a.persona.in-game,
+.persona.in-game a{color:#90ba3c;}
+.persona.golden,
+a.persona.golden,
+.persona.golden a{color:#e4ca63;}
+.miniprofile_hover{position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 5000;
+	font-family: "Motiva Sans", sans-serif;}
+.miniprofile_hover_inner.shadow_content{margin: 11px;}
+.miniprofile_playersection .player_content .persona{font-size: 20px;}
+.miniprofile_playersection .player_content .persona{white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	width: 200px;}
+.miniprofile_featuredcontainer .description{margin-inline-start: 12px;
+	margin-top: auto;
+	margin-bottom: auto;
+	font-size: 14px;
+	overflow: hidden;
+	white-space: nowrap;
+
+	font-family: "Motiva Sans", Arial, Helvetica, sans-serif;}
+.miniprofile_featuredcontainer .description .name{overflow: hidden;
+	text-overflow: ellipsis;
+	color: #b1b1b1;}
+.miniprofile_featuredcontainer .description .xp{font-size: 12px;
+	color: #6b6a6a;}
+.popup_block_new{z-index: 200;
+	position: absolute;
+	box-shadow: 0 0 12px #000000;}
+.popup_block_new.popup_block_hidden_until_visible{opacity: 1.0;
+	transition: opacity 200ms;}
+.popup_block_new.popup_block_hidden_until_visible:not(.visible){opacity: 0;
+	pointer-events: none;}
+.popup_block_new .popup_body{border: 1px solid #3D4450;
+
+	position: relative;
+
+	background-color: #3D4450;}
+.page_current{padding: 0px 16px;
+	display: inline-block;
+	border: 1px transparent;
+	border-radius: 3px;}
+.ugc.has_adult_content{overflow: hidden;}
+.ugc.has_adult_content img,
+.ugc.has_adult_content div.imgWallItem{filter: blur( 30px );}
+.ugc.banned.has_adult_content img,
+.ugc.banned.has_adult_content.profile_media_item{box-shadow: inset 0px 0px 1px 1px #ff0000;}
+.ugc.has_adult_content.internet_explorer{background-color: black;}
+.ugc.has_adult_content.internet_explorer img{opacity: 0;
+	filter: none;}
+.ugc.has_adult_content.internet_explorer div.imgWallItem{filter: none;
+	opacity: 0.05;}
+.ugc.has_adult_content .workshopItemDetails,
+.ugc.has_adult_content .myguide_showcase_item{opacity: 0.25;}
+.ugc.has_adult_content.ugc_show_warning_image::after{content: "";
+	background: url( https://community.fastly.steamstatic.com/public/shared/images/ico/icon_content_warning.png ) center center no-repeat;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	pointer-events: none;}
+.ugc.has_adult_content.dynamiclink_box::after{width: 88px;}
+.ugc .ugc_warning{display: none;}
+.ugc.has_adult_content .ugc_warning{display: block;
+	position: absolute;
+	width: 100%;
+	top: 0;
+	left: 0;
+	font-size: 0.75em;
+	vertical-align: top;
+	text-align: center;
+	color: #ffffff;
+	background-color: rgba(0,0,0,0.25);
+	padding-top: 10px;
+	padding-bottom: 10px;}
+.ugc.has_adult_content .ugc_warning:hover{color: #ffffff;}
+.ugc.has_adult_content .ugc_warning.large{font-size: 1.25em;
+	top: 12%;}
+.ugc.has_adult_content .ugc_warning .ugc_inline_option{display: inline-block;
+	text-decoration: underline;}
+.ugc.has_adult_content .ugc_warning .ugc_inline_option:hover{color: #66C0F4;}
+.ugc.has_adult_content .ugc_warning .ugc_warning_image{background: url( https://community.fastly.steamstatic.com/public/shared/images/ico/icon_content_warning.png ) center center no-repeat;
+	width: 100%;
+	height: 36px;
+	pointer-events: none;}
+div.bb_h2{color: #5aa9d6;
+	margin-bottom: 6px;
+	margin-top: 8px;
+	font-size: 18px;
+	line-height: 21px;
+	font-weight: 400;
+	clear:both;}
+.ModernBBStyles div.bb_h2{font-size: 26px;
+    line-height: 29px;
+    font-weight: 400;
+    color: #ffffff;}
+.ModernBBStyles a.bb_link{color: #80bcd2;}
+span.bb_link_host{font-size: 10px;
+	color: #7e8391;
+	padding: 4px;
+	top: -1px;}
+div.bb_code{border: 1px solid #535354;
+	border-radius: 3px;
+	padding: 12px;
+	margin: 8px;
+
+	font-size: 11px;
+	font-family: Consolas,monospace;
+	white-space: pre;
+	white-space: pre-wrap;
+	overflow-x: auto;}
+video.bb_video{width: 100%;}
+.bb_ul > li{list-style-position: outside;
+	list-style-type: disc;}
+.v_scrollbar > .handle{background: #3d6c8d; 
+	background: -moz-linear-gradient(-45deg,  #3d6c8d 0%, #2e5470 100%); 
+	background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,#3d6c8d), color-stop(100%,#2e5470)); 
+	background: -webkit-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: -o-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: -ms-linear-gradient(-45deg,  #3d6c8d 0%,#2e5470 100%); 
+	background: linear-gradient(135deg,  #3d6c8d 0%,#2e5470 100%); 
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#3d6c8d', endColorstr='#2e5470',GradientType=1 ); 
+	border-radius: 2px;}
+.v_scrollbar.vertical > .handle{height: 24px;
+	width: 14px;}
+.v_scrollbar.horizontal > .handle{height: 14px;
+	width: 24px;}
+.community_award_ctn{display: flex;
+	flex-wrap: wrap;
+	gap: 3px;}
+.community_award_count.hidden{display: none;}
+.community_award_ctn_hover .community_award .community_award_count.hidden{display: none;}
+.china_footer_social_box.tooltip{cursor: default;
+    user-select: none;}
+.shared_autocollapse_ctn.collapsed .shared_autocollapse_fade{display: flex;
+	justify-content: center;
+	align-items: flex-end;}
+.rightSectionTopTitle.condensed{margin-bottom: 2px;}
+.browseOption.notSelected:hover,
+.browseOption.notSelected.gpfocus{cursor: pointer;
+	background-color: rgba(27,43,59,1);}
+.browseOption.notSelected:hover a,
+.browseOption.notSelected.gpfocus a{color: #67c1f5;}
+.browseOption.notSelected a:hover{text-decoration: none;}
+.workshopItem .ugc{margin-bottom: 6px;}
+.highlight_player_item{position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;}
+.workshopItemCollection .workshopItemAuthorLine{color: #518aad;
+	padding-top: 2px;}
+.workshopItem .workshopItemPreviewImage.hidden{border-color: #E58723;
+	border-style: solid;
+	border-width: 1px;}
+.workshopBrowseSortingControls a.dropdown{padding-right: 20px;
+	background-image: url(  'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAMCAYAAACA0IaCAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MUFBQkYyMTI2QjhGMTFFNDlDQkJDQkEwNzc3NkZDQ0IiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MUFBQkYyMTM2QjhGMTFFNDlDQkJDQkEwNzc3NkZDQ0IiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxQUFCRjIxMDZCOEYxMUU0OUNCQkNCQTA3Nzc2RkNDQiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxQUFCRjIxMTZCOEYxMUU0OUNCQkNCQTA3Nzc2RkNDQiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PmBJsMgAAABKSURBVHjaYvz//z8DtQATAxXBqGGkAxZ0gWNHDuONXisbW0aiXWZta4dTMT45nN7EpomQQXjDDFkzMQZhDTO0HMGIRYw+sQkQYABhFRFejI1rLQAAAABJRU5ErkJggg==' );
+	background-position: right center;
+	background-repeat: no-repeat;
+	margin-right: 0px;
+	padding-top: 5px;
+	padding-left: 10px;}
+.workshopBrowseSortingControls a.dropdown.hover{color: #67c1f5;
+	margin-top: auto;
+	vertical-align: baseline;
+	border-right: none;
+	line-height: 20px;
+	height: auto;
+	background-color: #334256;
+	border-top-left-radius: 3px;
+	border-top-right-radius: 3px;
+	margin-right: 4px;}
+.workshopItemDescriptionTitle > .detail{display: inline-block;
+		float: right;
+		text-transform: none;
+		margin-right: 10px;
+		font-size: 11px;}
+.workshopItemDescriptionTitle > .detail a{color: #67c1f5;}
+.filterOption.checked{background: -webkit-linear-gradient( left, rgba( 87, 110, 4, 0 ) 0%,rgba( 87, 110, 4, 1 ) 100%);
+	background: linear-gradient( to right, rgba( 87, 110, 4, 0 ) 0%,rgba( 87, 110, 4, 1 ) 100%);}
+.filterOption{align-items: center;
+	display: flex;
+	flex-direction: row;
+	margin-left: -10px;
+	padding-left: 10px;
+	margin-right: -10px;
+	min-height: 20px;
+	padding-block: 2px;}
+.filterOption:hover{background-color: rgba(27,43,59,1);}
+.filterOption > label{align-items: center;
+	display: flex;
+	flex: 1 0 0;
+	flex-direction: row;}
+.filterOption .tag_filter_control_not{float: right;
+	margin-inline-end: 3px;
+	width: 16px;
+	height: 16px;
+	cursor: pointer;}
+.filterOption .tag_filter_control_not img{opacity: 0.1;}
+.filterOption .tag_filter_control_not.checked img{opacity: 1;}
+.modal_box .updateKVTagsForm{width: 502px;
+	background-color: #1a2635;
+	padding: 20px;}
+.sharedfiles_item_page_header .breadcrumbs{text-decoration: none;
+	text-align: left;
+	max-width: 948px;
+	padding: 20px 0 0 0;
+	margin: 0 auto;
+	width: 100%;}
+.sharedfiles_item_page_header .breadcrumbs,
+.sharedfiles_item_page_header .breadcrumbs a{font-family: "Motiva Sans", Arial, Helvetica, sans-serif;
+	color: #8f98a0;
+	font-size: 12px;}
+.sharedfiles_item_page_header .breadcrumbs a:hover{color: #ffffff;
+	text-decoration: none;}
+.workshopItemRatings{float: right;}
+.dotted_hr_uri{background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAABCAYAAAAb4BS0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6QzhBQzZDQTlCREVBMTFFNDk0NjlEOTA4MUExQjU3N0UiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6QzhBQzZDQUFCREVBMTFFNDk0NjlEOTA4MUExQjU3N0UiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpDOEFDNkNBN0JERUExMUU0OTQ2OUQ5MDgxQTFCNTc3RSIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpDOEFDNkNBOEJERUExMUU0OTQ2OUQ5MDgxQTFCNTc3RSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PnDA1kcAAAAWSURBVHjaYkg78CUNiI3////PABBgADJRB8uinSMKAAAAAElFTkSuQmCC);}
+a.tooltip{cursor: pointer;
+	color: inherit;}
+.homeTabSpacer{padding-top: 75px;
+	clear: both;
+	position: relative;}
+.homeTabSpacer > div{position: relative;}
+.service_provider_url a.tooltip{color: #ebebeb;}
+.workshop_header{max-width: 948px;
+	height: 248px;
+	background-repeat: no-repeat;
+	position: relative;
+	box-shadow: 0 0 6px 0 #000000;}
+.customBrowseLink{display: block;
+	flex-basis: 60%;
+	height: 100%;}
+.localmenu_content .customBrowseDesc{margin-bottom: 16px;}
+.workshop_browse_menu_area{align-items: center;
+	display: flex;
+	flex-direction: row;
+	padding-inline: 20px 5px;
+	background: -webkit-linear-gradient( left, rgba( 43, 60, 85, 0.8 ) 5%,rgba( 42, 63, 95, 0.2 ) 95%);
+	background: linear-gradient( to right, rgba( 43, 60, 85, 0.8 ) 5%,rgba( 42, 63, 95, 0.2 ) 95%);}
+.workshop_browse_tab{border-bottom: 2px solid transparent;
+	color: #cccccc;
+	display: inline-block;
+	font-size: 14px;
+	line-height: 25px;
+	padding-block: 8px;}
+.workshop_browse_tab.drop{padding-right: 0px;}
+.workshop_browse_tab a{color: #cccccc;
+	padding-inline: 10px;}
+.workshop_browse_tab.active{border-bottom-color: #ffffff;}
+.workshop_browse_tab a:hover,
+.workshop_browse_tab.active a:hover{color: #67c1f5;}
+.workshop_browse_tab.active,
+.workshop_browse_tab.active a{color: #fff;}
+.workshop_browse_tab a.dropdown{padding-right: 20px;
+	background-image: url(  'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAMCAYAAACA0IaCAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MUFBQkYyMTI2QjhGMTFFNDlDQkJDQkEwNzc3NkZDQ0IiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MUFBQkYyMTM2QjhGMTFFNDlDQkJDQkEwNzc3NkZDQ0IiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxQUFCRjIxMDZCOEYxMUU0OUNCQkNCQTA3Nzc2RkNDQiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxQUFCRjIxMTZCOEYxMUU0OUNCQkNCQTA3Nzc2RkNDQiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PmBJsMgAAABKSURBVHjaYvz//z8DtQATAxXBqGGkAxZ0gWNHDuONXisbW0aiXWZta4dTMT45nN7EpomQQXjDDFkzMQZhDTO0HMGIRYw+sQkQYABhFRFejI1rLQAAAABJRU5ErkJggg==' );
+	background-position: right center;
+	background-repeat: no-repeat;
+	margin-right: 4px;
+	padding-top: 5px;}
+.workshop_browse_tab a.dropdown.hover{color: #67c1f5;
+	margin-top: auto;
+	vertical-align: baseline;
+	border-right: none;
+	line-height: 20px;
+	height: auto;
+	background-color: #334256;
+	border-top-left-radius: 3px;
+	border-top-right-radius: 3px;
+	margin-right: 4px;}
+.workshop_browse_search{background-color: rgba( 0, 0, 0, 0.6 );
+	border-radius: 4px;
+	border-left: 1px solid #000;
+	border-top: 1px solid #000;
+	border-right: 1px solid #354357;
+	border-bottom: 1px solid #354357;
+	height: 32px;}
+.workshop_browse_menu_area > :last-child{flex: 0 1 297px;
+	margin-inline-start: auto;}
+input.search_text{background: transparent;
+	color: white;
+	border: none;
+	flex: 1 0 0;
+	height: 31px;
+	padding: 0;}
+input.search_text.default_text{color: #6d6d6a;
+	font-style: italic;}
+.search_text_submit_img{width: 23px;
+	height: 18px;
+	cursor: pointer;}
+a.dropdown.hover,
+a.dropdown:hover{color: #e5e5e5;
+	border-right: none;
+	border-top-left-radius: 3px;
+	border-top-right-radius: 3px;}
+.browseApps{background-color: #264055;
+	margin-top: 10px;
+	margin-bottom: 20px;
+	box-shadow: 0px 0px 4px rgba(0,0,0,0.4), 0px 0px 150px rgba(0,0,0,0.4) inset;}
+.browseAppsTitleContainer{padding: 10px;
+	background-color: rgba( 0, 0, 0, 0.6 );}
+.browseAppsTitle{font-size: 21px;
+	line-height: 27px;
+	font-family: 'Motiva Sans Light', Arial, Tahoma;}
+.browseAppsTitle .highlight{color: #ffffff;}
+.browseAppsTitle.beta{color: #e16500;}
+.searchApps{float: right;
+	position: relative;
+	width:279px;
+	height:30px;
+	background-image: url(https://community.fastly.steamstatic.com/public/images/sharedfiles/ig/searchbox_workshop_bg_wide.png);
+	background-repeat:no-repeat;
+	padding: 0;
+	margin: 0;}
+input.searchAppsInput{padding: 0;
+	margin: 0;
+	border: none;
+	outline: none;
+	position: absolute;
+	top: 6px;
+	left: 6px;
+	width: 215px;
+	font-style: italic;
+	background-color: transparent;
+	box-shadow: none;}
+.searchAppImage{position: absolute;
+	top: 6px;
+	right: 7px;
+	width: 23px;
+	height: 18px;
+	padding: 0;
+	margin: 0;
+	border: none;
+	background-color: transparent;}
+.workshopApps{padding: 10px 10px 0px 10px;
+	width: 740px;}
+.workshopAppsSort{float: right;
+	width: 180px;}
+.workshopAppsSort .browseOption{margin-inline-end: 0;}
+.workshopAppsSort .browseOption.notSelected:hover{background-color: rgba(0,0,0,0.2);}
+.workshopAppsSortTitle{text-transform: uppercase;
+	font-size: 12px;
+	padding-block: 20px 10px;
+	color: #979797;}
+.workshop_apps_paging{position: relative;
+	line-height: 25px;
+	height: 25px;
+	padding: 0px 20px 10px 20px;
+	width: 720px;}
+.workshop_apps_paging_summary{color: #969696;
+	float: left;}
+.workshop_apps_paging_controls{float: right;}
+.workshop_apps_paging_controls .pagebtn{height: 17px;
+	line-height: 17px;}
+.workshop_apps_paging_pagelink,
+.workshop_apps_paging_controls .commentthread_pagelink{color: #ffffff;
+	cursor: pointer;
+	margin: 0 3px;}
+.workshop_apps_paging_pagelink:hover,
+.workshop_apps_paging_controls .commentthread_pagelink:hover{text-decoration: underline;}
+.workshop_apps_paging_pagelink.active,
+.workshop_apps_paging_controls .commentthread_pagelink.active{color: #000000;
+	cursor: default;}
+.workshop_apps_paging_pagelink.active:hover{text-decoration: none;}
+.workshopAppsRow{margin: 10px 0px;
+	border-bottom: 1px solid #1b5068;
+	background: -webkit-linear-gradient( top, rgba(0,0,0,0) 5%, rgba(0,0,0,0.6) 95%);
+	background: linear-gradient( to bottom, rgba(0,0,0,0) 5%, rgba(0,0,0,0.6) 95%);}
+.visibilityNotification .vertical_divider{position: absolute;
+	top: 0px;
+	height: 27px;
+	width: 2px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/divider_vert_orange.png');
+	background-repeat: no-repeat;}
+.detailsStatsContainerLeft{float: left;}
+.detailsStatLeft{color: #8f98a0;
+	padding-top: 4px;}
+.detailsStatsContainerRight{float: left;
+	margin-left: 13px;}
+.detailsStatRight{color: #8f98a0;
+	padding-top: 4px;}
+.detailsStatNumChangeNotes{padding-top: 5px;
+	color: #2f89bc;
+	font-size: 13px;}
+.detailsStatNumChangeNotes a,
+.detailsStatNumChangeNotes a:visited{color: #e5e5e5;
+	font-size: 13px;}
+.highlight_overflow{overflow: hidden;
+	max-width: 636px;
+	position: relative;
+	margin-top: 5px;}
+.highlight_strip_item{display: table-cell;
+	vertical-align: middle;
+	float: left;
+	height: 65px;
+	width: 116px;
+	cursor: pointer;
+	text-align: center;
+	margin: 0px 3px 0px 0px;
+	background-color: #000000;
+	position: relative;}
+.highlight_strip_item img.movie_thumb{width: 87px;
+	height: 65px;}
+.highlight_strip_item img{height: 65px;
+	max-width: 116px;}
+.highlight_selector{position: absolute;
+	background-image: url( https://community.fastly.steamstatic.com/public/images/sharedfiles/game_highlight_activethumb_blue.png );
+	width: 116px;
+	height: 65px;
+	z-index: 50;
+	top: 0px;}
+div.slider{height: 13px;
+	position: relative;
+	background-color:#000;
+	margin-top: 2px;}
+div.slider div.handle{position: absolute;
+	top: 0px;
+
+	width: 60px;
+	height: 13px;
+	cursor: pointer;
+
+	background-image: url( 'https://community.fastly.steamstatic.com/public/images/sharedfiles/control_slider.png' );
+	background-repeat: no-repeat;
+	background-position: left;}
+div.slider div.handle:hover{background-position: right;}
+.workshopItemControls{position: relative;
+	padding: 6px 0;
+	display: flex;
+	flex-wrap: wrap;}
+.collectionControls .workshopItemControls{background: rgba( 42, 60, 83, 0.8 );
+	padding: 6px 1px 6px 6px;
+	border-top: 1px solid #233245;}
+.workshopItemControls .general_btn{height: 20px;
+	line-height: 20px;
+	font-size: 12px;
+	white-space: nowrap;}
+.workshopItemControls .general_btn:hover{text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;}
+.workshopItemControls .vertical_divider{position: relative;
+	display: inline-block;
+	margin: 0px 5px 0px 0px;
+	width: 1px;
+	height: 30px;
+	background-color: #252D37;}
+.workshopItemControls .workshopItemRatings{float: none;
+	width: 100%;
+	padding-bottom: 5px;}
+.rightSectionHolder.share{padding-top: 10px;
+	padding-bottom: 10px;}
+.workshopItemControlCtn{display: flex;
+	flex-wrap: wrap;}
+.workshopItemControlCtn.right{margin-left: auto;}
+.workshopItemControlCtn .rateUpCount,
+.workshopItemControls .workshopItemControlCtn .general_btn,
+.workshopItemControls .workshopItemControlCtn .share_controls,
+.workshopItemControls .workshopItemControlCtn .settings_controls{display: inline-block;}
+.reward_btn_icon{vertical-align: middle;
+	margin-right: 5px;}
+.review_award_ctn{display: flex;
+	flex-wrap: wrap;}
+.review_award{position: relative;
+	background-color: rgba(0, 0, 0, 0.2);
+	border-radius: 5px;
+	padding: 0px 4px 0px 2px;
+	margin: 0 2px;
+	line-height: 30px;
+	height: 30px;
+	cursor: pointer;}
+.review_award:hover{background-color: rgba(255, 255, 255, 0.2);}
+.review_award_icon{width: 20px;
+	height: 20px;
+	vertical-align: middle;}
+.review_award_count{color: #66c0f4;
+	font-size: 12px;
+	vertical-align: middle;
+	font-weight: bold;}
+.review_award_count.hidden{display: none;}
+.review_award_ctn > .review_award.unpurchaseable{display: none;}
+.review_award_ctn > .review_award.more_btn{display: inline-block;}
+.review_award_ctn.show_all_awards > .review_award.purchaseable,
+.review_award_ctn.show_all_awards > .review_award.unpurchaseable{display: inline-block;}
+.review_award_ctn.show_all_awards > .review_award.more_btn{display: none;}
+.general_btn.voteUp{height: 30px;
+	padding: 0px;
+	padding-left: 32px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/rate_ico_up_tiled.png?v=1');
+	background-position: 8px 0px;
+	background-repeat: no-repeat;
+	display: inline-block;
+	line-height: 30px;}
+.general_btn.voteUp.toggled{background-position: 8px -60px;}
+.general_btn.voteUp:hover{background-position: 8px -30px;
+	text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;}
+.general_btn.voteDown{height: 30px;
+	width: 32px;
+	padding: 0px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/rate_ico_dn_tiled.png?v=1');
+	background-position: 8px 0px;
+	background-repeat: no-repeat;
+	display: inline-block;
+	line-height: 30px;}
+.general_btn.voteDown.toggled{background-position: 8px -60px;}
+.general_btn.voteDown:hover{background-position: 8px -30px;
+	text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;}
+.general_btn.report{height: 30px;
+	padding: 0;
+	padding-left: 32px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/report_ico_tiled.png?v=1');
+	background-position: 8px 0px;
+	background-repeat: no-repeat;
+	line-height: 30px;}
+.general_btn.report.toggled{background-position: 8px -60px;}
+.general_btn.report:hover{background-position: 8px -30px;
+	text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;}
+.general_btn.favorite{height: 30px;
+	padding: 0px;
+	padding-left: 32px;
+	padding-right: 12px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/ico_fav_tiled.png?v=1');
+	background-position: 8px 0px;
+	background-repeat: no-repeat;
+	display: inline-block;
+	line-height: 30px;}
+.general_btn.favorite.toggled{background-position: 8px -60px;}
+.general_btn.favorite:hover{background-position: 8px -30px;
+	text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;}
+.general_btn.favorite.toggled:hover{background-position: 8px -90px;}
+.general_btn.favorite.toggled:hover .favoriteOption.selected{visibility: hidden;
+	line-height: 0px;}
+.general_btn.favorite.toggled:hover .favoriteOption.removefavorite{visibility: visible;
+	line-height: 30px;}
+.general_btn.share{padding: 0px;
+	padding-left: 12px;
+	padding-right: 12px;
+	height: 30px;
+	display: inline-block;
+	line-height: 30px;
+	position: relative;}
+.general_btn.share:hover{text-decoration: none;
+	background-color: rgba( 102, 192, 244, 0.4 );
+	color: #ffffff;
+	background-position: 90% -10px;}
+.favoriteText{}
+.favoriteOption{line-height: 0px;
+	visibility: hidden;}
+.favoriteOption.selected{visibility: visible;
+	line-height: 30px;}
+#SubscribeItemBtn.toggled:hover .subscribeOption.selected{visibility: hidden;
+	line-height: 0px;}
+#SubscribeItemBtn.toggled:hover .subscribeOption.remove{visibility: visible;
+	line-height: 30px;}
+.btn_medium > span.subscribeText{padding-left: 35px;}
+.subscribeOption{line-height: 0px;
+	visibility: hidden;}
+.subscribeOption.selected{visibility: visible;
+	line-height: 30px;}
+.general_btn.subscribe.toggled:hover .subscribeOption.selected{visibility: hidden;
+	line-height: 0px;}
+.general_btn.subscribe.toggled:hover .subscribeOption.remove{visibility: visible;
+	line-height: 30px;}
+.just_added_to_list{padding: 10px;
+	background-color: rgba( 64, 128, 183, 0.8);
+
+	color: #66c0f4;
+	margin: 5px 0;}
+.just_added_to_list.body{margin-bottom: 20px;
+			margin-top: -27px;}
+.just_added_to_list.modal{position: relative;
+	top: -145px;}
+.just_added_to_list a{color: #ffffff;
+	text-decoration: underline;}
+.just_added_text{float: left;}
+.just_subscribed_icon{float: left;
+	width: 17px;
+	height: 30px;
+	padding-right: 10px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/ico_subscribe_tiled.png');
+	background-position: 0px -60px;
+	background-repeat: no-repeat;}
+.just_added_favorite_icon{float: left;
+	width: 17px;
+	height: 30px;
+	padding-right: 10px;
+	background-image:url('https://community.fastly.steamstatic.com/public/images/sharedfiles/ico_fav_tiled.png');
+	background-position: 0px -60px;
+	background-repeat: no-repeat;}
+.close_notification{float: right;
+	height: 16px;
+	width: 16px;}
+.parentCollectionsNumOthers{padding-left: 5px;}
+.collectionItem .general_btn.subscribe.toggled:hover .subscribeOption.selected{visibility: hidden;
+	line-height: 0px;}
+.collectionItem .general_btn.subscribe.toggled:hover .subscribeOption.remove{visibility: visible;
+	line-height: 30px;}
+.collectionItem .subscribeText{}
+.collectionItem .subscribeOption{line-height: 0px;
+	visibility: hidden;}
+.collectionItem .subscribeOption.selected{visibility: visible;
+	line-height: 30px;}
+.collectionItem .general_btn.subscribe.toggled:hover .subscribeOption.selected{visibility: hidden;
+	line-height: 0px;}
+.collectionItem .general_btn.subscribe.toggled:hover .subscribeOption.remove{visibility: visible;
+	line-height: 30px;}
+.mediaTop .workshopItemControls{background-color: transparent;
+		max-width: 640px;
+		margin-left: 8px;}
+.stats_table{border: none;
+	color: #939393;}
+.stats_table tr{padding-top: 4px;
+		text-align: left;}
+.stats_table td{vertical-align: middle;}
+.stats_table tr > td:first-child{width: 50px;
+		color: #6088BB;
+		padding-right: 10px;
+		vertical-align: top;
+		text-align: right;}
+.stats_table .sub{color: #494947;
+		font-size: 10px;
+		display: block;}
+.trendingdiscussions .forum_topic{background-color: transparent;}
+.trendingdiscussions .forum_topic:hover{background-color: rgba( 117, 186, 255, 0.3);
+	color: #ffffff;}
+.trendingdiscussions .forum_topic.unread .forum_topic_name{color: #67c1f5;}
+.trendingdiscussions .forum_topic .forum_topic_name{color: #67c1f5;}
+.game_area_purchase_margin{margin-bottom: 28px;}
+.game_area_purchase_game{display: flex;
+	position: relative;
+	padding: 16px;
+	margin-bottom: 5px;
+	min-height: 32px;
+
+	background: #1f1f1f;
+	background: rgba(21,21,21,.36);
+	border: 1px solid #35465e;}
+.game_area_purchase_margin .contributorNote{background-color: #536904;
+	color: #a4d007;
+	width: 630px;
+	display: block;
+	padding: 4px;}
+.game_area_purchase_game.admin{border-color: #A55B13;
+	min-height: 38px;}
+.game_area_purchase_game.admin h1{color: #A55B13;}
+.game_area_purchase_game.buy{background: -moz-linear-gradient(-60deg,  rgba(97,100,101,0.3) 0%, rgba(226,244,255,0.3) 100%); 
+	background: -webkit-gradient(linear, left top, right bottom, color-stop(0%,rgba(97,100,101,0.3)), color-stop(100%,rgba(226,244,255,0.3))); 
+	background: -webkit-linear-gradient(-60deg,  rgba(97,100,101,0.3) 0%,rgba(226,244,255,0.3) 100%); 
+	background: -o-linear-gradient(-60deg,  rgba(97,100,101,0.3) 0%,rgba(226,244,255,0.3) 100%); 
+	background: -ms-linear-gradient(-60deg,  rgba(97,100,101,0.3) 0%,rgba(226,244,255,0.3) 100%); 
+	background: linear-gradient(135deg,  rgba(97,100,101,0.3) 0%,rgba(226,244,255,0.3) 100%); 
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#4d616465', endColorstr='#4de2f4ff',GradientType=1 ); 
+
+	border: none;}
+.game_area_purchase_game.publish{margin: 20px 0 -10px 0;
+	box-shadow: 0 0 6px #111;
+	text-align: left;
+	border: none;}
+.game_area_purchase_game.generic{background: #445b7c;
+	border-radius: 3px;
+	color: #bbb;
+	text-shadow: 1px 1px #000;}
+.game_area_purchase_game.publish ul{margin-bottom: 0;
+		list-style: none;}
+.game_area_purchase_game.publish ul li:before{content: '\2022';
+		padding: 10px;
+		text-shadow: 1px 1px #000;}
+.game_area_purchase_game.publish > a{top: 40px;}
+.game_area_purchase_game.publish > p{margin-bottom: 0px;
+		width: 90%;}
+.game_area_purchase_game > h1{font-size: 20px;
+	color: white;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: bold; 
+
+			width: 450px;}
+.game_area_purchase_game > h1.purchase{margin-top: 5px;}
+.game_area_purchase_game > h1.purchase.pwyw{margin-top: 0;}
+#profileBlock .game_area_purchase_game > p.pwyw{font-size: 12px;
+	color: #94b508;
+	margin-top: 0;
+	line-height: 13px;
+	width: 390px;
+	margin-bottom: 0;
+	font-family: Arial, Helvetica, sans-serif;}
+#profileBlock .game_area_purchase_game > p.pwyw span{font-weight: bold;
+	color: #c5f20a;}
+.game_area_purchase_game > h1 span{color: #5c8699;
+	font-size: 13px;
+			font-family: "Motiva Sans", Sans-serif;
+		font-weight: 300;}
+.game_area_purchase_game.buy > h1 span{color: #66c0f4;}
+.game_area_purchase_game.buy > h1 span.bundle_tag{color: #66c0f4;
+	font-size: 15px;}
+.game_area_purchase_game > a{position: absolute;
+	right: 16px;
+	top: 16px;}
+.game_area_purchase_game .commerce_container{position: absolute;
+	right: 12px;
+	top: 20px;}
+#profileBlock .game_area_purchase_game > p.pwyw span.pwyw_tip{cursor: help;
+	font-weight: normal;
+	color: #acb2b8;}
+.game_area_purchase_game.buy .commerce_container{position: absolute;
+	right: 12px;
+	top: 15px;
+	border-radius: 4px;
+	border: 2px solid #222222;
+	background: rgba( 0, 0, 0, 0.2 );
+	height: 32px;
+	padding-left: 4px;}
+.game_area_purchase_game.buy .bundle_includes{margin-top: 15px;
+	margin-right: -16px;
+	margin-bottom: -16px;
+	margin-left: -16px;
+
+	padding-top: 8px;
+	padding-right: 16px;
+	padding-bottom: 8px;
+	padding-left: 16px;
+
+	line-height: 16px;
+	color: #8f98a0;
+
+	background: rgba( 0, 0, 0, 0.2 );}
+.game_area_purchase_game.buy .bundle_includes span{color: #66c0f4;}
+.game_area_purchase_game.buy .bundle_includes span.commerce_owned_bundled_item,
+.game_area_purchase_game.buy .bundle_includes .commerce_owned_bundled_item span{color: #ca5029;}
+.game_area_purchase_game.buy .bundle_includes a{color: #c6d4df;}
+.game_area_purchase_game.buy .bundle_includes a:hover{color: #fff;}
+.itemBulletArrow{float: left;
+	width: 23px;
+	height: 13px;
+	background-image: url('https://community.fastly.steamstatic.com/public/images/sharedfiles/workshop_collection_creationBullet.png');
+	background-repeat: no-repeat;
+	padding-right: 10px;}
+.updateKVTagsForm .title{line-height: 13px;
+	font-size: 16px;
+	font-weight: bold;
+	color: #ffffff;
+	padding-bottom: 10px;}
+.updateKVTagsForm .description{font-size: 14px;
+	color: #939393;}
+.updateKVTagsForm .box{padding: 5px 5px 10px 5px;}
+.updateKVTagsForm p{margin: 3px 0 8px 0;
+	padding: 0;}
+.updateKVTagsForm .admin{color: #A55B13;
+	font-style: italic;}
+.updateKVTagsForm .titleField{font-size: 14px;
+	line-height: 27px;
+	height: 27px;
+	width: 400px;
+	top: 0px;
+	border: solid 1px #313131;
+	border-top-color: #666666;
+	border-left-color: #666666;
+	background-color: #888888;
+	padding-left: 10px;
+	padding-right: 10px;
+	color: #000000;}
+.updateKVTagsForm .button{margin: 5px 10px 10px 0;
+	float: right;}
+.modal_frame_tags{position:absolute;
+	max-width: 90%;
+	z-index:1000;
+	background-color:#000000;}
+.workshop_item_header{padding: 10px 15px;
+	margin-bottom: 10px;
+	border-bottom-left-radius: 3px;
+	border-bottom-right-radius: 3px;
+
+	background: -webkit-linear-gradient( top, rgba( 64, 128, 183, 0.4) 5%, rgba( 64, 128, 183, 0.2) 95%);
+	background: linear-gradient( to bottom, rgba( 64, 128, 183, 0.4) 5%, rgba( 64, 128, 183, 0.2) 95%);
+
+
+	box-shadow: 0px 0px 3px 0px rgba(20,20,20,0.75);
+	display: flex;}
+.workshop_item_header .col_right{margin-left: auto;
+		width: 268px;}
+.workshop_item_header .hr{position: relative;
+		 height: 1px;}
+.workshop_item_header .hr.padded{margin: 5px 0;}
+.highlight_ctn{max-width: 638px;
+	width: 100%;}
+#ig_bottom.item.voting{width: 950px;
+	padding: 0 75px;
+	background-image: url('https://community.fastly.steamstatic.com/public/images/sharedfiles/ig/greenlight_new_bg.png');}
+.statsBox table .tooltip{font-size: 9px;
+			vertical-align: top;}
+#profileBlock .changelog.headline{display: inline-block;
+	font-size: 20px;}
+.changelog.author_snapshot_versions{font-size: 12px;
+	color: #909da5;
+	margin-top: 4px;}
+.changelog.author_snapshot_versions span{background: rgba(255,255,255,0.1);
+	border-radius: 2px;
+	padding: 2px 6px;
+	margin-right: 2px;
+	margin-left: 2px;}
+.tabCount{margin-left: 5px;
+	background: #888888;
+	border-radius: 3px;
+	color: #383838;
+	font-weight: bold;
+	font-size: 14px;
+	padding: 1px 6px;}
+.sectionTab:hover .tabCount{background: #ffffff;}
+.service_provider_revenue_slider .handle{position: absolute;
+	top: -4px;
+	width: 7px;
+	height: 13px;
+	cursor: pointer;
+
+	background-color: #909176;
+	border-top: 1px solid #b6b795;
+	border-left: 1px solid #b6b795;
+	border-right: 1px solid #393838;
+	border-bottom: 1px solid #393838;}
+.service_provider_revenue_slider .handle:hover{background-color: #b6b795;}
